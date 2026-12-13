@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שִׁיעוּר מְיֻחָד — חֲבוּרַת כּוֹבַע הַקַּשׁ</title>
+<meta name="claude:search" content="An interactive Hebrew lesson for a fifth-grade reader, themed on the One Piece pirate crew. It has a fully vowelled reading passage, vocabulary cards, a crew-recruiting comprehension quiz, a treasure-map grammar game on comparatives and superlatives, and a wanted-poster writing task. Red and straw-yellow pirate style.">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* פלטה: אָדֹם (הַוֶּסְט שֶׁל לוּפִי) + צְהֹב קַשׁ */
+  --p1:#b91c1c;
+  --p1dk:#7f1d1d;
+  --p1md:#f87171;
+  --p1lt:#fee2e2;
+  --page:#fffbeb;
+  --p2:#b45309;
+  --p2lt:#fde68a;
+  --ink:#1e293b; --muted:#64748b; --ok:#16a34a; --bad:#dc2626;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Heebo',sans-serif;background:var(--page);color:var(--ink);direction:rtl;min-height:100vh;font-size:17px}
+
+/* ── כותרת ── */
+.header35{background:linear-gradient(160deg,var(--p1dk) 0%,var(--p1) 55%,var(--p1md) 130%);position:relative;overflow:hidden;padding-bottom:26px}
+.header35 .header-wave{position:absolute;bottom:0;left:0;right:0;height:22px;background:rgba(255,255,255,.10);clip-path:ellipse(55% 100% at 50% 100%)}
+.header35 .float-icon{position:absolute;opacity:.22;font-size:2rem;animation:floatUp35 var(--dur,4s) var(--del,0s) infinite alternate ease-in-out}
+@keyframes floatUp35{0%{transform:translateY(6px) rotate(-5deg)}100%{transform:translateY(-10px) rotate(5deg)}}
+.header35 .header-inner{position:relative;z-index:2;padding:36px 20px 12px;text-align:center}
+.header35 .header-eyebrow{font-size:.88rem;font-weight:700;color:var(--p1lt);letter-spacing:1px;margin-bottom:10px}
+.header35 h1{font-family:'Frank Ruhl Libre',serif;font-size:clamp(2rem,6vw,3.2rem);font-weight:700;color:#fff;text-shadow:0 3px 12px rgba(0,0,0,.35);line-height:1.2;margin-bottom:8px}
+.header35 .header-sub{color:var(--p1lt);font-size:.97rem;font-weight:600;margin-bottom:14px}
+.header35 .header-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--p1dk);font-weight:800;font-size:.88rem;padding:5px 18px;border-radius:30px;box-shadow:0 0 14px rgba(0,0,0,.18)}
+.header-flag-strip35{background:var(--p2lt);height:6px}
+.lesson-nav35{background:var(--p1dk);padding:8px 20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lesson-nav35 .nav-btn{color:var(--p1lt);font-size:.78rem;font-weight:700;text-decoration:none;padding:4px 12px;border:1.5px solid var(--p1md);border-radius:20px;transition:background .15s}
+.lesson-nav35 .nav-btn:hover{background:var(--p1);color:#fff}
+.lesson-nav35 .nav-current{color:#fff;font-size:.78rem;font-weight:800;margin-right:auto;opacity:.9}
+
+.container{max-width:860px;margin:0 auto;padding:24px 16px 70px}
+
+/* ── כותרות מקטעים וכרטיסים ── */
+.section-title{font-size:1.42rem;font-weight:900;color:var(--ink);margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+.section-title::after{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--p1md),transparent)}
+.story-box,.grammar-box,.game-box{background:#fff;border-radius:22px;box-shadow:0 4px 22px rgba(0,0,0,.08);position:relative;overflow:hidden;padding:24px 26px}
+.story-box::before,.grammar-box::before,.game-box::before{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;border-radius:0 22px 22px 0;background:linear-gradient(180deg,var(--p1md),var(--p1))}
+.game-box::before{background:linear-gradient(180deg,var(--p2lt),var(--p2))}
+
+/* ── קריאה ── */
+.story-box p{font-family:'Frank Ruhl Libre',serif;font-size:1.28rem;line-height:2.5;color:#1e2d3d;margin-bottom:.5em}
+.story-box .highlight{background:var(--p1lt);color:var(--p1dk);border-radius:4px;padding:1px 5px;font-weight:900;border-bottom:2px dotted var(--p1)}
+.story-illus{margin:22px 0;text-align:center}
+.story-illus img,.story-illus svg{width:100%;max-width:560px;height:auto;border-radius:14px;box-shadow:0 3px 14px rgba(0,0,0,.10)}
+.story-illus figcaption{font-family:'Heebo',sans-serif;font-size:.85rem;color:var(--muted);margin-top:8px}
+.story-illus .credit{font-size:.75rem;color:#94a3b8;margin-top:2px}
+
+/* ── אוצר מילים ── */
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.vocab-card{background:var(--p1lt);border:2px solid var(--p1md);border-radius:16px;padding:14px 12px;text-align:center;transition:transform .15s,box-shadow .15s}
+.vocab-card:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(0,0,0,.09);border-color:var(--p1)}
+.vocab-card .heb{font-family:'Frank Ruhl Libre',serif;font-size:1.2rem;color:var(--p1dk);font-weight:700}
+.vocab-card .eng{font-size:.85rem;color:var(--muted);margin-top:4px}
+
+/* ── דקדוק ── */
+.grammar-box h3{color:var(--p1);font-size:1.2rem;font-weight:900;margin-bottom:12px}
+.grammar-box p{line-height:1.9;font-size:1.02rem;margin-bottom:.5em}
+.gram-table{width:100%;border-collapse:collapse;margin:14px 0;border-radius:14px;overflow:hidden}
+.gram-table th{background:var(--p1);color:#fff;font-weight:800;font-size:.92rem;padding:10px 14px;text-align:right}
+.gram-table td{padding:10px 14px;font-family:'Frank Ruhl Libre',serif;font-size:1.1rem;border-bottom:1px solid var(--p1lt);text-align:right}
+.gram-table tr:nth-child(even) td{background:var(--page)}
+.ex-chip{display:inline-block;background:var(--p1lt);border:1.5px solid var(--p1md);border-radius:10px;padding:6px 14px;font-size:1.05rem;color:var(--p1dk);font-weight:700;margin:4px 2px;white-space:nowrap}
+.rule-note{background:var(--page);border:2px dashed var(--p2lt);border-radius:14px;padding:12px 16px;margin:12px 0;line-height:1.9}
+
+/* ── משחקים (מנוע MC גנרי) ── */
+.game-title{font-size:1.25rem;font-weight:900;color:var(--p1dk);text-align:center;margin-bottom:4px}
+.game-subtitle{font-size:.9rem;color:var(--muted);text-align:center;margin-bottom:18px}
+.progress-dots{display:flex;justify-content:center;gap:8px;margin-bottom:14px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--p1lt);border:2px solid var(--p1md);transition:background .3s}
+.dot.done{background:var(--p1);border-color:var(--p1)}
+.game-scene{background:var(--page);border:2px solid var(--p1lt);border-radius:14px;padding:18px;margin-bottom:16px;text-align:center;min-height:70px}
+.q-text{font-size:1.1rem;font-weight:700;line-height:1.8;text-align:center;margin-bottom:14px}
+.q-sentence{font-family:'Frank Ruhl Libre',serif;font-size:1.3rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:0 auto}
+.opt-btn{background:#fff;border:2px solid var(--p1md);border-radius:12px;padding:12px 14px;font-family:'Heebo',sans-serif;font-size:1.02rem;font-weight:700;color:var(--ink);cursor:pointer;text-align:center;transition:border-color .15s,background .15s}
+.opt-btn:hover:not(:disabled){border-color:var(--p1);background:var(--p1lt)}
+.opt-btn.selected{border-color:var(--p1);background:var(--p1lt);box-shadow:0 0 0 3px var(--p1lt)}
+.opt-btn.correct-ans{background:#dcfce7;border-color:var(--ok);color:#15803d}
+.opt-btn.wrong-ans{background:#fee2e2;border-color:var(--bad);color:#b91c1c;animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.submit-btn,.next-btn{display:block;margin:14px auto 0;background:var(--p1);color:#fff;border:none;border-radius:12px;padding:10px 28px;font-family:'Heebo',sans-serif;font-size:1rem;font-weight:800;cursor:pointer}
+.submit-btn:hover:not(:disabled){background:var(--p1dk)}
+.submit-btn:disabled{opacity:.4;cursor:default}
+.next-btn{display:none;background:var(--p2)}
+.explanation{display:none;background:var(--p1lt);border:1.5px solid var(--p1md);border-radius:10px;padding:10px 14px;font-size:.95rem;color:var(--p1dk);font-weight:600;margin-top:12px;line-height:1.8;text-align:center}
+.result-banner{display:none;background:linear-gradient(135deg,var(--p1md),var(--p1));color:#fff;border-radius:14px;padding:20px;text-align:center;font-size:1.25rem;font-weight:800;margin-top:16px}
+
+/* ── סְצֵנָה: גִּיּוּס הַצֶּוֶת ── */
+.crew-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.crew-slot{width:86px;height:106px;border-radius:14px;border:2px dashed var(--p1md);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .3s,background .3s}
+.crew-slot svg{width:66px;height:66px;display:block}
+.crew-slot .cname{font-size:.8rem;font-weight:800;color:var(--p1dk);margin-top:2px}
+.crew-slot.captain{border-style:solid;border-color:var(--p2);background:var(--p2lt)}
+.crew-slot.joined{border-style:solid;border-color:var(--p1);background:var(--p1lt);animation:pop .45s}
+.crew-slot.joined svg{animation:wiggle 1.2s .45s}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.scene-msg{margin-top:10px;font-weight:800;color:var(--p1dk);min-height:1.6em}
+
+/* ── סְצֵנָה: מַפַּת הָאוֹצָר ── */
+#gram-scene{background:#dbeafe;padding:12px}
+#ship{transition:transform .9s ease-in-out}
+.ship-bob{animation:bob 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 90%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-3px) rotate(4deg)}}
+#treasure{opacity:0;transition:opacity .8s}
+#xmark{transition:opacity .5s}
+.found #treasure{opacity:1}
+.found #xmark{opacity:0}
+.tr-glow{animation:glow 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes glow{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.15);opacity:1}}
+.tr-spark{animation:twinkle 1.1s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2}50%{opacity:1}}
+.visited{fill:#b91c1c}
+
+/* ── מטלת כתיבה ── */
+.writing-card{background:#fff;border-radius:22px;padding:24px 26px;box-shadow:0 4px 22px rgba(0,0,0,.08);position:relative;overflow:hidden}
+.writing-card::before{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;border-radius:0 22px 22px 0;background:linear-gradient(180deg,#bbf7d0,var(--ok))}
+.writing-title{font-size:1.25rem;font-weight:900;color:var(--p1dk);margin-bottom:14px}
+.writing-line{display:flex;align-items:center;gap:10px;background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:12px 16px}
+.writing-num{width:28px;height:28px;border-radius:50%;background:#475569;color:#fff;font-weight:900;font-size:.85rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.writing-input{flex:1;border:none;background:transparent;font-family:'Frank Ruhl Libre',serif;font-size:1.1rem;direction:rtl;outline:none;min-width:0}
+.writing-input::placeholder{color:#94a3b8;font-size:.95rem}
+.writing-line.filled{border-color:#22c55e;background:#f0fdf4}
+.writing-btn{background:var(--p1);color:#fff;border:none;border-radius:12px;padding:10px 22px;font-size:1rem;font-weight:700;cursor:pointer;font-family:'Heebo',sans-serif}
+.writing-btn.gray{background:var(--muted)}
+.poster-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.poster-fields label{font-weight:800;font-size:.92rem;color:var(--p1dk);display:block;margin-bottom:4px}
+.poster-fields input{width:100%;border:2px solid var(--p2lt);border-radius:12px;padding:9px 12px;font-family:'Frank Ruhl Libre',serif;font-size:1.05rem;direction:rtl;background:var(--page)}
+
+/* ── כְּרָזַת מְבֻקָּשׁ ── */
+.poster-wrap{display:none;max-width:390px;margin:26px auto 0;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35));animation:drop .7s ease-out}
+@keyframes drop{0%{transform:translateY(-40px) rotate(6deg);opacity:0}100%{transform:none;opacity:1}}
+.poster{position:relative;transform:rotate(-1.5deg);background:radial-gradient(ellipse at 50% 45%,#fbf0d4 0%,#efd9a6 62%,#c99a5b 100%);box-shadow:inset 0 0 55px rgba(110,60,15,.55);clip-path:polygon(0% 1.0%,4% 1.2%,8% 1.3%,12% 1.5%,16% 1.2%,20% 1.5%,24% 0.0%,28% 0.7%,32% 1.5%,36% 1.0%,40% 1.4%,44% 0.2%,48% 0.8%,52% 0.4%,56% 0.9%,60% 0.9%,64% 0.0%,68% 0.3%,72% 0.4%,76% 1.5%,80% 1.2%,84% 0.3%,88% 1.3%,92% 0.2%,96% 1.0%,100% 0.2%,100.0% 4%,98.6% 8%,99.7% 12%,99.7% 16%,98.4% 20%,98.6% 24%,99.5% 28%,98.5% 32%,99.1% 36%,98.9% 40%,99.7% 44%,98.5% 48%,98.9% 52%,98.5% 56%,98.6% 60%,99.5% 64%,99.4% 68%,99.7% 72%,99.8% 76%,99.9% 80%,99.5% 84%,99.0% 88%,100.0% 92%,98.9% 96%,100% 99.5%,96% 99.5%,92% 98.7%,88% 99.2%,84% 99.5%,80% 99.2%,76% 98.9%,72% 99.9%,68% 98.4%,64% 100.0%,60% 98.8%,56% 98.6%,52% 100.0%,48% 98.7%,44% 99.4%,40% 99.1%,36% 100.0%,32% 99.9%,28% 99.7%,24% 98.5%,20% 99.7%,16% 98.8%,12% 98.5%,8% 98.5%,4% 99.4%,0% 99.4%,0.8% 96%,1.2% 92%,0.2% 88%,1.2% 84%,1.3% 80%,1.4% 76%,0.1% 72%,1.5% 68%,0.1% 64%,0.5% 60%,1.0% 56%,1.5% 52%,0.5% 48%,1.5% 44%,0.9% 40%,0.5% 36%,0.5% 32%,0.3% 28%,0.1% 24%,0.2% 20%,1.1% 16%,1.6% 12%,0.3% 8%,0.1% 4%);padding:28px 26px 30px;text-align:center;color:#3b2410;font-family:'Frank Ruhl Libre',serif}
+.poster .p-nail{position:absolute;top:13px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e7e5e4,#57534e)}
+.poster .p-head{font-family:'Frank Ruhl Libre',serif;font-size:3.2rem;font-weight:700;letter-spacing:3px;line-height:1.05;color:#3b2410;text-shadow:1px 1px 0 rgba(255,255,255,.45)}
+.poster .p-rule{border-top:3px double #3b2410;margin:6px 34px 0}
+.poster .p-pic{width:172px;height:172px;margin:12px auto 10px;background:#e9d3a3;border:3px solid #3b2410;box-shadow:inset 0 0 20px rgba(110,60,15,.4)}
+.poster .p-pic svg{width:100%;height:100%;display:block;filter:sepia(.35) saturate(.85)}
+.poster .p-name{font-size:1.7rem;font-weight:700;margin-bottom:2px}
+.poster .p-sub{font-family:'Heebo',sans-serif;font-size:.85rem;font-weight:800;opacity:.75;margin-bottom:6px}
+.poster .p-lines{text-align:right;font-size:1.02rem;line-height:1.8;margin:10px 0;padding:0 4px}
+.poster .p-bounty{display:flex;align-items:center;justify-content:center;gap:8px;font-family:'Heebo',sans-serif;font-size:1.55rem;font-weight:900;border-top:3px double #3b2410;padding-top:10px}
+.poster .p-coin{width:32px;height:32px;flex-shrink:0}
+.poster .p-stamp{position:absolute;top:150px;left:10px;transform:rotate(-16deg);border:3px solid #b91c1c;color:#b91c1c;font-family:'Heebo',sans-serif;font-weight:900;font-size:.9rem;padding:2px 8px;border-radius:6px;opacity:.85;background:rgba(255,255,255,.15)}
+.story-illus.wall svg{max-width:600px}
+@media (max-width:560px){.poster-fields{grid-template-columns:1fr}.opts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="f-luffy" viewBox="0 0 100 100"><path d="M24 54 L16 46 L27 47 L22 37 L34 43 L50 35 L66 43 L78 37 L73 47 L84 46 L76 54 Z" fill="#111"/><circle cx="50" cy="58" r="27" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="2"/><path d="M26 52 Q30 41 40 45 Q45 39 50 45 Q56 39 61 45 Q70 41 74 52 Q68 47 50 47 Q32 47 26 52Z" fill="#111"/><path d="M28 37 Q30 13 50 12 Q70 13 72 37 Z" fill="#fde047" stroke="#a16207" stroke-width="2"/><path d="M36 20 L34 31 M43 15 L42 31 M57 15 L58 31 M64 20 L66 31" stroke="#ca8a04" stroke-width="1.3"/><path d="M29 30 Q50 34 71 30 L72 37 Q50 41 28 37Z" fill="#dc2626"/><ellipse cx="50" cy="38" rx="41" ry="8" fill="#facc15" stroke="#a16207" stroke-width="2"/><path d="M14 38 Q50 44 86 38" stroke="#ca8a04" stroke-width="1.2" fill="none"/><ellipse cx="40" cy="57" rx="4" ry="5" fill="#1f2937"/><circle cx="41.5" cy="55" r="1.4" fill="#fff"/><ellipse cx="60" cy="57" rx="4" ry="5" fill="#1f2937"/><circle cx="61.5" cy="55" r="1.4" fill="#fff"/><path d="M34 65 Q38 67 43 65 M36 63 L37 67.5 M40 63 L41 67.5" stroke="#991b1b" stroke-width="1.3" fill="none"/><path d="M35 70 Q50 88 65 70 Z" fill="#7f1d1d" stroke="#5b3a1e" stroke-width="2" stroke-linejoin="round"/><path d="M36.5 71 Q50 76 63.5 71 L62.5 74 Q50 79 37.5 74Z" fill="#fff"/></symbol><symbol id="f-zoro" viewBox="0 0 100 100"><ellipse cx="24" cy="61" rx="4.5" ry="7.5" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="1.5"/><circle cx="21.5" cy="66" r="2.4" fill="none" stroke="#eab308" stroke-width="1.6"/><circle cx="22" cy="70.5" r="2.4" fill="none" stroke="#eab308" stroke-width="1.6"/><circle cx="23.5" cy="75" r="2.4" fill="none" stroke="#eab308" stroke-width="1.6"/><circle cx="50" cy="58" r="27" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="2"/><path d="M24 53 Q22 29 50 27 Q78 29 76 53 Q72 41 64 43 Q60 35 52 41 Q45 34 38 42 Q30 39 24 53Z" fill="#22c55e" stroke="#15803d" stroke-width="2"/><path d="M32 50 L46 54.5 M68 50 L54 54.5" stroke="#14532d" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="40" cy="59" rx="4" ry="3.6" fill="#1f2937"/><circle cx="41.5" cy="57" r="1.4" fill="#fff"/><ellipse cx="60" cy="59" rx="4" ry="3.6" fill="#1f2937"/><circle cx="61.5" cy="57" r="1.4" fill="#fff"/><path d="M42 73 Q52 75 61 70" stroke="#5b3a1e" stroke-width="2.6" fill="none" stroke-linecap="round"/></symbol><symbol id="f-nami" viewBox="0 0 100 100"><path d="M18 94 Q12 52 30 33 Q50 18 70 33 Q88 52 82 94 Q74 84 73 62 L27 62 Q26 84 18 94Z" fill="#f97316" stroke="#c2410c" stroke-width="2"/><circle cx="50" cy="58" r="27" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="2"/><path d="M24 55 Q25 30 50 28 Q75 30 76 55 Q70 43 61 45 Q56 37 48 43 Q40 37 34 47 Q28 45 24 55Z" fill="#fb923c" stroke="#c2410c" stroke-width="2"/><ellipse cx="40" cy="59" rx="4.6" ry="6" fill="#78350f"/><circle cx="41.5" cy="56.5" r="1.6" fill="#fff"/><ellipse cx="60" cy="59" rx="4.6" ry="6" fill="#78350f"/><circle cx="61.5" cy="56.5" r="1.6" fill="#fff"/><path d="M34 53 L32 51 M46 53 L48 51 M54 53 L52 51 M66 53 L68 51" stroke="#1f2937" stroke-width="1.4"/><ellipse cx="33" cy="67" rx="5" ry="2.6" fill="#fb7185" opacity=".35"/><ellipse cx="67" cy="67" rx="5" ry="2.6" fill="#fb7185" opacity=".35"/><path d="M40 71 Q50 80 60 71" stroke="#5b3a1e" stroke-width="2.6" fill="none" stroke-linecap="round"/></symbol><symbol id="f-usopp" viewBox="0 0 100 100"><circle cx="26" cy="42" r="12" fill="#111"/><circle cx="38" cy="31" r="13" fill="#111"/><circle cx="50" cy="28" r="13" fill="#111"/><circle cx="62" cy="31" r="13" fill="#111"/><circle cx="74" cy="42" r="12" fill="#111"/><circle cx="20" cy="57" r="10" fill="#111"/><circle cx="80" cy="57" r="10" fill="#111"/><circle cx="22" cy="70" r="8" fill="#111"/><circle cx="78" cy="70" r="8" fill="#111"/><circle cx="50" cy="58" r="27" fill="#d9a273" stroke="#5b3a1e" stroke-width="2"/><rect x="24" y="39" width="52" height="5" fill="#78350f"/><circle cx="40" cy="40" r="7.5" fill="#fbbf24" stroke="#78350f" stroke-width="2.2"/><circle cx="60" cy="40" r="7.5" fill="#fbbf24" stroke="#78350f" stroke-width="2.2"/><circle cx="38" cy="38" r="2" fill="#fff" opacity=".8"/><circle cx="58" cy="38" r="2" fill="#fff" opacity=".8"/><ellipse cx="40" cy="56" rx="4" ry="5" fill="#1f2937"/><circle cx="41.5" cy="54" r="1.4" fill="#fff"/><ellipse cx="60" cy="56" rx="4" ry="5" fill="#1f2937"/><circle cx="61.5" cy="54" r="1.4" fill="#fff"/><path d="M47 60 L52 61 L86 66 L52 68.5 Z" fill="#d9a273" stroke="#5b3a1e" stroke-width="2" stroke-linejoin="round"/><path d="M36 74 Q46 83 57 75" stroke="#5b3a1e" stroke-width="2.6" fill="none" stroke-linecap="round"/></symbol><symbol id="f-sanji" viewBox="0 0 100 100"><circle cx="50" cy="58" r="27" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="2"/><ellipse cx="60" cy="58" rx="4" ry="5" fill="#1f2937"/><circle cx="61.5" cy="56" r="1.4" fill="#fff"/><path d="M55 51 Q61 45 68 49 Q72 53 68 54 Q65 52 67 50" stroke="#a16207" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M22 62 Q19 28 50 26 Q81 28 78 56 Q74 45 66 43 L58 45 Q46 41 38 51 Q35 70 41 79 Q25 74 22 62Z" fill="#fde047" stroke="#ca8a04" stroke-width="2"/><path d="M44 33 Q38 46 39 62 M56 31 Q50 40 47 50" stroke="#ca8a04" stroke-width="1.3" fill="none"/><path d="M46 73 Q54 77 62 72" stroke="#5b3a1e" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M48 81 L54 81 L51 87Z" fill="#ca8a04"/></symbol><symbol id="f-chopper" viewBox="0 0 100 100"><path d="M32 32 L22 10 M27 21 L15 17 M24 14 L18 6 M68 32 L78 10 M73 21 L85 17 M76 14 L82 6" stroke="#92400e" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="58" r="27" fill="#b45309" stroke="#5b3a1e" stroke-width="2"/><path d="M28 40 Q27 12 50 12 Q73 12 72 40 Z" fill="#f472b6" stroke="#be185d" stroke-width="2"/><path d="M44 21 L56 31 M56 21 L44 31" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="40" rx="31" ry="6.5" fill="#f9a8d4" stroke="#be185d" stroke-width="2"/><ellipse cx="50" cy="71" rx="17" ry="12" fill="#fcd9b6"/><ellipse cx="39" cy="56" rx="5" ry="6" fill="#111"/><circle cx="40.8" cy="53.6" r="2" fill="#fff"/><ellipse cx="61" cy="56" rx="5" ry="6" fill="#111"/><circle cx="62.8" cy="53.6" r="2" fill="#fff"/><ellipse cx="50" cy="66" rx="6.5" ry="4.6" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.5"/><circle cx="48" cy="64.5" r="1.4" fill="#fff"/><path d="M42 75 Q46 80 50 75 Q54 80 58 75" stroke="#5b3a1e" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="33" cy="67" rx="5" ry="2.6" fill="#fb7185" opacity=".35"/><ellipse cx="67" cy="67" rx="5" ry="2.6" fill="#fb7185" opacity=".35"/></symbol><symbol id="f-robin" viewBox="0 0 100 100"><path d="M19 95 L21 49 Q23 26 50 25 Q77 26 79 49 L81 95 Q66 88 70 62 L30 62 Q34 88 19 95Z" fill="#1e1b4b" stroke="#0f0b2e" stroke-width="2"/><circle cx="50" cy="58" r="27" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="2"/><path d="M24 51 Q23 28 50 27 Q77 28 76 51 L70 51 L66 44 L60 51 L55 44 L49 51 L44 44 L39 51 L34 44 L29 51Z" fill="#1e1b4b"/><ellipse cx="40" cy="60" rx="4.2" ry="5.2" fill="#1e40af"/><circle cx="41.4" cy="58" r="1.4" fill="#fff"/><ellipse cx="60" cy="60" rx="4.2" ry="5.2" fill="#1e40af"/><circle cx="61.4" cy="58" r="1.4" fill="#fff"/><path d="M42 72 Q50 77 58 72" stroke="#5b3a1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol><symbol id="f-kid" viewBox="0 0 100 100"><path d="M24 60 Q20 46 28 40 L30 58Z M76 60 Q80 46 72 40 L70 58Z" fill="#78350f"/><circle cx="50" cy="58" r="27" fill="#fcd9b6" stroke="#5b3a1e" stroke-width="2"/><path d="M28 52 Q36 46 44 50 Q50 44 58 50 Q66 46 72 52 Q70 47 50 45 Q30 47 28 52Z" fill="#78350f"/><path d="M23 50 Q23 25 50 24 Q77 25 77 50 Q50 40 23 50Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/><circle cx="38" cy="35" r="2.2" fill="#fff"/><circle cx="52" cy="31" r="2.2" fill="#fff"/><circle cx="64" cy="37" r="2.2" fill="#fff"/><circle cx="45" cy="42" r="1.8" fill="#fff"/><path d="M75 44 L92 36 L88 49 Z M75 47 L90 57 L80 59Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.6" stroke-linejoin="round"/><path d="M26 47 L75 63" stroke="#111" stroke-width="2.2"/><ellipse cx="40" cy="58" rx="8" ry="7" fill="#111"/><ellipse cx="60" cy="58" rx="4" ry="5" fill="#1f2937"/><circle cx="61.5" cy="56" r="1.4" fill="#fff"/><path d="M35 70 Q50 86 65 70 Z" fill="#7f1d1d" stroke="#5b3a1e" stroke-width="2" stroke-linejoin="round"/><path d="M36.5 71 Q50 76 63.5 71 L62.5 74 Q50 79 37.5 74Z" fill="#fff"/><path d="M50 73 L50 77.5" stroke="#7f1d1d" stroke-width="1.6"/></symbol><symbol id="f-unknown" viewBox="0 0 100 100"><circle cx="50" cy="56" r="27" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M41 47 Q41 36 51 36 Q61 36 61 45 Q61 51 53 54 L52 62" stroke="#94a3b8" stroke-width="5.5" fill="none" stroke-linecap="round"/><circle cx="52" cy="72" r="3.6" fill="#94a3b8"/></symbol><symbol id="ship-sym" viewBox="0 0 205 160"><path d="M100 8 L14 106 M100 8 L188 98 M46 40 L14 106 M46 40 L100 8" stroke="#78716c" stroke-width="1.1" fill="none"/><rect x="97" y="6" width="6" height="104" fill="#78350f"/><rect x="43.5" y="38" width="5" height="70" fill="#78350f"/><rect x="70" y="20" width="60" height="3.5" rx="1.5" fill="#78350f"/><path d="M103 7 L136 10 Q129 16 136 23 L103 21Z" fill="#111"/><circle cx="115" cy="14" r="3.2" fill="#fff"/><path d="M110 18 L120 18" stroke="#fff" stroke-width="1.4"/><path d="M48.5 38 L64 41 L48.5 45Z" fill="#dc2626"/><path d="M72 23 Q100 17 128 23 Q137 53 128 84 Q100 78 72 84 Q63 53 72 23Z" fill="#fffbeb" stroke="#a8a29e" stroke-width="2"/><path d="M84 24 Q80 54 84 81 M116 24 Q120 54 116 81" stroke="#e7e5e4" stroke-width="1.5" fill="none"/><g transform="translate(100 55) scale(1.05)"><path d="M-19 5 L19 21 M19 5 L-19 21" stroke="#111" stroke-width="4.5" stroke-linecap="round"/><path d="M-12 -2 Q-12 -16 0 -16 Q12 -16 12 -2 Q12 6 6 8 L6 13 L-6 13 L-6 8 Q-12 6 -12 -2Z" fill="#111"/><circle cx="-5" cy="-3" r="3.2" fill="#fffbeb"/><circle cx="5" cy="-3" r="3.2" fill="#fffbeb"/><path d="M-1.5 4 L0 2 L1.5 4Z" fill="#fffbeb"/><path d="M-3 11 L-3 13 M0 11 L0 13 M3 11 L3 13" stroke="#fffbeb" stroke-width="1"/><path d="M-9 -13 Q-9 -25 0 -25 Q9 -25 9 -13Z" fill="#fde047" stroke="#a16207" stroke-width="1"/><rect x="-9" y="-17.5" width="18" height="3.5" fill="#dc2626"/><ellipse cx="0" cy="-13" rx="18" ry="4" fill="#facc15" stroke="#a16207" stroke-width="1"/></g><path d="M30 47 Q46 43 62 47 Q67 69 62 91 Q46 87 30 91 Q25 69 30 47Z" fill="#fffbeb" stroke="#a8a29e" stroke-width="2"/><path d="M32 60 Q46 57 60 60" stroke="#dc2626" stroke-width="4" fill="none"/><path d="M6 110 L5 86 L36 84 L38 108Z" fill="#b45309" stroke="#5b3a1e" stroke-width="2"/><rect x="13" y="91" width="8" height="8" rx="1.5" fill="#fde68a" stroke="#5b3a1e" stroke-width="1.5"/><rect x="25" y="90" width="7" height="8" rx="1.5" fill="#fde68a" stroke="#5b3a1e" stroke-width="1.5"/><path d="M3 86 L38 83" stroke="#5b3a1e" stroke-width="3" stroke-linecap="round"/><path d="M8 110 L8 102 M30 109 L30 101 M52 108 L52 100 M74 107 L74 99 M96 106 L96 98 M118 105 L118 97 M140 104 L140 96 M162 103 L162 95 M184 102 L184 94" stroke="#5b3a1e" stroke-width="2"/><path d="M6 102 L188 94" stroke="#5b3a1e" stroke-width="2.6" stroke-linecap="round"/><path d="M4 110 L192 101 Q189 138 162 150 L48 153 Q16 145 4 110Z" fill="#b45309" stroke="#5b3a1e" stroke-width="2.5" stroke-linejoin="round"/><path d="M5 113 L191 104 L190.5 111 L7 120Z" fill="#facc15"/><path d="M14 129 Q100 126 186 120 M24 141 Q100 139 176 133" stroke="#78350f" stroke-width="1.6" fill="none"/><path d="M60 123 L60 151 M110 121 L110 151 M150 119 L150 147" stroke="#78350f" stroke-width="1" opacity=".6"/><circle cx="45" cy="131" r="5" fill="#fde68a" stroke="#5b3a1e" stroke-width="2"/><circle cx="85" cy="130" r="5" fill="#fde68a" stroke="#5b3a1e" stroke-width="2"/><circle cx="125" cy="128" r="5" fill="#fde68a" stroke="#5b3a1e" stroke-width="2"/><g transform="translate(193 98)"><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(0)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(30)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(60)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(90)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(120)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(150)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(180)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(210)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(240)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(270)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(300)"/><path d="M0 -15 L3 -9 L-3 -9Z" fill="#f59e0b" transform="rotate(330)"/><circle r="9.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.8"/><circle cx="-3" cy="-2" r="1.3" fill="#5b3a1e"/><circle cx="3" cy="-2" r="1.3" fill="#5b3a1e"/><path d="M-4 2.5 Q0 6.5 4 2.5" stroke="#5b3a1e" stroke-width="1.4" fill="none"/></g></symbol></defs></svg>
+
+<!-- ══ כותרת ══ -->
+<div class="header35">
+  <span class="float-icon" style="--dur:5s;--del:0s;right:8%">👒</span>
+  <span class="float-icon" style="--dur:6s;--del:1.5s;right:24%">⚓</span>
+  <span class="float-icon" style="--dur:4.5s;--del:0.8s;right:50%">🗺️</span>
+  <span class="float-icon" style="--dur:5.5s;--del:2s;right:70%">🍖</span>
+  <span class="float-icon" style="--dur:4s;--del:3s;right:88%">⛵</span>
+  <div class="header-wave"></div>
+  <div class="header-inner">
+    <div class="header-eyebrow">🏴‍☠️ שִׁיעוּר מְיֻחָד — וַאן פִּיס</div>
+    <h1>חֲבוּרַת כּוֹבַע הַקַּשׁ</h1>
+    <div class="header-sub">מַסָּע בְּעִקְבוֹת הָאוֹצָר הַגָּדוֹל בְּיוֹתֵר בָּעוֹלָם</div>
+    <div class="header-badge">🎯 כִּיתָה ה׳ &nbsp;|&nbsp; שֵׁם הַתֹּאַר — הַשְׁוָאָה וְהַפְלָגָה</div>
+  </div>
+</div>
+<div class="header-flag-strip35"></div>
+<nav class="lesson-nav35">
+  <span class="nav-current">👒 שִׁיעוּר מְיֻחָד ◀</span>
+</nav>
+
+<div class="container">
+
+  <!-- ══ חלק א: קריאה ══ -->
+  <div class="section-title">📖 קְרִיאָה</div>
+  <div class="story-box">
+    <p>לִפְנֵי שָׁנִים רַבּוֹת חַי בָּעוֹלָם פִּירָאט בְּשֵׁם גּוֹל דִּי רוֹגֶ׳ר. הוּא הָיָה הַפִּירָאט <span class="highlight">הַמְפֻרְסָם בְּיוֹתֵר</span> בָּעוֹלָם, וְכֻלָּם קָרְאוּ לוֹ ״מֶלֶךְ הַפִּירָאטִים״. לִפְנֵי מוֹתוֹ הוּא סִיפֵּר שֶׁהִשְׁאִיר אֶת כָּל הָאוֹצָר שֶׁלּוֹ בְּמָקוֹם אֶחָד. הָאוֹצָר הַזֶּה נִקְרָא ״וַאן פִּיס״, וּמֵאָז אַלְפֵי פִּירָאטִים יָצְאוּ לְחַפֵּשׂ אוֹתוֹ.</p>
+    <p>אֶחָד מֵהֶם הָיָה נַעַר בְּשֵׁם מַנְקִי דִּי לוּפִי. בְּהַתְחָלָה לוּפִי לֹא הָיָה הַפִּירָאט <span class="highlight">הֶחָזָק בְּיוֹתֵר</span>, אֲבָל הוּא הָיָה <span class="highlight">אַמִּיץ יוֹתֵר מִכֻּלָּם</span>. הַחֲלוֹם שֶׁלּוֹ הָיָה לִמְצוֹא אֶת הַוַּאן פִּיס וְלִהְיוֹת מֶלֶךְ הַפִּירָאטִים הַבָּא. עַל רֹאשׁוֹ הוּא חָבַשׁ כּוֹבַע קַשׁ צָהֹב, מַתָּנָה מִפִּירָאט גָּדוֹל בְּשֵׁם שַׁאנְקְס. לוּפִי הִבְטִיחַ לְהַחְזִיר לוֹ אֶת הַכּוֹבַע יוֹם אֶחָד, כְּשֶׁיִּהְיֶה פִּירָאט גָּדוֹל בְּעַצְמוֹ.</p>
+    <p>כְּשֶׁלּוּפִי הָיָה יֶלֶד, הוּא אָכַל בְּטָעוּת פְּרִי מוּזָר: פְּרִי הַגּוּמִי. מֵאָז הַגּוּף שֶׁלּוֹ נִמְתַּח כְּמוֹ גּוּמִי, וְהַיָּדַיִם שֶׁלּוֹ יָכְלוּ לִהְיוֹת <span class="highlight">אֲרֻכּוֹת יוֹתֵר מֵהַתֹּרֶן</span> שֶׁל הַסְּפִינָה! אֲבָל לַפְּרִי הָיָה גַּם חִסָּרוֹן: מִי שֶׁאָכַל אוֹתוֹ, כְּבָר לֹא יָכֹל לִשְׂחוֹת. זֶה הָיָה מַצְחִיק, כִּי לוּפִי רָצָה לִהְיוֹת פִּירָאט, וּבַמַּיִם הוּא שָׁקַע כְּמוֹ אֶבֶן.</p>
+    <p>לוּפִי יָדַע שֶׁהוּא לֹא יַצְלִיחַ לְבַד, וְלָכֵן אָסַף צֶוֶת. הָרִאשׁוֹן שֶׁהִצְטָרֵף הָיָה זוֹרוֹ, לוֹחֵם שֶׁנִּלְחַם בְּשָׁלוֹשׁ חֲרָבוֹת בְּבַת אַחַת. הַחֲלוֹם שֶׁל זוֹרוֹ הָיָה לִהְיוֹת הַסַּיָּף <span class="highlight">הַטּוֹב בְּיוֹתֵר</span> בָּעוֹלָם. רַק בְּדָבָר אֶחָד זוֹרוֹ הָיָה <span class="highlight">גָּרוּעַ יוֹתֵר</span> מִכֻּלָּם: הוּא הָלַךְ לְאִבּוּד כִּמְעַט בְּכָל מָקוֹם, אֲפִילּוּ עַל הַסְּפִינָה!</p>
+    <figure class="story-illus">
+      <svg viewBox="0 0 640 320" role="img" aria-label="סְפִינַת פִּירָאטִים עִם דֶּגֶל כּוֹבַע הַקַּשׁ מַפְלִיגָה בַּיָּם, וְלוּפִי עוֹמֵד עַל הַחַרְטוֹם"><defs><linearGradient id="st-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset=".55" stop-color="#7dd3fc"/><stop offset="1" stop-color="#fef3c7"/></linearGradient><linearGradient id="st-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#0c4a6e"/></linearGradient><radialGradient id="st-sun"><stop offset="0" stop-color="#fef9c3"/><stop offset=".35" stop-color="#fde047" stop-opacity=".7"/><stop offset="1" stop-color="#fde047" stop-opacity="0"/></radialGradient><linearGradient id="st-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0369a1" stop-opacity=".92"/><stop offset="1" stop-color="#0c4a6e"/></linearGradient></defs><rect width="640" height="320" fill="url(#st-sky)"/><circle cx="545" cy="70" r="85" fill="url(#st-sun)"/><circle cx="545" cy="70" r="26" fill="#fef08a"/><g transform="translate(105 62) scale(1.1)" fill="#fff" opacity="0.95"><ellipse cx="0" cy="0" rx="34" ry="12"/><circle cx="-14" cy="-6" r="13"/><circle cx="6" cy="-11" r="17"/><circle cx="24" cy="-4" r="11"/></g><g transform="translate(300 38) scale(0.8)" fill="#fff" opacity="0.95"><ellipse cx="0" cy="0" rx="34" ry="12"/><circle cx="-14" cy="-6" r="13"/><circle cx="6" cy="-11" r="17"/><circle cx="24" cy="-4" r="11"/></g><g transform="translate(445 112) scale(0.7)" fill="#fff" opacity="0.85"><ellipse cx="0" cy="0" rx="34" ry="12"/><circle cx="-14" cy="-6" r="13"/><circle cx="6" cy="-11" r="17"/><circle cx="24" cy="-4" r="11"/></g><g transform="translate(610 150) scale(0.6)" fill="#fff" opacity="0.8"><ellipse cx="0" cy="0" rx="34" ry="12"/><circle cx="-14" cy="-6" r="13"/><circle cx="6" cy="-11" r="17"/><circle cx="24" cy="-4" r="11"/></g><path transform="translate(215 78) scale(1)" d="M-10 0 Q-5 -6 0 0 Q5 -6 10 0" stroke="#334155" stroke-width="2" fill="none" stroke-linecap="round"/><path transform="translate(245 62) scale(0.8)" d="M-10 0 Q-5 -6 0 0 Q5 -6 10 0" stroke="#334155" stroke-width="2" fill="none" stroke-linecap="round"/><path transform="translate(392 58) scale(0.9)" d="M-10 0 Q-5 -6 0 0 Q5 -6 10 0" stroke="#334155" stroke-width="2" fill="none" stroke-linecap="round"/><path transform="translate(160 110) scale(0.6)" d="M-10 0 Q-5 -6 0 0 Q5 -6 10 0" stroke="#334155" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M470 226 L510 196 L540 210 L580 184 L640 214 L640 226Z" fill="#7dd3fc" opacity=".8"/><rect y="224" width="640" height="96" fill="url(#st-sea)"/><path d="M-10 228 Q20 196 70 200 Q110 180 150 204 Q175 214 186 228Z" fill="#4d7c0f"/><path d="M-10 228 Q80 214 186 228 Q90 234 -10 232Z" fill="#fde68a"/><g transform="translate(62 202) scale(0.95 0.95)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><g transform="translate(112 194) scale(-1.05 1.05)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><g transform="translate(140 208) scale(0.7 0.7)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><rect x="515.0" y="232" width="60" height="2.5" rx="1.2" fill="#fef08a" opacity="0.75"/><rect x="526.0" y="241" width="44" height="2.5" rx="1.2" fill="#fef08a" opacity="0.65"/><rect x="524.0" y="250" width="32" height="2.5" rx="1.2" fill="#fef08a" opacity="0.55"/><rect x="541.0" y="259" width="22" height="2.5" rx="1.2" fill="#fef08a" opacity="0.45"/><rect x="537.0" y="268" width="14" height="2.5" rx="1.2" fill="#fef08a" opacity="0.35"/><path d="M0 240 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0 q13.0 -3 26 0" fill="none" stroke="#bae6fd" stroke-width="2" opacity="0.55" stroke-linecap="round"/><path d="M13 256 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0 q16.0 -3 32 0" fill="none" stroke="#7dd3fc" stroke-width="2" opacity="0.45" stroke-linecap="round"/><g><use href="#ship-sym" x="168" y="66" width="307.5" height="240"/></g><g transform="translate(418 211) scale(1.45)"><path d="M-3 0 L-3 -9 M3 0 L3 -9" stroke="#fcd9b6" stroke-width="2.6" stroke-linecap="round"/><rect x="-5" y="-15" width="10" height="7" rx="2" fill="#1d4ed8"/><rect x="-5" y="-25" width="10" height="11" rx="2.5" fill="#dc2626"/><path d="M-5 -22 L-12 -30" stroke="#fcd9b6" stroke-width="2.6" stroke-linecap="round"/><path d="M5 -22 Q14 -26 18 -38" stroke="#fcd9b6" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="0" cy="-30" r="5.5" fill="#fcd9b6"/><path d="M-5 -33.5 L-6.5 -28 L-3 -31Z M5 -33.5 L6.5 -28 L3 -31Z" fill="#111"/><circle cx="-2" cy="-30.5" r=".8" fill="#111"/><circle cx="2" cy="-30.5" r=".8" fill="#111"/><path d="M-2.6 -28 Q0 -25.4 2.6 -28Z" fill="#7f1d1d"/><ellipse cx="0" cy="-34" rx="9" ry="2.2" fill="#facc15" stroke="#a16207" stroke-width=".8"/><path d="M-4.5 -34 Q-4.5 -40 0 -40 Q4.5 -40 4.5 -34Z" fill="#fde047" stroke="#a16207" stroke-width=".8"/><rect x="-4.5" y="-36" width="9" height="1.8" fill="#dc2626"/></g><path d="M0 282 Q40 274 80 282 T160 282 T240 282 T320 282 T400 282 T480 282 T560 282 T640 282 L640 320 L0 320Z" fill="url(#st-front)"/><path d="M168 281 Q190 270 214 281 Q236 271 260 280 Q300 272 340 280 Q380 271 420 279 Q448 270 476 278" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".9"/><path d="M478 276 Q500 266 520 276 M140 286 Q160 280 176 286" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/><path d="M0 298 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.5" stroke-linecap="round"/><path d="M17 312 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0 q19.0 -2.5 38 0" fill="none" stroke="#0ea5e9" stroke-width="2" opacity="0.45" stroke-linecap="round"/></svg>
+      <figcaption>לוּפִי עַל הַסְּפִינָה. עַל הַמִּפְרָשׂ: הַדֶּגֶל שֶׁל חֲבוּרַת כּוֹבַע הַקַּשׁ</figcaption>
+    </figure>
+    <p>אַחֲרָיו הִצְטָרְפוּ עוֹד חֲבֵרִים. נָאמִי, הַנַּוָּטִית, הָיְתָה <span class="highlight">חֲכָמָה יוֹתֵר</span> מִכָּל הַצֶּוֶת בְּכָל מָה שֶׁקָּשׁוּר לְמַפּוֹת וּלְמֶזֶג אֲוִיר. אוּסוֹפּ, בַּעַל הָאַף הָאָרֹךְ, אָהַב לְסַפֵּר סִיפּוּרִים מֻגְזָמִים, אֲבָל עִם הַקֶּלַע שֶׁלּוֹ הוּא הָיָה הַצַּלָּף <span class="highlight">הַמְדֻיָּק בְּיוֹתֵר</span> בַּצֶּוֶת. סַאנְגִ׳י, הַטַּבָּח, בִּשֵּׁל אֶת הָאֹכֶל <span class="highlight">הֲכִי טָעִים</span> בַּיָּם. הוּא נִלְחַם רַק בָּרַגְלַיִם, כִּי הוּא רָצָה לִשְׁמוֹר עַל הַיָּדַיִם שֶׁלּוֹ לְבִשּׁוּל.</p>
+    <p>בַּהֶמְשֵׁךְ הִצְטָרְפוּ עוֹד אַרְבָּעָה. צ׳וֹפֶּר הָיָה אַיַּל צָפוֹן קָטָן וְגַם רוֹפֵא. רוֹבִּין יָדְעָה לִקְרוֹא כְּתָב עַתִּיק שֶׁאַף אֶחָד אַחֵר לֹא הֵבִין. פְרַנְקִי בָּנָה לָהֶם סְפִינָה חֲדָשָׁה. בְּרוּק, שֶׁלֶד מְדַבֵּר, נִיגֵּן לָהֶם מוּזִיקָה. הַצֶּוֶת שֶׁל לוּפִי הָיָה אוּלַי הַצֶּוֶת <span class="highlight">הַמּוּזָר בְּיוֹתֵר</span> בַּיָּם, אֲבָל גַּם <span class="highlight">הַמְאֻחָד בְּיוֹתֵר</span>.</p>
+    <p>בָּעוֹלָם שֶׁל וַאן פִּיס, הַמֶּמְשָׁלָה תָּלְתָה כְּרָזוֹת ״מְבֻקָּשׁ״ עִם תְּמוּנָה שֶׁל כָּל פִּירָאט וּפְרָס עַל רֹאשׁוֹ. כְּכָל שֶׁהַפִּירָאט הָיָה <span class="highlight">מְסֻכָּן יוֹתֵר</span>, כָּךְ הַפְּרָס עָלָיו הָיָה <span class="highlight">גָּבוֹהַּ יוֹתֵר</span>. הַפְּרָס עַל לוּפִי הָיָה <span class="highlight">הַגָּבוֹהַּ בְּיוֹתֵר</span> בַּצֶּוֶת, וְהַפְּרָס עַל זוֹרוֹ הָיָה גָּבוֹהַּ יוֹתֵר מֵהַפְּרָס עַל סַאנְגִ׳י, וְזֶה הִרְגִּיז אֶת סַאנְגִ׳י מְאוֹד! וְהַפְּרָס עַל צ׳וֹפֶּר? הוּא הָיָה <span class="highlight">הַנָּמוּךְ בְּיוֹתֵר</span>, כִּי כֻּלָּם חָשְׁבוּ שֶׁצ׳וֹפֶּר הוּא סְתָם חַיַּת הַמַּחְמָד שֶׁל הַצֶּוֶת.</p>
+    <figure class="story-illus wall"><svg viewBox="0 0 640 310" role="img" aria-label="אַרְבַּע כְּרָזוֹת מְבֻקָּשׁ עַל קִיר עֵץ: לוּפִי, זוֹרוֹ, סַאנְגִ׳י וְצ׳וֹפֶּר, וּמִתַּחַת לְכָל כְּרָזָה עֲרֵמַת מַטְבְּעוֹת לְפִי גֹּדֶל הַפְּרָס"><defs><linearGradient id="bw-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbefd2"/><stop offset="1" stop-color="#e8cf98"/></linearGradient></defs><rect width="640" height="310" rx="14" fill="#9a5a24"/><path d="M0 0 L640 0" stroke="#7c4417" stroke-width="2"/><path d="M20 12 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 31 L640 31" stroke="#7c4417" stroke-width="2"/><path d="M237 43 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 62 L640 62" stroke="#7c4417" stroke-width="2"/><path d="M454 74 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 93 L640 93" stroke="#7c4417" stroke-width="2"/><path d="M111 105 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 124 L640 124" stroke="#7c4417" stroke-width="2"/><path d="M328 136 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 155 L640 155" stroke="#7c4417" stroke-width="2"/><path d="M545 167 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 186 L640 186" stroke="#7c4417" stroke-width="2"/><path d="M202 198 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 217 L640 217" stroke="#7c4417" stroke-width="2"/><path d="M419 229 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 248 L640 248" stroke="#7c4417" stroke-width="2"/><path d="M76 260 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><path d="M0 279 L640 279" stroke="#7c4417" stroke-width="2"/><path d="M293 291 q20 -4 40 0" stroke="#86501f" stroke-width="1.5" fill="none"/><rect x="0" y="276" width="640" height="34" fill="#6b3a12"/><rect x="0" y="272" width="640" height="6" fill="#4a280c"/><g transform="rotate(-2 560 90)"><rect x="503" y="18" width="120" height="150" fill="#000" opacity=".22"/><rect x="500" y="14" width="120" height="150" fill="url(#bw-paper)" stroke="#7c4a1e" stroke-width="2"/><text x="560" y="36" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-weight="700" font-size="17" fill="#3b2410">מְבֻקָּשׁ</text><rect x="518" y="44" width="84" height="84" fill="#ead6a8" stroke="#7c4a1e" stroke-width="1.6"/><use href="#f-luffy" x="518" y="42" width="84" height="84"/><text x="560" y="150" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="15" fill="#3b2410">לוּפִי</text><circle cx="560" cy="20" r="4" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/></g><ellipse cx="560" cy="269" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="266" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="260" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="257" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="251" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="248" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="242" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="239" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="233" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="230" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="224" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="221" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="215" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="212" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="560" cy="206" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="560" cy="203" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><path d="M553 202 l3 -3 l3 3 l3 -3 l3 3" stroke="#a16207" stroke-width="1" fill="none" opacity=".6"/><text x="560" y="298" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="14" fill="#fde68a">הַגָּבוֹהַּ בְּיוֹתֵר</text><g transform="rotate(1.5 420 90)"><rect x="363" y="18" width="120" height="150" fill="#000" opacity=".22"/><rect x="360" y="14" width="120" height="150" fill="url(#bw-paper)" stroke="#7c4a1e" stroke-width="2"/><text x="420" y="36" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-weight="700" font-size="17" fill="#3b2410">מְבֻקָּשׁ</text><rect x="378" y="44" width="84" height="84" fill="#ead6a8" stroke="#7c4a1e" stroke-width="1.6"/><use href="#f-zoro" x="378" y="42" width="84" height="84"/><text x="420" y="150" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="15" fill="#3b2410">זוֹרוֹ</text><circle cx="420" cy="20" r="4" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/></g><ellipse cx="420" cy="269" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="420" cy="266" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="420" cy="260" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="420" cy="257" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="420" cy="251" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="420" cy="248" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="420" cy="242" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="420" cy="239" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="420" cy="233" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="420" cy="230" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="420" cy="224" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="420" cy="221" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><path d="M413 220 l3 -3 l3 3 l3 -3 l3 3" stroke="#a16207" stroke-width="1" fill="none" opacity=".6"/><text x="420" y="298" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="14" fill="#fde68a">גָּבוֹהַּ מִסַּאנְגִ׳י</text><g transform="rotate(-1 280 90)"><rect x="223" y="18" width="120" height="150" fill="#000" opacity=".22"/><rect x="220" y="14" width="120" height="150" fill="url(#bw-paper)" stroke="#7c4a1e" stroke-width="2"/><text x="280" y="36" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-weight="700" font-size="17" fill="#3b2410">מְבֻקָּשׁ</text><rect x="238" y="44" width="84" height="84" fill="#ead6a8" stroke="#7c4a1e" stroke-width="1.6"/><use href="#f-sanji" x="238" y="42" width="84" height="84"/><text x="280" y="150" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="15" fill="#3b2410">סַאנְגִ׳י</text><circle cx="280" cy="20" r="4" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M316 52 l6 -6 m-6 0 l6 6 m3 -3 l6 0 m-3 -3 l0 6" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round" transform="rotate(20 320 52)"/></g><ellipse cx="280" cy="269" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="280" cy="266" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="280" cy="260" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="280" cy="257" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="280" cy="251" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="280" cy="248" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="280" cy="242" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="280" cy="239" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><ellipse cx="280" cy="233" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="280" cy="230" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><path d="M273 229 l3 -3 l3 3 l3 -3 l3 3" stroke="#a16207" stroke-width="1" fill="none" opacity=".6"/><g transform="rotate(2 140 90)"><rect x="83" y="18" width="120" height="150" fill="#000" opacity=".22"/><rect x="80" y="14" width="120" height="150" fill="url(#bw-paper)" stroke="#7c4a1e" stroke-width="2"/><text x="140" y="36" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-weight="700" font-size="17" fill="#3b2410">מְבֻקָּשׁ</text><rect x="98" y="44" width="84" height="84" fill="#ead6a8" stroke="#7c4a1e" stroke-width="1.6"/><use href="#f-chopper" x="98" y="42" width="84" height="84"/><text x="140" y="150" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="15" fill="#3b2410">צ׳וֹפֶּר</text><circle cx="140" cy="20" r="4" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/></g><ellipse cx="140" cy="269" rx="22" ry="6.5" fill="#a16207"/><ellipse cx="140" cy="266" rx="22" ry="6.5" fill="#facc15" stroke="#a16207" stroke-width="1.3"/><path d="M133 265 l3 -3 l3 3 l3 -3 l3 3" stroke="#a16207" stroke-width="1" fill="none" opacity=".6"/><text x="140" y="298" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="14" fill="#fde68a">הַנָּמוּךְ בְּיוֹתֵר</text></svg><figcaption>כְּכָל שֶׁהָעֲרֵמָה גְּבוֹהָה יוֹתֵר, כָּךְ הַפְּרָס גָּבוֹהַּ יוֹתֵר</figcaption></figure>
+    <p>הַמַּסָּע שֶׁל חֲבוּרַת כּוֹבַע הַקַּשׁ עוֹד לֹא נִגְמַר. הֵם הִפְלִיגוּ לַיַּמִּים <span class="highlight">הַמְסֻכָּנִים בְּיוֹתֵר</span>, וּפָגְשׁוּ אוֹיְבִים <span class="highlight">חֲזָקִים יוֹתֵר</span> מֵהֶם. אֲבָל לוּפִי לֹא וִיתֵּר אַף פַּעַם. פַּעַם הוּא אָמַר שֶׁהוּא לֹא יוֹדֵעַ לְהִשְׁתַּמֵּשׁ בְּחֶרֶב, לֹא יוֹדֵעַ לְנַוֵּט וְלֹא יוֹדֵעַ לְבַשֵּׁל, וְלָכֵן הוּא צָרִיךְ אֶת הַחֲבֵרִים שֶׁלּוֹ. בִּשְׁבִיל לוּפִי, הַחֲבֵרִים הָיוּ <span class="highlight">חֲשׁוּבִים יוֹתֵר</span> מִכָּל זָהָב. וְאוּלַי זֶה הָאוֹצָר הָאֲמִיתִּי.</p>
+  </div>
+
+  <!-- ══ חלק ב: אוצר מילים ══ -->
+  <div class="section-title">📝 אוֹצַר מִלִּים</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><div class="heb">פִּירָאט</div><div class="eng">pirate</div></div>
+    <div class="vocab-card"><div class="heb">צֶוֶת</div><div class="eng">crew</div></div>
+    <div class="vocab-card"><div class="heb">אוֹצָר</div><div class="eng">treasure</div></div>
+    <div class="vocab-card"><div class="heb">נַוָּטִית</div><div class="eng">navigator (f.)</div></div>
+    <div class="vocab-card"><div class="heb">סַיָּף</div><div class="eng">swordsman</div></div>
+    <div class="vocab-card"><div class="heb">צַלָּף</div><div class="eng">sniper, sharpshooter</div></div>
+    <div class="vocab-card"><div class="heb">תֹּרֶן</div><div class="eng">mast (of a ship)</div></div>
+    <div class="vocab-card"><div class="heb">כְּרָזַת מְבֻקָּשׁ</div><div class="eng">wanted poster</div></div>
+    <div class="vocab-card"><div class="heb">חִסָּרוֹן</div><div class="eng">disadvantage, downside</div></div>
+    <div class="vocab-card"><div class="heb">מְאֻחָד</div><div class="eng">united, close together</div></div>
+  </div>
+
+  <!-- ══ חלק ג: משחק הבנת הנקרא ══ -->
+  <div class="section-title">🎮 מִשְׂחַק הֲבָנַת הַנִּקְרָא — גַּיֵּס אֶת הַצֶּוֶת!</div>
+  <div class="game-box">
+    <div class="game-title">👒 גַּיֵּס אֶת הַצֶּוֶת!</div>
+    <div class="game-subtitle">לוּפִי לְבַד עַל הַסְּפִינָה. עַל כָּל תְּשׁוּבָה נְכוֹנָה מִצְטָרֵף חָבֵר חָדָשׁ לַצֶּוֶת.</div>
+    <div class="progress-dots" id="comp-dots"></div>
+    <div class="game-scene" id="comp-scene">
+      <div class="crew-row" id="crew-row">
+        <div class="crew-slot captain"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#f-luffy"/></svg><span class="cname">לוּפִי</span></div>
+      </div>
+      <div class="scene-msg" id="crew-msg">הַקַּפִּיטָן מְחַכֶּה לַצֶּוֶת שֶׁלּוֹ...</div>
+    </div>
+    <div class="q-text" id="comp-q"></div>
+    <div class="opts" id="comp-opts"></div>
+    <div class="explanation" id="comp-exp"></div>
+    <button class="submit-btn" id="comp-submit" disabled onclick="mcSubmit(COMP)">בְּדֹק ✓</button>
+    <button class="next-btn" id="comp-next" onclick="mcNext(COMP)">הַשְּׁאֵלָה הַבָּאָה ←</button>
+    <div class="result-banner" id="comp-result"></div>
+  </div>
+
+  <!-- ══ חלק ד: דקדוק ══ -->
+  <div class="section-title">📚 דִּקְדּוּק — שֵׁם הַתֹּאַר: הַשְׁוָאָה וְהַפְלָגָה</div>
+  <div class="grammar-box">
+    <h3>אֵיךְ מַשְׁוִים? יוֹתֵר, פָּחוֹת, כְּמוֹ, הֲכִי וּבְיוֹתֵר</h3>
+    <p>כְּשֶׁרוֹצִים לְהַשְׁווֹת בֵּין שְׁנַיִם, מוֹסִיפִים לְשֵׁם הַתֹּאַר אֶת הַמִּלָּה <b>יוֹתֵר</b> אוֹ <b>פָּחוֹת</b>, וְאַחֲרֶיהָ אֶת מִי שֶׁמַּשְׁוִים אֵלָיו עִם <b>מִ־</b> אוֹ <b>מֵ־</b>. כְּשֶׁמִּישֶׁהוּ הוּא ״מִסְפָּר 1״ מִכֻּלָּם, מִשְׁתַּמְּשִׁים בַּמִּלָּה <b>הֲכִי</b> אוֹ בַּמִּלָּה <b>בְּיוֹתֵר</b>. זוֹ דַּרְגַּת הַהַפְלָגָה.</p>
+    <table class="gram-table">
+      <tr><th>דַּרְגָּה</th><th>מִבְנֶה</th><th>דֻּגְמָה</th></tr>
+      <tr><td>רְגִילָה</td><td>שֵׁם תֹּאַר</td><td>זוֹרוֹ חָזָק.</td></tr>
+      <tr><td>הַשְׁוָאָה (יוֹתֵר)</td><td>תֹּאַר + יוֹתֵר + מִ־/מֵ־</td><td>זוֹרוֹ חָזָק יוֹתֵר מֵאוּסוֹפּ.</td></tr>
+      <tr><td>הַשְׁוָאָה (פָּחוֹת)</td><td>פָּחוֹת + תֹּאַר + מִ־/מֵ־</td><td>אוּסוֹפּ פָּחוֹת אַמִּיץ מִלּוּפִי.</td></tr>
+      <tr><td>שִׁוְיוֹן</td><td>תֹּאַר + כְּמוֹ</td><td>סַאנְגִ׳י חָזָק כְּמוֹ זוֹרוֹ.</td></tr>
+      <tr><td>הַפְלָגָה (בְּדִבּוּר)</td><td>הֲכִי + תֹּאַר</td><td>לוּפִי הֲכִי אַמִּיץ.</td></tr>
+      <tr><td>הַפְלָגָה (בִּכְתִיבָה)</td><td>תֹּאַר + בְּיוֹתֵר</td><td>הַפְּרָס הַגָּבוֹהַּ בְּיוֹתֵר.</td></tr>
+    </table>
+    <div class="rule-note">⚖️ <b>הַתְאָמָה:</b> גַּם בְּהַשְׁוָאָה, שֵׁם הַתֹּאַר מַתְאִים לְשֵׁם הָעֶצֶם בְּמִין וּבְמִסְפָּר:<br>
+      <span class="ex-chip">נָאמִי חֲכָמָה יוֹתֵר</span>
+      <span class="ex-chip">הָאוֹיְבִים חֲזָקִים יוֹתֵר</span>
+      <span class="ex-chip">הַמַּפּוֹת הַמְדֻיָּקוֹת בְּיוֹתֵר</span></div>
+    <div class="rule-note">✍️ <b>מִ־ אוֹ מֵ־?</b> בְּדֶרֶךְ כְּלָל כּוֹתְבִים <b>מִ־</b>, וּבָאוֹת שֶׁאַחֲרֶיהָ יֵשׁ דָּגֵשׁ: מִזּוֹרוֹ, מִלּוּפִי, מִכֻּלָּם. לִפְנֵי <b>א, ה, ח, ע, ר</b> כּוֹתְבִים בְּדֶרֶךְ כְּלָל <b>מֵ־</b>: מֵאוּסוֹפּ, מֵהַפְּרָס, מֵרוֹבִּין.</div>
+    <div class="rule-note">🏆 <b>הֲכִי אוֹ בְּיוֹתֵר?</b> <b>הֲכִי</b> בָּא <u>לִפְנֵי</u> הַתֹּאַר, וְהוּא שַׁיָּךְ לְשָׂפָה מְדֻבֶּרֶת. <b>בְּיוֹתֵר</b> בָּא <u>אַחֲרֵי</u> הַתֹּאַר, וְהוּא שַׁיָּךְ לְשָׂפָה כְּתוּבָה. כְּשֶׁשֵּׁם הָעֶצֶם מְיֻדָּע (עִם ה׳), גַּם הַתֹּאַר מְקַבֵּל ה׳:<br>
+      <span class="ex-chip">הַסְּפִינָה הַמְהִירָה בְּיוֹתֵר</span>
+      <span class="ex-chip">הַפִּירָאט הֶחָזָק בְּיוֹתֵר</span><br>
+      ⛔ לֹא מְחַבְּרִים אֶת שְׁנֵיהֶם: לֹא אוֹמְרִים ״הֲכִי חָזָק בְּיוֹתֵר״.</div>
+  </div>
+
+  <!-- ══ חלק ה: משחק דקדוק ══ -->
+  <div class="section-title">✏️ מִשְׂחַק דִּקְדּוּק — מַפַּת הָאוֹצָר</div>
+  <div class="game-box">
+    <div class="game-title">🗺️ מַפַּת הָאוֹצָר</div>
+    <div class="game-subtitle">עַל כָּל תְּשׁוּבָה נְכוֹנָה הַסְּפִינָה מַפְלִיגָה עוֹד תַּחֲנָה. הַגַּע עַד הָאִיקְס וּמְצָא אֶת הָאוֹצָר!</div>
+    <div class="progress-dots" id="gram-dots"></div>
+    <div class="game-scene" id="gram-scene">
+      <svg viewBox="0 0 600 240" role="img" aria-label="מַפַּת אוֹצָר עַתִּיקָה עִם אִיִּים, מִפְלֶצֶת יָם, מְעַרְבֹּלֶת וּסְפִינָה" style="width:100%;max-width:600px;height:auto"><defs><radialGradient id="mp-paper" cx=".5" cy=".5" r=".75"><stop offset="0" stop-color="#fbf0d4"/><stop offset=".7" stop-color="#efd9a6"/><stop offset="1" stop-color="#c99a5b"/></radialGradient><radialGradient id="mp-glow"><stop offset="0" stop-color="#fde047" stop-opacity=".95"/><stop offset="1" stop-color="#fde047" stop-opacity="0"/></radialGradient></defs><path d="M6.0 5.6 L20.0 6.5 L34.0 9.4 L48.0 5.7 L62.0 6.1 L76.0 6.7 L90.0 3.5 L104.0 6.1 L118.0 7.0 L132.0 8.3 L146.0 2.8 L160.0 4.4 L174.0 2.7 L188.0 8.5 L202.0 7.5 L216.0 2.3 L230.0 9.9 L244.0 9.7 L258.0 7.2 L272.0 6.9 L286.0 3.3 L300.0 2.1 L314.0 6.2 L328.0 2.5 L342.0 3.5 L356.0 3.9 L370.0 2.2 L384.0 5.7 L398.0 5.5 L412.0 8.7 L426.0 6.2 L440.0 7.1 L454.0 6.0 L468.0 7.3 L482.0 5.7 L496.0 4.2 L510.0 10.0 L524.0 10.0 L538.0 8.7 L552.0 7.7 L566.0 4.5 L580.0 3.8 L592.3 6.0 L590.6 20.0 L596.1 34.0 L593.2 48.0 L596.8 62.0 L593.1 76.0 L597.7 90.0 L596.8 104.0 L590.0 118.0 L591.7 132.0 L597.3 146.0 L593.8 160.0 L597.8 174.0 L593.2 188.0 L590.6 202.0 L595.0 216.0 L596.2 230.0 L594.0 232.2 L580.0 230.7 L566.0 232.7 L552.0 237.7 L538.0 236.1 L524.0 230.9 L510.0 232.0 L496.0 230.8 L482.0 230.5 L468.0 236.4 L454.0 231.4 L440.0 234.5 L426.0 233.6 L412.0 231.5 L398.0 235.9 L384.0 231.0 L370.0 235.1 L356.0 230.9 L342.0 233.4 L328.0 231.7 L314.0 232.2 L300.0 237.8 L286.0 236.4 L272.0 232.4 L258.0 237.1 L244.0 231.7 L230.0 233.2 L216.0 236.8 L202.0 235.1 L188.0 230.8 L174.0 237.9 L160.0 231.7 L146.0 232.1 L132.0 236.2 L118.0 232.6 L104.0 232.4 L90.0 230.6 L76.0 230.7 L62.0 234.7 L48.0 231.9 L34.0 234.8 L20.0 233.0 L5.6 234.0 L9.7 220.0 L5.9 206.0 L6.6 192.0 L8.9 178.0 L3.5 164.0 L3.2 150.0 L9.3 136.0 L8.5 122.0 L4.0 108.0 L3.5 94.0 L7.9 80.0 L9.5 66.0 L3.6 52.0 L9.6 38.0 L9.1 24.0 L6.8 10.0Z" fill="#8b5a2b" opacity=".35" transform="translate(3 4)"/><path d="M6.0 5.6 L20.0 6.5 L34.0 9.4 L48.0 5.7 L62.0 6.1 L76.0 6.7 L90.0 3.5 L104.0 6.1 L118.0 7.0 L132.0 8.3 L146.0 2.8 L160.0 4.4 L174.0 2.7 L188.0 8.5 L202.0 7.5 L216.0 2.3 L230.0 9.9 L244.0 9.7 L258.0 7.2 L272.0 6.9 L286.0 3.3 L300.0 2.1 L314.0 6.2 L328.0 2.5 L342.0 3.5 L356.0 3.9 L370.0 2.2 L384.0 5.7 L398.0 5.5 L412.0 8.7 L426.0 6.2 L440.0 7.1 L454.0 6.0 L468.0 7.3 L482.0 5.7 L496.0 4.2 L510.0 10.0 L524.0 10.0 L538.0 8.7 L552.0 7.7 L566.0 4.5 L580.0 3.8 L592.3 6.0 L590.6 20.0 L596.1 34.0 L593.2 48.0 L596.8 62.0 L593.1 76.0 L597.7 90.0 L596.8 104.0 L590.0 118.0 L591.7 132.0 L597.3 146.0 L593.8 160.0 L597.8 174.0 L593.2 188.0 L590.6 202.0 L595.0 216.0 L596.2 230.0 L594.0 232.2 L580.0 230.7 L566.0 232.7 L552.0 237.7 L538.0 236.1 L524.0 230.9 L510.0 232.0 L496.0 230.8 L482.0 230.5 L468.0 236.4 L454.0 231.4 L440.0 234.5 L426.0 233.6 L412.0 231.5 L398.0 235.9 L384.0 231.0 L370.0 235.1 L356.0 230.9 L342.0 233.4 L328.0 231.7 L314.0 232.2 L300.0 237.8 L286.0 236.4 L272.0 232.4 L258.0 237.1 L244.0 231.7 L230.0 233.2 L216.0 236.8 L202.0 235.1 L188.0 230.8 L174.0 237.9 L160.0 231.7 L146.0 232.1 L132.0 236.2 L118.0 232.6 L104.0 232.4 L90.0 230.6 L76.0 230.7 L62.0 234.7 L48.0 231.9 L34.0 234.8 L20.0 233.0 L5.6 234.0 L9.7 220.0 L5.9 206.0 L6.6 192.0 L8.9 178.0 L3.5 164.0 L3.2 150.0 L9.3 136.0 L8.5 122.0 L4.0 108.0 L3.5 94.0 L7.9 80.0 L9.5 66.0 L3.6 52.0 L9.6 38.0 L9.1 24.0 L6.8 10.0Z" fill="url(#mp-paper)" stroke="#8b5a2b" stroke-width="1.5"/><ellipse cx="160" cy="60" rx="34" ry="20" fill="#b07a3b" opacity=".09"/><ellipse cx="430" cy="190" rx="44" ry="22" fill="#b07a3b" opacity=".08"/><path d="M80 14 L80 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M160 14 L160 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M240 14 L240 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M320 14 L320 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M400 14 L400 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M480 14 L480 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M560 14 L560 226" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M14 60 L586 60" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M14 120 L586 120" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M14 180 L586 180" stroke="#a16207" stroke-width=".6" opacity=".18"/><path d="M110 40 q5 -4 10 0 t10 0 M116 47 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M300 52 q5 -4 10 0 t10 0 M306 59 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M360 200 q5 -4 10 0 t10 0 M366 207 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M150 210 q5 -4 10 0 t10 0 M156 217 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M520 40 q5 -4 10 0 t10 0 M526 47 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M240 170 q5 -4 10 0 t10 0 M246 177 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M460 70 q5 -4 10 0 t10 0 M466 77 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M40 60 q5 -4 10 0 t10 0 M46 67 q5 -4 10 0 t10 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".45"/><path d="M18 132 Q14 104 44 98 Q74 94 84 112 Q92 134 62 140 Q30 146 18 132Z" fill="#d9f99d" stroke="#4d7c0f" stroke-width="2"/><path d="M30 116 l7 -7 l7 7Z M46 112 l7 -7 l7 7Z" fill="#dc2626"/><rect x="31" y="116" width="12" height="9" fill="#fde68a" stroke="#78350f"/><rect x="47" y="112" width="12" height="9" fill="#fde68a" stroke="#78350f"/><path d="M70 104 L70 88" stroke="#78350f" stroke-width="1.6"/><path d="M70 88 L80 91 L70 94Z" fill="#dc2626"/><ellipse cx="196" cy="46" rx="34" ry="15" fill="#fde68a" stroke="#a16207" stroke-width="1.6"/><ellipse cx="196" cy="44" rx="24" ry="9" fill="#bef264"/><g transform="translate(190 46) scale(0.55 0.55)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><g transform="translate(204 48) scale(-0.45 0.45)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><ellipse cx="394" cy="54" rx="32" ry="9" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/><path d="M370 52 L388 24 L398 24 L418 52 Q394 60 370 52Z" fill="#a8a29e" stroke="#57534e" stroke-width="1.8"/><path d="M388 24 L393 32 L398 24Z" fill="#ef4444"/><circle cx="396" cy="15" r="5" fill="#9ca3af" opacity=".6"/><circle cx="403" cy="8" r="6.5" fill="#9ca3af" opacity=".45"/><circle cx="412" cy="3" r="5" fill="#9ca3af" opacity=".3"/><ellipse cx="300" cy="200" rx="30" ry="12" fill="#fde68a" stroke="#a16207" stroke-width="1.6"/><path d="M286 198 Q286 176 300 176 Q314 176 314 198Z" fill="#d6d3d1" stroke="#57534e" stroke-width="1.6"/><circle cx="295" cy="188" r="3" fill="#44403c"/><circle cx="305" cy="188" r="3" fill="#44403c"/><g transform="translate(120 186)"><path d="M-26 8 Q-20 -8 -12 8 M-6 8 Q0 -12 8 8" stroke="#15803d" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M14 8 Q16 -14 30 -14 Q40 -14 40 -4 L30 -2 Q26 -6 24 8Z" fill="#22c55e" stroke="#15803d" stroke-width="2"/><circle cx="31" cy="-9" r="2.2" fill="#111"/><path d="M-30 12 q6 -4 12 0 t12 0 t12 0 t12 0 t12 0 t12 0" stroke="#2563eb" stroke-width="1.3" fill="none" opacity=".6"/></g><path d="M454 196 m-2 0 a2 2 0 1 1 4 0 a5 5 0 1 1 -9 0 a9 9 0 1 1 17 0 a13 13 0 1 1 -25 0 a17 17 0 1 1 33 0" stroke="#2563eb" stroke-width="1.6" fill="none" opacity=".6"/><path d="M500 120 Q498 82 540 78 Q584 76 586 112 Q588 150 546 156 Q504 158 500 120Z" fill="#d9f99d" stroke="#4d7c0f" stroke-width="2"/><path d="M510 126 Q512 98 540 94 Q572 92 574 116 Q574 142 544 144 Q512 146 510 126Z" fill="#fde68a" opacity=".85"/><g transform="translate(584 108) scale(-0.42 0.42)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><g transform="translate(508 112) scale(0.38 0.38)"><path d="M0 0 Q4 -20 10 -38" stroke="#78350f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1 -6 L5 -7 M3 -14 L7 -15 M5 -22 L9 -23 M7 -30 L11 -31" stroke="#5b3a1e" stroke-width="1.2"/><path d="M10 -38 Q-4 -46 -16 -34 Q-2 -40 10 -38Z" fill="#16a34a"/><path d="M10 -38 Q26 -48 36 -34 Q22 -40 10 -38Z" fill="#15803d"/><path d="M10 -38 Q4 -56 -8 -54 Q6 -50 10 -38Z" fill="#22c55e"/><path d="M10 -38 Q22 -58 32 -50 Q18 -48 10 -38Z" fill="#16a34a"/><circle cx="8" cy="-36" r="2.4" fill="#78350f"/><circle cx="12" cy="-35" r="2.4" fill="#78350f"/></g><g id="xmark" stroke="#b91c1c" stroke-width="5.5" stroke-linecap="round"><line x1="537" y1="108" x2="557" y2="128"/><line x1="557" y1="108" x2="537" y2="128"/></g><g id="treasure" transform="translate(547 124)"><circle r="34" cy="-10" fill="url(#mp-glow)" class="tr-glow"/><rect x="-17" y="-12" width="34" height="18" rx="2" fill="#92400e" stroke="#451a03" stroke-width="1.8"/><path d="M-17 -12 L-20 -32 Q0 -40 20 -32 L17 -12Z" fill="#7c2d12" stroke="#451a03" stroke-width="1.8"/><circle cx="-8" cy="-14" r="5" fill="#facc15" stroke="#a16207"/><circle cx="2" cy="-16" r="5" fill="#fde047" stroke="#a16207"/><circle cx="10" cy="-13" r="5" fill="#facc15" stroke="#a16207"/><circle cx="-2" cy="-20" r="4.5" fill="#fde047" stroke="#a16207"/><rect x="-17" y="-6" width="34" height="3.5" fill="#facc15"/><rect x="-3" y="-12" width="6" height="18" fill="#facc15"/><path d="M-26 -30 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2Z M22 -36 l1.5 -4 l1.5 4 l4 1.5 l-4 1.5 l-1.5 4 l-1.5 -4 l-4 -1.5Z" fill="#fef08a" class="tr-spark"/></g><g transform="translate(560 200)" opacity=".9"><circle r="20" fill="none" stroke="#7c4a1e" stroke-width="1.4"/><path d="M0 -26 L5 0 L0 26 L-5 0Z" fill="#7c4a1e"/><path d="M-26 0 L0 5 L26 0 L0 -5Z" fill="#a16207"/><path d="M0 -26 L5 0 L-5 0Z" fill="#b91c1c"/><text y="-30" text-anchor="middle" font-family="Heebo, sans-serif" font-weight="800" font-size="11" fill="#7c4a1e">צָפוֹן</text></g><path d="M62 118 L128 88 L190 126 L252 92 L314 134 L374 98 L434 136 L478 108 L508 124 L540 118" fill="none" stroke="#b91c1c" stroke-width="2.6" stroke-dasharray="6 6" stroke-linecap="round"/><circle id="stop-1" cx="128" cy="88" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-2" cx="190" cy="126" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-3" cx="252" cy="92" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-4" cx="314" cy="134" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-5" cx="374" cy="98" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-6" cx="434" cy="136" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-7" cx="478" cy="108" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><circle id="stop-8" cx="508" cy="124" r="5" fill="#fbf0d4" stroke="#b91c1c" stroke-width="2"/><g id="ship"><g class="ship-bob"><use href="#ship-sym" x="-26" y="-38" width="52" height="40.6"/></g></g></svg>
+      <div class="scene-msg" id="map-msg">הַסְּפִינָה מְחַכָּה בַּנָּמָל...</div>
+    </div>
+    <div class="q-text" id="gram-q"></div>
+    <div class="opts" id="gram-opts"></div>
+    <div class="explanation" id="gram-exp"></div>
+    <button class="submit-btn" id="gram-submit" disabled onclick="mcSubmit(GRAM)">בְּדֹק ✓</button>
+    <button class="next-btn" id="gram-next" onclick="mcNext(GRAM)">הַבָּא ←</button>
+    <div class="result-banner" id="gram-result"></div>
+  </div>
+
+  <!-- ══ חלק ו: מטלת כתיבה (אחת בלבד!) ══ -->
+  <div class="section-title">✍️ כְּתִיבָה</div>
+  <div class="writing-card">
+    <div class="writing-title">✍️ מַטְלַת כְּתִיבָה: כְּרָזַת הַ״מְבֻקָּשׁ״ שֶׁלְּךָ</div>
+    <p style="margin-bottom:16px">הִצְטָרַפְתָּ לַצֶּוֶת שֶׁל לוּפִי, וְעַכְשָׁיו גַּם עָלֶיךָ יֵשׁ כְּרָזַת ״מְבֻקָּשׁ״! תֵּן לְעַצְמְךָ כִּנּוּי שֶׁל פִּירָאט, בְּחַר פְּרָס וּכְתֹב חֲמִשָּׁה מִשְׁפָּטִים עָלֶיךָ. בְּכָל מִשְׁפָּט הִשְׁתַּמֵּשׁ בְּהַשְׁוָאָה אוֹ בְּהַפְלָגָה.<br>
+    <b>דֻּגְמָה:</b> אֲנִי מָהִיר יוֹתֵר מִזּוֹרוֹ, וַאֲנִי הַפִּירָאט הֲכִי מַצְחִיק בַּצֶּוֶת.</p>
+    <div class="poster-fields">
+      <div><label for="p-name">🏴‍☠️ הַכִּנּוּי שֶׁלְּךָ</label><input id="p-name" type="text" placeholder="לְמָשָׁל: בֶּן הַמָּהִיר" autocomplete="off"></div>
+      <div><label for="p-bounty">💰 הַפְּרָס עַל רֹאשְׁךָ (כַּמָּה בֶּרִי?)</label><input id="p-bounty" type="text" inputmode="numeric" placeholder="לְמָשָׁל: 500,000,000" autocomplete="off"></div>
+    </div>
+    <div id="writing-lines" style="display:flex;flex-direction:column;gap:14px;margin-bottom:20px"></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <button class="writing-btn" onclick="submitWriting()">סִיַּמְתִּי ✓</button>
+      <button class="writing-btn gray" onclick="resetWriting()">נַקֵּה הַכֹּל</button>
+      <span id="writing-fb" style="font-size:.95rem;font-weight:700"></span>
+    </div>
+    <div id="writing-result" style="display:none;margin-top:18px;background:#dcfce7;border:2px solid #22c55e;border-radius:14px;padding:16px 20px;font-size:1rem;font-weight:700;color:#15803d;line-height:1.9"></div>
+    <div class="poster-wrap" id="poster"><div class="poster"><span class="p-nail" style="right:14px"></span><span class="p-nail" style="left:14px"></span><div class="p-head">מְבֻקָּשׁ</div><div class="p-rule"></div><div class="p-pic"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#f-kid"/></svg></div><div class="p-stamp">מְסֻכָּן בְּיוֹתֵר!</div><div class="p-name" id="poster-name"></div><div class="p-sub">חָבֵר בַּחֲבוּרַת כּוֹבַע הַקַּשׁ</div><div class="p-lines" id="poster-lines"></div><div class="p-bounty"><svg class="p-coin" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#facc15" stroke="#a16207" stroke-width="2.5"/><circle cx="20" cy="20" r="12" fill="none" stroke="#ca8a04" stroke-width="1.5"/><path d="M15 12 L15 28 M15 12 L22 12 Q27 12 27 16 Q27 20 22 20 L15 20 M15 20 L23 20 Q28 20 28 24 Q28 28 23 28 L15 28 M13 16 L19 16 M13 24 L19 24" stroke="#a16207" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span id="poster-bounty"></span></div></div></div>
+  </div>
+
+</div><!-- /container -->
+
+<script>
+/* ═══ נתוני המשחקים ═══ */
+const compQuestions = [
+  { q:"לָמָּה יָצְאוּ אַלְפֵי פִּירָאטִים לַמַּסָּע?",
+    opts:["כְּדֵי לְהַחְזִיר לְשַׁאנְקְס אֶת הַכּוֹבַע","כְּדֵי לִמְצוֹא אֶת הָאוֹצָר שֶׁל רוֹגֶ׳ר","כְּדֵי לֶאֱכוֹל אֶת פְּרִי הַגּוּמִי הַמּוּזָר","כְּדֵי לְהִלָּחֵם בְּמֶלֶךְ הַפִּירָאטִים הַזָּקֵן"], ans:1,
+    exp:"רוֹגֶ׳ר סִיפֵּר שֶׁהִשְׁאִיר אֶת הָאוֹצָר שֶׁלּוֹ בְּמָקוֹם אֶחָד, וּמֵאָז פִּירָאטִים יָצְאוּ לְחַפֵּשׂ אוֹתוֹ." },
+  { q:"מָה הָיָה הַחִסָּרוֹן שֶׁל פְּרִי הַגּוּמִי?",
+    opts:["הַגּוּף שֶׁל לוּפִי נִמְתַּח כְּמוֹ גּוּמִי","מִי שֶׁאָכַל אוֹתוֹ הָלַךְ לְאִבּוּד תָּמִיד","הַיָּדַיִם שֶׁל לוּפִי נַעֲשׂוּ חַלָּשׁוֹת מְאוֹד","מִי שֶׁאָכַל אוֹתוֹ לֹא יָכֹל לִשְׂחוֹת"], ans:3,
+    exp:"בַּסִּיפּוּר כָּתוּב: מִי שֶׁאָכַל אוֹתוֹ, כְּבָר לֹא יָכֹל לִשְׂחוֹת. הַגּוּף הַנִּמְתָּח הוּא דַּוְקָא הַכֹּחַ שֶׁל לוּפִי." },
+  { q:"בְּמָה זוֹרוֹ הָיָה גָּרוּעַ יוֹתֵר מִכֻּלָּם?",
+    opts:["בִּמְצִיאַת הַדֶּרֶךְ","בְּבִשּׁוּל אֹכֶל","בִּקְלִיעָה בְּקֶלַע","בִּשְׂחִיָּה בַּיָּם"], ans:0,
+    exp:"זוֹרוֹ הָלַךְ לְאִבּוּד כִּמְעַט בְּכָל מָקוֹם, אֲפִילּוּ עַל הַסְּפִינָה. בִּשּׁוּל הוּא הַתְּחוּם שֶׁל סַאנְגִ׳י, וּקְלִיעָה בְּקֶלַע הִיא הַתְּחוּם שֶׁל אוּסוֹפּ." },
+  { q:"לָמָּה סַאנְגִ׳י נִלְחַם רַק בָּרַגְלַיִם?",
+    opts:["כִּי הָרַגְלַיִם שֶׁלּוֹ נִמְתְּחוּ כְּמוֹ גּוּמִי","כִּי הוּא שָׁמַר עַל הַיָּדַיִם לְבִשּׁוּל","כִּי זוֹרוֹ לָקַח לוֹ אֶת כָּל הַחֲרָבוֹת","כִּי הַיָּדַיִם שֶׁלּוֹ הָיוּ קְצָרוֹת מִדַּי"], ans:1,
+    exp:"סַאנְגִ׳י הוּא הַטַּבָּח, וְהוּא רָצָה לִשְׁמוֹר עַל הַיָּדַיִם שֶׁלּוֹ לְבִשּׁוּל." },
+  { q:"לְפִי הַסִּיפּוּר, מָה קָבַע כַּמָּה גָּבוֹהַּ יִהְיֶה הַפְּרָס עַל פִּירָאט?",
+    opts:["כַּמָּה זָהָב הַפִּירָאט מָצָא","כַּמָּה זְמַן הַפִּירָאט הִפְלִיג","כַּמָּה הַפִּירָאט הָיָה מְסֻכָּן","כַּמָּה חֲבֵרִים הָיוּ לַפִּירָאט"], ans:2,
+    exp:"כְּכָל שֶׁהַפִּירָאט הָיָה מְסֻכָּן יוֹתֵר, כָּךְ הַפְּרָס עָלָיו הָיָה גָּבוֹהַּ יוֹתֵר." },
+  { q:"מָה הָרַעְיוֹן הַמֶּרְכָּזִי בְּסוֹף הַסִּיפּוּר?",
+    opts:["הַפִּירָאט הֶחָזָק בְּיוֹתֵר תָּמִיד מְנַצֵּחַ","כְּדַאי לְחַפֵּשׂ אוֹצָר לְבַד בַּיָּם","חֲבֵרִים חֲשׁוּבִים יוֹתֵר מִזָּהָב","פְּרָס גָּבוֹהַּ הוּא הַדָּבָר הַחָשׁוּב"], ans:2,
+    exp:"לוּפִי אָמַר שֶׁהוּא צָרִיךְ אֶת הַחֲבֵרִים שֶׁלּוֹ, וְהַסִּיפּוּר נִגְמָר בַּמִּשְׁפָּט: ״וְאוּלַי זֶה הָאוֹצָר הָאֲמִיתִּי״." }
+];
+
+const gramQuestions = [
+  { sentence:"זוֹרוֹ חָזָק ____ מֵאוּסוֹפּ.", q:"בְּחַר אֶת הַמִּלָּה הַחֲסֵרָה:",
+    opts:["בְּיוֹתֵר","יוֹתֵר","הֲכִי","כְּמוֹ"], ans:1,
+    exp:"מַשְׁוִים בֵּין שְׁנַיִם, וְיֵשׁ ״מֵ־״ אַחֲרֵי הַתֹּאַר, לָכֵן: חָזָק יוֹתֵר מֵאוּסוֹפּ." },
+  { sentence:"נָאמִי הָיְתָה ____ יוֹתֵר מִכָּל הַצֶּוֶת בְּמַפּוֹת.", q:"אֵיזוֹ צוּרָה שֶׁל הַתֹּאַר מַתְאִימָה?",
+    opts:["חָכָם","חֲכָמִים","חֲכָמָה","חֲכָמוֹת"], ans:2,
+    exp:"נָאמִי הִיא נְקֵבָה וְיָחִידָה, לָכֵן הַתֹּאַר הוּא חֲכָמָה." },
+  { sentence:"הַפְּרָס עַל לוּפִי הוּא הַפְּרָס ____.", q:"בְּחַר אֶת הַהַשְׁלָמָה הַנְּכוֹנָה:",
+    opts:["גָּבוֹהַּ בְּיוֹתֵר","הַגְּבוֹהָה בְּיוֹתֵר","הֲכִי גָּבוֹהַּ בְּיוֹתֵר","הַגָּבוֹהַּ בְּיוֹתֵר"], ans:3,
+    exp:"״הַפְּרָס״ מְיֻדָּע וְזָכָר, לָכֵן גַּם הַתֹּאַר מְיֻדָּע וְזָכָר: הַגָּבוֹהַּ בְּיוֹתֵר." },
+  { sentence:"זוֹרוֹ גָּבוֹהַּ יוֹתֵר ____.", q:"בְּחַר אֶת הַמִּלָּה הַחֲסֵרָה:",
+    opts:["מֵאוּסוֹפּ","מִאוּסוֹפּ","לְאוּסוֹפּ","בְּאוּסוֹפּ"], ans:0,
+    exp:"לִפְנֵי הָאוֹת א׳ כּוֹתְבִים מֵ־ (וְלֹא מִ־): מֵאוּסוֹפּ." },
+  { sentence:"לוּפִי ____ אַמִּיץ בַּצֶּוֶת.", q:"בְּחַר אֶת הַמִּלָּה הַחֲסֵרָה:",
+    opts:["יוֹתֵר","כְּמוֹ","הֲכִי","בְּיוֹתֵר"], ans:2,
+    exp:"״הֲכִי״ בָּא לִפְנֵי הַתֹּאַר: לוּפִי הֲכִי אַמִּיץ בַּצֶּוֶת. ״בְּיוֹתֵר״ בָּא אַחֲרֵי הַתֹּאַר, וְ״יוֹתֵר״ צָרִיךְ מִישֶׁהוּ לְהַשְׁווֹת אֵלָיו." },
+  { q:"בְּאֵיזֶה מִשְׁפָּט יֵשׁ טָעוּת?",
+    opts:["צ׳וֹפֶּר הֲכִי קָטָן בַּצֶּוֶת.","בְּרוּק גָּבוֹהַּ יוֹתֵר מִזּוֹרוֹ.","הַסְּפִינָה הֲכִי מְהִירָה בְּיוֹתֵר.","סַאנְגִ׳י אַמִּיץ כְּמוֹ זוֹרוֹ."], ans:2,
+    exp:"לֹא מְחַבְּרִים ״הֲכִי״ וּ״בְּיוֹתֵר״ יַחַד. נָכוֹן: הַסְּפִינָה הֲכִי מְהִירָה, אוֹ: הַסְּפִינָה הִיא הַמְהִירָה בְּיוֹתֵר." },
+  { sentence:"סַאנְגִ׳י חָזָק ____ זוֹרוֹ. (שְׁנֵיהֶם חֲזָקִים בְּאוֹתָהּ מִדָּה)", q:"בְּחַר אֶת הַמִּלָּה הַחֲסֵרָה:",
+    opts:["יוֹתֵר","כְּמוֹ","פָּחוֹת","בְּיוֹתֵר"], ans:1,
+    exp:"כְּשֶׁשְּׁנַיִם שָׁוִים, מִשְׁתַּמְּשִׁים בְּ״כְּמוֹ״: סַאנְגִ׳י חָזָק כְּמוֹ זוֹרוֹ." },
+  { sentence:"הַמַּפּוֹת שֶׁל נָאמִי הֵן הַמַּפּוֹת ____ בַּיָּם.", q:"בְּחַר אֶת הַהַשְׁלָמָה הַנְּכוֹנָה:",
+    opts:["הַמְדֻיָּקִים בְּיוֹתֵר","הַמְדֻיָּקוֹת בְּיוֹתֵר","מְדֻיָּקוֹת בְּיוֹתֵר","הַמְדֻיֶּקֶת בְּיוֹתֵר"], ans:1,
+    exp:"״הַמַּפּוֹת״ – נְקֵבָה, רַבּוֹת וּמְיֻדָּעוֹת, לָכֵן: הַמְדֻיָּקוֹת בְּיוֹתֵר." }
+];
+
+/* ═══ סְצֵנָה 1: גִּיּוּס הַצֶּוֶת ═══ */
+function face(k){ return '<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#f-'+k+'"/></svg>'; }
+const crew = [
+  {k:"zoro", n:"זוֹרוֹ"}, {k:"nami", n:"נָאמִי", f:true}, {k:"usopp", n:"אוּסוֹפּ"},
+  {k:"sanji", n:"סַאנְגִ׳י"}, {k:"chopper", n:"צ׳וֹפֶּר"}, {k:"robin", n:"רוֹבִּין", f:true}
+];
+let joined = 0;
+(function initCrew(){
+  const row = document.getElementById('crew-row');
+  crew.forEach((c,i)=>{ const s=document.createElement('div'); s.className='crew-slot'; s.id='slot-'+i;
+    s.innerHTML=face('unknown')+'<span class="cname">?</span>'; row.appendChild(s); });
+})();
+function onCorrectComp(i, total){
+  if(joined >= crew.length) return;
+  const c = crew[joined], s = document.getElementById('slot-'+joined);
+  s.className = 'crew-slot joined';
+  s.innerHTML = face(c.k) + '<span class="cname">' + c.n + '</span>';
+  joined++;
+  document.getElementById('crew-msg').textContent = (joined === crew.length)
+    ? '🎉 הַצֶּוֶת הַמְאֻחָד בְּיוֹתֵר בַּיָּם מוּכָן לַמַּסָּע!'
+    : c.n + (c.f ? ' הִצְטָרְפָה לַצֶּוֶת!' : ' הִצְטָרֵף לַצֶּוֶת!');
+}
+
+/* ═══ סְצֵנָה 2: מַפַּת הָאוֹצָר ═══ */
+const stops = [[62,118],[128,88],[190,126],[252,92],[314,134],[374,98],[434,136],[478,108],[508,124]];
+let sailed = 0;
+function placeShip(k){ document.getElementById('ship').style.transform='translate('+stops[k][0]+'px,'+stops[k][1]+'px)';
+  const st=document.getElementById('stop-'+k); if(st) st.classList.add('visited'); }
+placeShip(0);
+function onCorrectGram(i, total){
+  if(sailed >= stops.length-1) return;
+  sailed++;
+  placeShip(sailed);
+  const msg = document.getElementById('map-msg');
+  if(sailed === stops.length-1){
+    document.getElementById('gram-scene').classList.add('found');
+    msg.textContent = '💰 מָצָאתָ אֶת הָאוֹצָר! אַתָּה הַנַּוָּט הַטּוֹב בְּיוֹתֵר!';
+  } else {
+    const left = stops.length-1-sailed;
+    msg.textContent = (left === 1) ? 'עוֹד תַּחֲנָה אַחַת עַד הָאוֹצָר!' : 'עוֹד ' + left + ' תַּחֲנוֹת עַד הָאוֹצָר!';
+  }
+}
+
+/* ═══ מנוע MC גנרי — לא לשנות ═══ */
+function shuffleOptions(questions){
+  return questions.map(q=>{
+    if(!Array.isArray(q.opts) || q.opts.length < 2 || typeof q.ans !== 'number') return q;
+    const order = q.opts.map((_,i)=>i);
+    for(let i=order.length-1; i>0; i--){
+      const j = Math.floor(Math.random()*(i+1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    return Object.assign({}, q, {opts: order.map(i=>q.opts[i]), ans: order.indexOf(q.ans)});
+  });
+}
+function makeGame(prefix, questions, onCorrect, resultText){
+  return {prefix, questions:shuffleOptions(questions), onCorrect, resultText, idx:0, sel:null, score:0, done:false};
+}
+const COMP = makeGame('comp', compQuestions, onCorrectComp,
+  s => `🌟 כָּל הַכָּבוֹד! עָנִיתָ נָכוֹן עַל ${s} מִתּוֹךְ ${compQuestions.length} שְׁאֵלוֹת!`);
+const GRAM = makeGame('gram', gramQuestions, onCorrectGram,
+  s => `🏆 עָנִיתָ נָכוֹן עַל ${s} מִתּוֹךְ ${gramQuestions.length}!`);
+
+function el(g,part){ return document.getElementById(g.prefix+'-'+part); }
+function mcInit(g){
+  const dots = el(g,'dots'); dots.innerHTML='';
+  g.questions.forEach((_,i)=>{ const d=document.createElement('div'); d.className='dot'; d.id=g.prefix+'-dot-'+i; dots.appendChild(d); });
+  mcShow(g);
+}
+function mcShow(g){
+  g.sel=null;
+  const q=g.questions[g.idx];
+  el(g,'q').innerHTML = (q.sentence? '<div class="q-sentence">'+q.sentence+'</div>' : '') +
+    'שְׁאֵלָה '+(g.idx+1)+' מִתּוֹךְ '+g.questions.length+': '+q.q;
+  const opts=el(g,'opts'); opts.innerHTML='';
+  q.opts.forEach((o,i)=>{ const b=document.createElement('button'); b.className='opt-btn'; b.textContent=o;
+    b.onclick=()=>{ if(g.done)return; g.sel=i;
+      opts.querySelectorAll('.opt-btn').forEach((x,j)=>x.classList.toggle('selected',j===i));
+      el(g,'submit').disabled=false; };
+    opts.appendChild(b); });
+  el(g,'exp').style.display='none';
+  el(g,'submit').style.display='block'; el(g,'submit').disabled=true;
+  el(g,'next').style.display='none';
+}
+function mcSubmit(g){
+  if(g.sel===null) return;
+  const q=g.questions[g.idx], btns=el(g,'opts').querySelectorAll('.opt-btn');
+  btns.forEach((b,i)=>{ b.disabled=true;
+    if(i===q.ans) b.classList.add('correct-ans');
+    else if(i===g.sel) b.classList.add('wrong-ans'); });
+  if(g.sel===q.ans){ g.score++;
+    document.getElementById(g.prefix+'-dot-'+g.idx).classList.add('done');
+    g.onCorrect(g.idx, g.questions.length); }
+  const ex=el(g,'exp'); ex.textContent=q.exp; ex.style.display='block';
+  el(g,'submit').style.display='none';
+  if(g.idx < g.questions.length-1){ el(g,'next').style.display='block'; }
+  else { const r=el(g,'result'); r.textContent=g.resultText(g.score); r.style.display='block'; }
+}
+function mcNext(g){ g.idx++; mcShow(g); }
+mcInit(COMP); mcInit(GRAM);
+
+/* ═══ מטלת כתיבה + כְּרָזַת מְבֻקָּשׁ ═══ */
+const wP = [
+  'כְּתֹב מָה הַתַּפְקִיד שֶׁלְּךָ וּבְמָה אַתָּה פָּחוֹת טוֹב (עִם פָּחוֹת ... מִ־)',
+  'כְּתֹב בְּמָה אַתָּה הֲכִי טוֹב (עִם הֲכִי)',
+  'הַשְׁוֵה אֶת עַצְמְךָ לְאֶחָד מֵהַצֶּוֶת (עִם יוֹתֵר ... מִ־)',
+  'כְּתֹב בְּמָה אַתָּה דּוֹמֶה לְמִישֶׁהוּ מֵהַצֶּוֶת (עִם כְּמוֹ)',
+  'כְּתֹב לָמָּה הַפְּרָס עָלֶיךָ גָּבוֹהַּ כָּל כָּךְ (עִם בְּיוֹתֵר)'
+];
+function initW(){
+  const c=document.getElementById('writing-lines'); c.innerHTML='';
+  wP.forEach((ph,i)=>{ const d=document.createElement('div'); d.className='writing-line'; d.id='wline-'+i;
+    d.innerHTML='<div class="writing-num">'+(i+1)+'</div><input class="writing-input" id="winput-'+i+'" type="text" placeholder="'+ph+'" dir="rtl" autocomplete="off"/>';
+    c.appendChild(d); });
+  document.getElementById('writing-result').style.display='none';
+  document.getElementById('writing-fb').textContent='';
+  document.getElementById('poster').style.display='none';
+}
+function submitWriting(){
+  let n=0;
+  for(let i=0;i<wP.length;i++){
+    const v=document.getElementById('winput-'+i).value.trim(), l=document.getElementById('wline-'+i);
+    if(v.length>1){ n++; l.className='writing-line filled'; } else l.className='writing-line';
+  }
+  const fb=document.getElementById('writing-fb'), res=document.getElementById('writing-result');
+  if(n<wP.length){ fb.textContent='⚠️ יֵשׁ לְמַלֵּא אֶת כָּל הַשּׁוּרוֹת.'; fb.style.color='#dc2626'; res.style.display='none'; return; }
+  fb.textContent='';
+  res.style.display='block';
+  res.innerHTML='🌟 <strong>כָּל הַכָּבוֹד!</strong> כָּתַבְתָּ '+wP.length+' מִשְׁפָּטִים. הַמּוֹרָה תִּבְדֹּק אֶת עֲבוֹדָתְךָ!';
+  showPoster();
+}
+function showPoster(){
+  const name=document.getElementById('p-name').value.trim() || 'פִּירָאט חָדָשׁ';
+  const bounty=document.getElementById('p-bounty').value.trim() || '???';
+  document.getElementById('poster-name').textContent=name;
+  document.getElementById('poster-bounty').textContent=bounty+' בֶּרִי';
+  const lines=document.getElementById('poster-lines'); lines.innerHTML='';
+  for(let i=0;i<wP.length;i++){ const p=document.createElement('div');
+    p.textContent='⭐ '+document.getElementById('winput-'+i).value.trim(); lines.appendChild(p); }
+  const poster=document.getElementById('poster'); poster.style.display='block';
+  poster.scrollIntoView({behavior:'smooth', block:'center'});
+}
+function resetWriting(){ initW(); document.getElementById('p-name').value=''; document.getElementById('p-bounty').value=''; }
+window.addEventListener('DOMContentLoaded', initW);
+</script>
+
+</body>
+</html>

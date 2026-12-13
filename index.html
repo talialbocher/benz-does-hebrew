@@ -25,6 +25,8 @@
   a.lesson-card:active{border-color:#2563eb;transform:scale(.98);background:#eff6ff}
   .num{flex-shrink:0;width:38px;height:38px;border-radius:50%;background:#2563eb;color:#fff;font-weight:800;
     display:flex;align-items:center;justify-content:center;font-size:.95rem}
+  a.lesson-card.special{border-color:#fca5a5;background:#fff7ed}
+  a.lesson-card.special .num{background:#b91c1c}
   .title{font-family:'Frank Ruhl Libre',serif;font-size:1.15rem;font-weight:700}
   .arrow{margin-right:auto;color:#93c5fd;font-size:1.2rem}
   footer{text-align:center;color:#94a3b8;font-size:.85rem;margin-top:30px}
@@ -263,10 +265,23 @@ function titleFor(file){
   if (titleCache[file]) return titleCache[file];
   return 'שִׁיעוּר ' + lessonNum(file);
 }
+/* שיעורים מיוחדים (בלי מספר, כדי לא להתנגש במספור הסדרה) — מוצגים בראש הרשימה */
+const SPECIALS = {
+  'special_one_piece.html': 'שִׁיעוּר מְיֻחָד: חֲבוּרַת כּוֹבַע הַקַּשׁ'
+};
 function render(files){
   currentFiles = files;
   const list = document.getElementById('list');
   list.innerHTML = '';
+  Object.keys(SPECIALS).forEach(file => {
+    const a = document.createElement('a');
+    a.className = 'lesson-card special';
+    a.href = BASE + file;
+    a.innerHTML = '<div class="num"></div><div class="title"></div><div class="arrow">‹</div>';
+    a.querySelector('.num').textContent = '⭐';
+    a.querySelector('.title').textContent = SPECIALS[file];
+    list.appendChild(a);
+  });
   files
     .filter(f => /^lesson\d+_.*\.html$/.test(f))
     .sort((a, b) => lessonNum(a) - lessonNum(b))
