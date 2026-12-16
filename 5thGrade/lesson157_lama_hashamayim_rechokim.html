@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שִׁיעוּר 157 — לָמָּה הַשָּׁמַיִם רְחוֹקִים?</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --p1:#4338ca;
+  --p1dk:#1e1b4b;
+  --p1md:#818cf8;
+  --p1lt:#e0e7ff;
+  --page:#fdf8f0;
+  --p2:#b45309;
+  --p2lt:#fcd34d;
+  --ink:#1e293b; --muted:#64748b; --ok:#16a34a; --bad:#dc2626;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Heebo',sans-serif;background:var(--page);color:var(--ink);direction:rtl;min-height:100vh;font-size:17px}
+
+/* ── כותרת ── */
+.header35{background:linear-gradient(160deg,var(--p1dk) 0%,var(--p1) 55%,var(--p1md) 130%);position:relative;overflow:hidden;padding-bottom:26px}
+.header35 .header-wave{position:absolute;bottom:0;left:0;right:0;height:22px;background:rgba(255,255,255,.10);clip-path:ellipse(55% 100% at 50% 100%)}
+.header35 .float-icon{position:absolute;opacity:.22;font-size:2rem;animation:floatUp35 var(--dur,4s) var(--del,0s) infinite alternate ease-in-out}
+@keyframes floatUp35{0%{transform:translateY(6px) rotate(-5deg)}100%{transform:translateY(-10px) rotate(5deg)}}
+.header35 .header-inner{position:relative;z-index:2;padding:36px 20px 12px;text-align:center}
+.header35 .header-eyebrow{font-size:.88rem;font-weight:700;color:var(--p1lt);letter-spacing:1px;margin-bottom:10px}
+.header35 h1{font-family:'Frank Ruhl Libre',serif;font-size:clamp(2rem,6vw,3.2rem);font-weight:700;color:#fff;text-shadow:0 3px 12px rgba(0,0,0,.35);line-height:1.2;margin-bottom:8px}
+.header35 .header-sub{color:var(--p1lt);font-size:.97rem;font-weight:600;margin-bottom:14px}
+.header35 .header-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--p1dk);font-weight:800;font-size:.88rem;padding:5px 18px;border-radius:30px;box-shadow:0 0 14px rgba(0,0,0,.18)}
+.header-flag-strip35{background:var(--p2);height:6px}
+.lesson-nav35{background:var(--p1dk);padding:8px 20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lesson-nav35 .nav-btn{color:var(--p1lt);font-size:.78rem;font-weight:700;text-decoration:none;padding:4px 12px;border:1.5px solid var(--p1md);border-radius:20px;transition:background .15s}
+.lesson-nav35 .nav-btn:hover{background:var(--p1);color:#fff}
+.lesson-nav35 .nav-current{color:#fff;font-size:.78rem;font-weight:800;margin-right:auto;opacity:.9}
+
+.container{max-width:860px;margin:0 auto;padding:24px 16px 70px}
+
+/* ── כותרות מקטעים וכרטיסים ── */
+.section-title{font-size:1.42rem;font-weight:900;color:var(--ink);margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+.section-title::after{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--p1md),transparent)}
+.story-box,.grammar-box,.game-box{background:#fff;border-radius:22px;box-shadow:0 4px 22px rgba(0,0,0,.08);position:relative;overflow:hidden;padding:24px 26px}
+.story-box::before,.grammar-box::before,.game-box::before{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;border-radius:0 22px 22px 0;background:linear-gradient(180deg,var(--p1md),var(--p1))}
+.game-box::before{background:linear-gradient(180deg,var(--p2lt),var(--p2))}
+
+/* ── קריאה ── */
+.story-box p{font-family:'Frank Ruhl Libre',serif;font-size:1.28rem;line-height:2.5;color:#1e2d3d;margin-bottom:.5em}
+.story-box .highlight{background:var(--p1lt);color:var(--p1dk);border-radius:4px;padding:1px 5px;font-weight:900;border-bottom:2px dotted var(--p1)}
+.story-illus{margin:22px 0;text-align:center}
+.story-illus img,.story-illus svg{width:100%;max-width:560px;height:auto;border-radius:14px;box-shadow:0 3px 14px rgba(0,0,0,.10)}
+.story-illus figcaption{font-family:'Heebo',sans-serif;font-size:.85rem;color:var(--muted);margin-top:8px}
+.story-illus .credit{font-size:.75rem;color:#94a3b8;margin-top:2px}
+
+/* ── אוצר מילים ── */
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.vocab-card{background:var(--p1lt);border:2px solid var(--p1md);border-radius:16px;padding:14px 12px;text-align:center;transition:transform .15s,box-shadow .15s}
+.vocab-card:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(0,0,0,.09);border-color:var(--p1)}
+.vocab-card .heb{font-family:'Frank Ruhl Libre',serif;font-size:1.2rem;color:var(--p1dk);font-weight:700}
+.vocab-card .eng{font-size:.85rem;color:var(--muted);margin-top:4px}
+
+/* ── דקדוק ── */
+.grammar-box h3{color:var(--p1);font-size:1.2rem;font-weight:900;margin-bottom:12px}
+.grammar-box p{line-height:1.9;font-size:1.02rem;margin-bottom:.5em}
+.gram-table{width:100%;border-collapse:collapse;margin:14px 0;border-radius:14px;overflow:hidden}
+.gram-table th{background:var(--p1);color:#fff;font-weight:800;font-size:.92rem;padding:10px 14px;text-align:right}
+.gram-table td{padding:10px 14px;font-family:'Frank Ruhl Libre',serif;font-size:1.1rem;border-bottom:1px solid var(--p1lt);text-align:right}
+.gram-table tr:nth-child(even) td{background:var(--page)}
+.ex-chip{display:inline-block;background:var(--p1lt);border:1.5px solid var(--p1md);border-radius:10px;padding:6px 14px;font-size:1.05rem;color:var(--p1dk);font-weight:700;margin:4px 2px;white-space:nowrap}
+
+/* ── משחקים (מנוע MC גנרי) ── */
+.game-title{font-size:1.25rem;font-weight:900;color:var(--p1dk);text-align:center;margin-bottom:4px}
+.game-subtitle{font-size:.9rem;color:var(--muted);text-align:center;margin-bottom:18px}
+.progress-dots{display:flex;justify-content:center;gap:8px;margin-bottom:14px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--p1lt);border:2px solid var(--p1md);transition:background .3s}
+.dot.done{background:var(--p1);border-color:var(--p1)}
+.game-scene{background:var(--page);border:2px solid var(--p1lt);border-radius:14px;padding:18px;margin-bottom:16px;text-align:center;min-height:70px}
+.q-text{font-size:1.1rem;font-weight:700;line-height:1.8;text-align:center;margin-bottom:14px}
+.q-sentence{font-family:'Frank Ruhl Libre',serif;font-size:1.3rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:0 auto}
+.opt-btn{background:#fff;border:2px solid var(--p1md);border-radius:12px;padding:12px 14px;font-family:'Heebo',sans-serif;font-size:1.02rem;font-weight:700;color:var(--ink);cursor:pointer;text-align:center;transition:border-color .15s,background .15s}
+.opt-btn:hover:not(:disabled){border-color:var(--p1);background:var(--p1lt)}
+.opt-btn.selected{border-color:var(--p1);background:var(--p1lt);box-shadow:0 0 0 3px var(--p1lt)}
+.opt-btn.correct-ans{background:#dcfce7;border-color:var(--ok);color:#15803d}
+.opt-btn.wrong-ans{background:#fee2e2;border-color:var(--bad);color:#b91c1c;animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.submit-btn,.next-btn{display:block;margin:14px auto 0;background:var(--p1);color:#fff;border:none;border-radius:12px;padding:10px 28px;font-family:'Heebo',sans-serif;font-size:1rem;font-weight:800;cursor:pointer}
+.submit-btn:hover:not(:disabled){background:var(--p1dk)}
+.submit-btn:disabled{opacity:.4;cursor:default}
+.next-btn{display:none;background:var(--p2)}
+.explanation{display:none;background:var(--p1lt);border:1.5px solid var(--p1md);border-radius:10px;padding:10px 14px;font-size:.95rem;color:var(--p1dk);font-weight:600;margin-top:12px;line-height:1.8;text-align:center}
+.result-banner{display:none;background:linear-gradient(135deg,var(--p1md),var(--p1));color:#fff;border-radius:14px;padding:20px;text-align:center;font-size:1.25rem;font-weight:800;margin-top:16px}
+
+/* ── מטלת כתיבה ── */
+.writing-card{background:#fff;border-radius:22px;padding:24px 26px;box-shadow:0 4px 22px rgba(0,0,0,.08);position:relative;overflow:hidden}
+.writing-card::before{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;border-radius:0 22px 22px 0;background:linear-gradient(180deg,#bbf7d0,var(--ok))}
+.writing-title{font-size:1.25rem;font-weight:900;color:var(--p1dk);margin-bottom:14px}
+.writing-line{display:flex;align-items:center;gap:10px;background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:12px 16px}
+.writing-num{width:28px;height:28px;border-radius:50%;background:#475569;color:#fff;font-weight:900;font-size:.85rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.writing-input{flex:1;border:none;background:transparent;font-family:'Frank Ruhl Libre',serif;font-size:1.1rem;direction:rtl;outline:none;min-width:0}
+.writing-input::placeholder{color:#94a3b8;font-size:.95rem}
+.writing-line.filled{border-color:#22c55e;background:#f0fdf4}
+.writing-btn{background:var(--p1);color:#fff;border:none;border-radius:12px;padding:10px 22px;font-size:1rem;font-weight:700;cursor:pointer;font-family:'Heebo',sans-serif}
+.writing-btn.gray{background:var(--muted)}
+</style>
+</head>
+<body>
+
+<!-- ══ כותרת ══ -->
+<div class="header35">
+  <span class="float-icon" style="--dur:5s;--del:0s;right:8%">☁️</span>
+  <span class="float-icon" style="--dur:6s;--del:1.5s;right:24%">⭐</span>
+  <span class="float-icon" style="--dur:4.5s;--del:0.8s;right:50%">🌙</span>
+  <span class="float-icon" style="--dur:5.5s;--del:2s;right:70%">🌾</span>
+  <span class="float-icon" style="--dur:4s;--del:3s;right:88%">🥁</span>
+  <div class="header-wave"></div>
+  <div class="header-inner">
+    <div class="header-eyebrow">📚 סִיפּוּרִים בְּעִבְרִית — שִׁיעוּר 157</div>
+    <h1>לָמָּה הַשָּׁמַיִם רְחוֹקִים?</h1>
+    <div class="header-sub">אַגָּדַת עַם מִמַּמְלֶכֶת בֶּנִין שֶׁבְּמַעֲרַב אַפְרִיקָה — מְסֻפֶּרֶת מֵחָדָשׁ</div>
+    <div class="header-badge">🎯 כִּיתָה ה׳ &nbsp;|&nbsp; חֲזָרָה: אֵין + כִּנּוּי</div>
+  </div>
+</div>
+<div class="header-flag-strip35"></div>
+<nav class="lesson-nav35">
+  <a class="nav-btn" href="lesson153_hagveret_hole.html">→ 153</a>
+  <a class="nav-btn" href="lesson154_haarye_vehaarnav.html">→ 154</a>
+  <a class="nav-btn" href="lesson155_tidalik_hatzfardea.html">→ 155</a>
+  <a class="nav-btn" href="lesson156_haagura_asirat_hatoda.html">→ 156</a>
+  <span class="nav-current">שִׁיעוּר 157 ◀</span>
+</nav>
+
+<div class="container">
+
+  <!-- ══ חלק א: קריאה ══ -->
+  <div class="section-title">📖 קְרִיאָה</div>
+  <div class="story-box">
+    <p>לִפְנֵי הַרְבֵּה מְאוֹד שָׁנִים, בְּמַמְלֶכֶת בֶּנִין שֶׁבְּאַפְרִיקָה, הָיוּ הַשָּׁמַיִם קְרוֹבִים מְאוֹד לָאָרֶץ. הֵם הָיוּ נְמוּכִים כָּל כָּךְ, עַד שֶׁכָּל אָדָם יָכוֹל הָיָה לְהוֹשִׁיט יָד וְלָגַעַת בָּהֶם. וְהַדָּבָר הַמֻּפְלָא מִכֹּל: אֶפְשָׁר הָיָה לֶאֱכֹל אוֹתָם! חֲתִיכָה מִן הַשָּׁמַיִם הָיְתָה טְעִימָה כְּמוֹ עוּגָה מְתוּקָה, וְלִפְעָמִים כְּמוֹ תַּבְשִׁיל חַם.</p>
+    <p>בִּגְלַל זֶה אַף אֶחָד בַּמַּמְלָכָה לֹא עָבַד. אִישׁ לֹא חָרַשׁ שָׂדוֹת, לֹא זָרַע וְלֹא קָצַר. כְּשֶׁמִּישֶׁהוּ רָעַב, הוּא פָּשׁוּט תָּלַשׁ חֲתִיכָה מִן הַשָּׁמַיִם. ״לָמָּה לָנוּ לַעֲבֹד?״ צָחֲקוּ הָאֲנָשִׁים. ״<span class="highlight">אֵינֵנוּ</span> צְרִיכִים שָׂדוֹת — הַשָּׁמַיִם מַאֲכִילִים אוֹתָנוּ!״</p>
+    <p>אֲבָל הָאֲנָשִׁים לָקְחוּ תָּמִיד יוֹתֵר מִמָּה שֶׁהָיוּ צְרִיכִים. הֵם אָכְלוּ קְצָת, וְאֶת הַשְּׁאָר זָרְקוּ לָאַשְׁפָּה. עֲרֵמוֹת שֶׁל חֲתִיכוֹת שָׁמַיִם נִרְקְבוּ בַּשְּׁוָקִים וּבַחֲצֵרוֹת.</p>
+    <p>יוֹם אֶחָד הִתְקַדְּרוּ הַשָּׁמַיִם, וְקוֹל עָמֹק רָעַם מִלְמַעְלָה: ״<span class="highlight">אֵינְכֶם</span> מְכַבְּדִים אֶת הַמַּתָּנָה שֶׁלִּי! אִם תַּמְשִׁיכוּ לְבַזְבֵּז אוֹתִי, אֶתְרַחֵק מִכֶּם — וְלֹא אֶחְזֹר.״</p>
+    <p>מֶלֶךְ בֶּנִין נִבְהַל מְאוֹד. הוּא שָׁלַח כָּרוֹזִים לְכָל רְחוֹבוֹת הָעִיר, וְהֵם קָרְאוּ בְּקוֹל: ״שִׁמְעוּ, שִׁמְעוּ! מֵהַיּוֹם קְחוּ רַק מָה שֶׁאַתֶּם יְכוֹלִים לֶאֱכֹל. הַשָּׁמַיִם <span class="highlight">אֵינָם</span> אוֹהֲבִים בִּזְבּוּז!״ בְּמֶשֶׁךְ זְמַן רַב הִקְפִּידוּ כֻּלָּם, וְאַף פֵּרוּר לֹא נִזְרַק.</p>
+    <p>בָּעִיר גָּרָה אִשָּׁה בְּשֵׁם אַדֶסֶה, שֶׁאָהֲבָה לֶאֱכֹל יוֹתֵר מִכֹּל. בְּעֶרֶב הַחַג הַגָּדוֹל הִיא רָקְדָה וְשָׂמְחָה עִם כֻּלָּם, וּכְשֶׁרָעֲבָה, הוֹשִׁיטָה יָד וְתָלְשָׁה חֲתִיכַת שָׁמַיִם עֲנָקִית. הִיא אָכְלָה וְאָכְלָה, עַד שֶׁהַבֶּטֶן שֶׁלָּהּ הָיְתָה מְלֵאָה לְגַמְרֵי. ״<span class="highlight">אֵינֶנִּי</span> יְכוֹלָה לֶאֱכֹל אֲפִלּוּ בִּיס אֶחָד נוֹסָף,״ נֶאֶנְחָה.</p>
+    <figure class="story-illus">
+      <svg viewBox="0 0 600 300" role="img" aria-label="לַיְלָה בָּעִיר: אַדֶסֶה עוֹמֶדֶת לְיַד בִּקְתָּה עֲגֻלָּה וּמַחֲזִיקָה חֲתִיכַת שָׁמַיִם, וּמֵעָלֶיהָ הַשָּׁמַיִם מַתְחִילִים לְהִתְרוֹמֵם.">
+        <defs>
+          <linearGradient id="night157" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1e1b4b"/>
+            <stop offset="1" stop-color="#4338ca"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="600" height="300" fill="#fde68a"/>
+        <path d="M0 0 H600 V120 Q450 150 300 128 T0 132 Z" fill="url(#night157)"/>
+        <circle cx="80" cy="40" r="3" fill="#fef9c3"/>
+        <circle cx="170" cy="70" r="2.5" fill="#fef9c3"/>
+        <circle cx="260" cy="30" r="3" fill="#fef9c3"/>
+        <circle cx="390" cy="60" r="2.5" fill="#fef9c3"/>
+        <circle cx="470" cy="28" r="3" fill="#fef9c3"/>
+        <circle cx="545" cy="80" r="2.5" fill="#fef9c3"/>
+        <path d="M520 30 a22 22 0 1 0 18 34 a17 17 0 1 1 -18 -34 Z" fill="#fef3c7"/>
+        <path d="M120 112 L120 92 M112 100 L120 92 L128 100" fill="none" stroke="#c7d2fe" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M300 104 L300 84 M292 92 L300 84 L308 92" fill="none" stroke="#c7d2fe" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M480 112 L480 92 M472 100 L480 92 L488 100" fill="none" stroke="#c7d2fe" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="0" y="232" width="600" height="68" fill="#b45309"/>
+        <rect x="70" y="170" width="120" height="66" fill="#d97706"/>
+        <rect x="112" y="196" width="34" height="40" rx="17" fill="#78350f"/>
+        <path d="M54 176 L130 118 L206 176 Z" fill="#a16207"/>
+        <path d="M70 176 L130 128 M110 176 L135 132 M150 176 L132 130 M190 176 L130 126" stroke="#713f12" stroke-width="2" fill="none"/>
+        <circle cx="340" cy="164" r="15" fill="#7c2d12"/>
+        <path d="M326 156 Q340 138 354 156 Z" fill="#dc2626"/>
+        <path d="M322 236 L330 182 L350 182 L358 236 Z" fill="#ea580c"/>
+        <path d="M330 192 L304 172" stroke="#7c2d12" stroke-width="7" stroke-linecap="round"/>
+        <path d="M282 172 q6 -18 24 -12 q8 -14 24 -4 q16 0 12 16 q-2 12 -18 10 h-34 q-14 -2 -8 -10 Z" fill="#6366f1"/>
+        <circle cx="300" cy="166" r="2" fill="#fef9c3"/>
+        <circle cx="318" cy="162" r="2" fill="#fef9c3"/>
+        <path d="M430 236 Q470 196 510 236 Z" fill="#57534e"/>
+        <path d="M448 222 l10 -8 M470 214 l6 -10 M490 222 l-8 -10" stroke="#a8a29e" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <figcaption>אַדֶסֶה וַחֲתִיכַת הַשָּׁמַיִם — וּמֵעָלֶיהָ הַשָּׁמַיִם כְּבָר מַתְחִילִים לַעֲלוֹת</figcaption>
+    </figure>
+    <p>הִיא קָרְאָה לְבַעֲלָהּ, אֲבָל הוּא אָמַר: ״גַּם אֲנִי <span class="highlight">אֵינֶנִּי</span> רָעֵב.״ הִיא קָרְאָה לַשְּׁכֵנִים: ״בּוֹאוּ, קְחוּ מִמֶּנִּי!״ אֲבָל כֻּלָּם עָנוּ: ״תּוֹדָה, אֲבָל <span class="highlight">אֵינֵנוּ</span> רְעֵבִים. כְּבָר אָכַלְנוּ.״</p>
+    <p>אַדֶסֶה עָמְדָה בַּחֹשֶׁךְ עִם הַחֲתִיכָה בַּיָּד. ״אֲנִי <span class="highlight">אֵינִי</span> רוֹצָה לְבַזְבֵּז,״ לָחֲשָׁה, ״אֲבָל הַשָּׁמַיִם <span class="highlight">אֵינָם</span> רוֹאִים אוֹתִי עַכְשָׁו. חֲתִיכָה קְטַנָּה אַחַת — אֵין בְּכָךְ שׁוּם נֵזֶק.״ וְהִיא הִסְתִּירָה אֶת הַחֲתִיכָה מִתַּחַת לַעֲרֵמַת הָאַשְׁפָּה.</p>
+    <p>אֲבָל הַשָּׁמַיִם רָאוּ הַכֹּל. רוּחַ חֲזָקָה נָשְׁבָה, רַעַם גָּדוֹל הִרְעִיד אֶת הָאֲדָמָה, וְהַשָּׁמַיִם הִתְרוֹמְמוּ לְאַט לְאַט — לְמַעְלָה, וּלְמַעְלָה, עַד שֶׁהָיוּ גְּבוֹהִים וּרְחוֹקִים, כְּמוֹ הַיּוֹם. ״<span class="highlight">אֵינְכֶם</span> יוֹדְעִים לִשְׁמֹר עַל מַתָּנָה,״ אָמַר הַקּוֹל מֵרָחוֹק. ״מֵעַתָּה תִּצְטָרְכוּ לַעֲבֹד בִּשְׁבִיל הַלֶּחֶם שֶׁלָּכֶם.״</p>
+    <p>וּמֵאָז הַשָּׁמַיִם <span class="highlight">אֵינָם</span> קְרוֹבִים עוֹד. הָאֲנָשִׁים לָמְדוּ לַחְרֹשׁ, לִזְרֹעַ וְלִקְצֹר, וּלְהַעֲרִיךְ כָּל פְּרִי שֶׁגָּדֵל בַּשָּׂדֶה. וְכָל מִי שֶׁמַּבִּיט הַיּוֹם לְמַעְלָה, אֶל הַשָּׁמַיִם הַגְּבוֹהִים, יָכוֹל לִזְכֹּר: עַל מָה שֶׁמְּקַבְּלִים בְּחִנָּם — כְּדַאי לִשְׁמֹר.</p>
+    <p style="font-size:.95rem;color:var(--muted);line-height:1.8">עַל פִּי אַגָּדַת עַם מִמַּמְלֶכֶת בֶּנִין הָעַתִּיקָה (הַיּוֹם בִּדְרוֹם נִיגֶרְיָה, בְּמַעֲרַב אַפְרִיקָה), מְסֻפֶּרֶת מֵחָדָשׁ. הַמִּלִּים הַמְּסֻמָּנוֹת הֵן שְׁלִילָה בְּעֶזְרַת אֵין + כִּנּוּי — נַחֲזֹר עֲלֵיהֶן בְּחֵלֶק הַדִּקְדּוּק.</p>
+  </div>
+
+  <!-- ══ חלק ב: אוצר מילים ══ -->
+  <div class="section-title">📝 אוֹצַר מִלִּים</div>
+  <div class="vocab-grid">
+    <div class="vocab-card"><div class="heb">לְהוֹשִׁיט יָד</div><div class="eng">to reach out a hand</div></div>
+    <div class="vocab-card"><div class="heb">תָּלַשׁ</div><div class="eng">tore off, plucked</div></div>
+    <div class="vocab-card"><div class="heb">חָרַשׁ</div><div class="eng">plowed</div></div>
+    <div class="vocab-card"><div class="heb">קָצַר</div><div class="eng">harvested</div></div>
+    <div class="vocab-card"><div class="heb">נִרְקְבוּ</div><div class="eng">rotted</div></div>
+    <div class="vocab-card"><div class="heb">הִתְקַדְּרוּ</div><div class="eng">grew dark (sky)</div></div>
+    <div class="vocab-card"><div class="heb">כָּרוֹז</div><div class="eng">town crier</div></div>
+    <div class="vocab-card"><div class="heb">לְבַזְבֵּז</div><div class="eng">to waste</div></div>
+    <div class="vocab-card"><div class="heb">שָׂבֵעַ / שְׂבֵעָה</div><div class="eng">full (after eating)</div></div>
+    <div class="vocab-card"><div class="heb">בְּחִנָּם</div><div class="eng">for free</div></div>
+  </div>
+
+  <!-- ══ חלק ג: משחק הבנת הנקרא ══ -->
+  <div class="section-title">🎮 מִשְׂחַק הֲבָנַת הַנִּקְרָא — הַשָּׂדֶה הָרִאשׁוֹן</div>
+  <div class="game-box">
+    <div class="game-title">🌾 הַשָּׂדֶה הָרִאשׁוֹן</div>
+    <div class="game-subtitle">הַשָּׁמַיִם הִתְרַחֲקוּ — וְעַכְשָׁו צָרִיךְ לַעֲבֹד! כָּל תְּשׁוּבָה נְכוֹנָה מְגַדֶּלֶת עוֹד צֶמַח בַּשָּׂדֶה.</div>
+    <div class="progress-dots" id="comp-dots"></div>
+    <div class="game-scene" id="comp-scene"><div id="field" style="display:flex;justify-content:center;gap:10px;font-size:2rem;min-height:3rem;padding:6px;border-bottom:6px solid #92400e;max-width:380px;margin:0 auto"><span>🟫</span><span>🟫</span><span>🟫</span><span>🟫</span><span>🟫</span><span>🟫</span></div>
+      <div id="field-cap" style="margin-top:8px;font-weight:700;color:#78350f">הַשָּׂדֶה חָרוּשׁ וְרֵיק... עֲנֵה נָכוֹן כְּדֵי שֶׁיִּצְמַח בּוֹ מַשֶּׁהוּ!</div></div>
+    <div class="q-text" id="comp-q"></div>
+    <div class="opts" id="comp-opts"></div>
+    <div class="explanation" id="comp-exp"></div>
+    <button class="submit-btn" id="comp-submit" disabled onclick="mcSubmit(COMP)">בְּדֹק ✓</button>
+    <button class="next-btn" id="comp-next" onclick="mcNext(COMP)">הַשְּׁאֵלָה הַבָּאָה ←</button>
+    <div class="result-banner" id="comp-result"></div>
+  </div>
+
+  <!-- ══ חלק ד: דקדוק ══ -->
+  <div class="section-title">📚 דִּקְדּוּק — אֵין + כִּנּוּי (חֲזָרָה)</div>
+  <div class="grammar-box">
+    <h3>אֵינֶנִּי, אֵינְךָ, אֵינָם — חֲזָרָה וְהַרְחָבָה</h3>
+    <p>בְּשִׁיעוּר 144 לָמַדְנוּ שֶׁבִּלְשׁוֹן הַכְּתִיבָה אֶפְשָׁר לִשְׁלֹל מִשְׁפָּט בְּהֹוֶה בְּעֶזְרַת <b>אֵין + סִיּוֹמֶת שֶׁל גּוּף</b>: <span class="ex-chip">אֲנִי לֹא רָעֵב</span> ← <span class="ex-chip">אֵינֶנִּי רָעֵב</span>. הַסִּיּוֹמֶת מַרְאָה מִי הַנּוֹשֵׂא. הִנֵּה הַטַּבְלָה שׁוּב — הַפַּעַם עִם דֻּגְמָאוֹת שֶׁקְּשׁוּרוֹת לַסִּפּוּר:</p>
+    <table class="gram-table">
+      <tr><th>גּוּף</th><th>בְּדִבּוּר</th><th>בִּכְתִיבָה</th><th>דֻּגְמָה</th></tr>
+      <tr><td>אֲנִי</td><td>אֲנִי לֹא</td><td>אֵינֶנִּי / אֵינִי</td><td>גַּם אֲנִי אֵינֶנִּי רָעֵב.</td></tr>
+      <tr><td>אַתָּה</td><td>אַתָּה לֹא</td><td>אֵינְךָ</td><td>אֵינְךָ צָרִיךְ לַחְרֹשׁ.</td></tr>
+      <tr><td>אַתְּ</td><td>אַתְּ לֹא</td><td>אֵינֵךְ</td><td>אֵינֵךְ צְרִיכָה לִזְרֹק.</td></tr>
+      <tr><td>הוּא</td><td>הוּא לֹא</td><td>אֵינוֹ / אֵינֶנּוּ</td><td>הַמֶּלֶךְ אֵינוֹ שָׂמֵחַ.</td></tr>
+      <tr><td>הִיא</td><td>הִיא לֹא</td><td>אֵינָהּ / אֵינֶנָּה</td><td>אַדֶסֶה אֵינָהּ רְעֵבָה.</td></tr>
+      <tr><td>אֲנַחְנוּ</td><td>אֲנַחְנוּ לֹא</td><td>אֵינֵנוּ</td><td>אֵינֵנוּ רְעֵבִים.</td></tr>
+      <tr><td>אַתֶּם</td><td>אַתֶּם לֹא</td><td>אֵינְכֶם</td><td>אֵינְכֶם מְכַבְּדִים אֶת הַמַּתָּנָה.</td></tr>
+      <tr><td>אַתֶּן</td><td>אַתֶּן לֹא</td><td>אֵינְכֶן</td><td>אֵינְכֶן עוֹבְדוֹת בַּשָּׂדֶה.</td></tr>
+      <tr><td>הֵם</td><td>הֵם לֹא</td><td>אֵינָם</td><td>הַשָּׁמַיִם אֵינָם קְרוֹבִים.</td></tr>
+      <tr><td>הֵן</td><td>הֵן לֹא</td><td>אֵינָן</td><td>הַחֲתִיכוֹת אֵינָן טְרִיּוֹת.</td></tr>
+    </table>
+    <p><b>תִּזְכֹּרֶת 1 — רַק בְּהֹוֶה:</b> ״אֵין״ עִם סִיּוֹמֶת שׁוֹלֵל רַק מִשְׁפָּט בְּהֹוֶה (אוֹ מִשְׁפָּט בְּלִי פֹּעַל). בֶּעָבָר וּבֶעָתִיד — <b>לֹא</b>. כָּךְ גַּם בַּסִּפּוּר: ״אַף אֶחָד <b>לֹא</b> עָבַד״ (עָבָר), ״אֶתְרַחֵק מִכֶּם — וְ<b>לֹא</b> אֶחְזֹר״ (עָתִיד).<br>❌ <span class="ex-chip">אָז הַשָּׁמַיִם אֵינָם הָיוּ רְחוֹקִים</span> ✅ <span class="ex-chip">אָז הַשָּׁמַיִם לֹא הָיוּ רְחוֹקִים</span></p>
+    <p><b>תִּזְכֹּרֶת 2 — הַתְאָמָה לַנּוֹשֵׂא:</b> בּוֹחֲרִים סִיּוֹמֶת שֶׁמַּתְאִימָה לַנּוֹשֵׂא בְּמִין וּבְמִסְפָּר. <b>זְהִירוּת:</b> הַמִּלִּים <b>שָׁמַיִם</b> וּ<b>מַיִם</b> הֵן בְּזָכָר רַבִּים (הַשָּׁמַיִם <b>גְּבוֹהִים</b>), וְלָכֵן: <span class="ex-chip">הַשָּׁמַיִם אֵינָם</span> <span class="ex-chip">הַמַּיִם אֵינָם</span> — לֹא ״אֵינוֹ״.</p>
+    <p><b>חָדָשׁ א — ״אֵין לְ...״ לְעֻמַּת ״אֵינ...״:</b> כְּשֶׁאַחֲרֵי ״אֵין״ בָּאָה מִלַּת יַחַס (אֵין <b>לָנוּ</b>, אֵין <b>בְּכָךְ</b>), זֶה הַהֵפֶךְ שֶׁל ״יֵשׁ״. כְּשֶׁהַסִּיּוֹמֶת מְחֻבֶּרֶת לְ״אֵין״ עַצְמָהּ, פֵּרוּשׁוֹ ״... לֹא״:</p>
+    <table class="gram-table">
+      <tr><th>הַהֵפֶךְ שֶׁל ״יֵשׁ״</th><th>״... לֹא״</th></tr>
+      <tr><td>אֵין לָנוּ שָׂדוֹת. (≠ יֵשׁ לָנוּ שָׂדוֹת)</td><td>אֵינֵנוּ רְעֵבִים. (= אֲנַחְנוּ לֹא)</td></tr>
+      <tr><td>אֵין לָהּ מָקוֹם בַּבֶּטֶן.</td><td>אֵינָהּ רוֹצָה לְבַזְבֵּז.</td></tr>
+      <tr><td>אֵין בְּכָךְ שׁוּם נֵזֶק.</td><td>הַשָּׁמַיִם אֵינָם רוֹאִים אוֹתִי.</td></tr>
+    </table>
+    <p><b>חָדָשׁ ב — ״אֵינ... עוֹד״ = כְּבָר לֹא:</b> כְּשֶׁ״עוֹד״ בָּא בְּמִשְׁפַּט שְׁלִילָה, פֵּרוּשׁוֹ: פַּעַם זֶה הָיָה כָּךְ, וְעַכְשָׁו כְּבָר לֹא. <span class="ex-chip">הַשָּׁמַיִם אֵינָם קְרוֹבִים עוֹד.</span> = פַּעַם הֵם הָיוּ קְרוֹבִים, וְהַיּוֹם כְּבָר לֹא.</p>
+    <p><b>חָדָשׁ ג — זוּגוֹת שֶׁקַּל לְבַלְבֵּל:</b></p>
+    <table class="gram-table">
+      <tr><th>צוּרָה</th><th>פֵּרוּשׁ</th><th>אֵיךְ מַבְחִינִים?</th></tr>
+      <tr><td>אֵינְךָ</td><td>אַתָּה לֹא</td><td>שְׁוָא בַּנּוּ״ן, קָמָץ בַּסּוֹף (ךָ)</td></tr>
+      <tr><td>אֵינֵךְ</td><td>אַתְּ לֹא</td><td>צֵירֵי בַּנּוּ״ן, שְׁוָא בַּסּוֹף (ךְ)</td></tr>
+      <tr><td>אֵינֶנּוּ</td><td>הוּא לֹא</td><td>סֶגּוֹל, וְדָגֵשׁ בַּנּוּ״ן הַשְּׁנִיָּה</td></tr>
+      <tr><td>אֵינֵנוּ</td><td>אֲנַחְנוּ לֹא</td><td>צֵירֵי, בְּלִי דָּגֵשׁ</td></tr>
+    </table>
+    <p>💡 <b>טִיפּ לִבְדִיקָה:</b> הַחְלִיפוּ אֶת הַמִּלָּה בַּחֲזָרָה לְ״... לֹא״. אִם יָצָא מִשְׁפָּט נָכוֹן בְּהֹוֶה — בָּחַרְתֶּם נָכוֹן: <span class="ex-chip">אֵינֵךְ צְרִיכָה</span> = <span class="ex-chip">אַתְּ לֹא צְרִיכָה</span>.</p>
+  </div>
+
+  <!-- ══ חלק ה: משחק דקדוק ══ -->
+  <div class="section-title">✏️ מִשְׂחַק דִּקְדּוּק — לְהַחְזִיר אֶת הַכּוֹכָבִים</div>
+  <div class="game-box">
+    <div class="game-title">⭐ לְהַחְזִיר אֶת הַכּוֹכָבִים</div>
+    <div class="game-subtitle">הַשָּׁמַיִם הִתְרַחֲקוּ וְהֶחְשִׁיכוּ. כָּל תְּשׁוּבָה נְכוֹנָה מַדְלִיקָה בָּהֶם כּוֹכָב חָדָשׁ!</div>
+    <div class="progress-dots" id="gram-dots"></div>
+    <div class="game-scene" id="gram-scene" style="background:linear-gradient(#1e1b4b,#4338ca);border-color:#312e81"><div id="star-row" style="font-size:1.7rem;letter-spacing:6px;min-height:2.4rem;color:#fef9c3">🌙</div>
+      <div id="star-cap" style="font-weight:700;color:#e0e7ff">הַשָּׁמַיִם חֲשׁוּכִים... עֲנֵה נָכוֹן כְּדֵי לְהַדְלִיק כּוֹכָב.</div></div>
+    <div class="q-text" id="gram-q"></div>
+    <div class="opts" id="gram-opts"></div>
+    <div class="explanation" id="gram-exp"></div>
+    <button class="submit-btn" id="gram-submit" disabled onclick="mcSubmit(GRAM)">בְּדֹק ✓</button>
+    <button class="next-btn" id="gram-next" onclick="mcNext(GRAM)">הַבָּא ←</button>
+    <div class="result-banner" id="gram-result"></div>
+  </div>
+
+  <!-- ══ חלק ו: מטלת כתיבה (אחת בלבד!) ══ -->
+  <div class="section-title">✍️ כְּתִיבָה</div>
+  <div class="writing-card">
+    <div class="writing-title">✍️ מַטְלַת כְּתִיבָה</div>
+    <p style="margin-bottom:16px">דַּמְיֵן שֶׁאַתָּה אַחַד הַכָּרוֹזִים שֶׁל מֶלֶךְ בֶּנִין. כְּתֹב חֲמִשָּׁה מִשְׁפָּטִים שֶׁהַכָּרוֹז קוֹרֵא בָּרְחוֹב. בְּאַרְבָּעָה מֵהֶם הִשְׁתַּמֵּשׁ בְּ<b>אֵין + כִּנּוּי</b> (כָּל פַּעַם בְּגוּף אַחֵר), וּבַמִּשְׁפָּט הָאַחֲרוֹן כְּתֹב מָה קָרָה <b>בֶּעָבָר</b> — עִם <b>לֹא</b>. דֻּגְמָה: <b>שִׁמְעוּ, תּוֹשָׁבִים! אֵינְכֶם רַשָּׁאִים לִזְרֹק אֹכֶל לָאַשְׁפָּה.</b></p>
+    <div id="writing-lines" style="display:flex;flex-direction:column;gap:14px;margin-bottom:20px"></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <button class="writing-btn" onclick="submitWriting()">סִיַּמְתִּי ✓</button>
+      <button class="writing-btn gray" onclick="resetWriting()">נַקֵּה הַכֹּל</button>
+      <span id="writing-fb" style="font-size:.95rem;font-weight:700"></span>
+    </div>
+    <div id="writing-result" style="display:none;margin-top:18px;background:#dcfce7;border:2px solid #22c55e;border-radius:14px;padding:16px 20px;font-size:1rem;font-weight:700;color:#15803d;line-height:1.9"></div>
+  </div>
+
+</div><!-- /container -->
+
+<script>
+/* ═══ נתוני המשחקים — להחליף בתוכן השיעור ═══
+   q: שאלה (מנוקדת). sentence: משפט להצגה (אופציונלי). opts: 4 אפשרויות. ans: אינדקס הנכונה.
+   exp: הסבר קצר (מנוקד) שמתייחס לסיפור/לכלל.
+
+   ⚠️ כלל אורך המסיחים (חשוב במיוחד בהבנת הנקרא):
+   ארבע האפשרויות חייבות להיות באותו אורך בערך — הפרש של עד ~3 מילים בין
+   הקצרה לארוכה. אסור שהתשובה הנכונה תהיה המפורטת/הארוכה ביותר, אחרת אפשר
+   לזהות אותה בלי לקרוא את הסיפור. אם התשובה הנכונה יצאה ארוכה — או לקצר
+   אותה, או להאריך את שלושת המסיחים באותה מידה של פירוט.
+   מסיח טוב הוא טענה מלאה ומפורטת שנשמעת סבירה למי שלא קרא (למשל פרט אמיתי
+   מהסיפור בהקשר שגוי), ולא "לא" קצר וברור מאליו. */
+const compQuestions = [
+  { q:"מָה הָיָה מְיֻחָד בַּשָּׁמַיִם בִּתְחִלַּת הַסִּפּוּר?",
+    opts:["הֵם הָיוּ בְּצֶבַע זָהָב","אֶפְשָׁר הָיָה לָגוּר בְּתוֹכָם","אֶפְשָׁר הָיָה לֶאֱכֹל אוֹתָם","הֵם הִמְטִירוּ עוּגוֹת מְתוּקוֹת"], ans:2,
+    exp:"בַּסִּפּוּר כָּתוּב: ״אֶפְשָׁר הָיָה לֶאֱכֹל אוֹתָם!״ — חֲתִיכָה מִן הַשָּׁמַיִם הָיְתָה טְעִימָה כְּמוֹ עוּגָה אוֹ תַּבְשִׁיל." },
+  { q:"לָמָּה אַף אֶחָד בַּמַּמְלָכָה לֹא עָבַד בַּשָּׂדוֹת?",
+    opts:["כִּי הַשָּׁמַיִם נָתְנוּ לָהֶם אֹכֶל","כִּי הַמֶּלֶךְ אָסַר לַעֲבֹד בָּהֶם","כִּי הָאֲדָמָה הָיְתָה יְבֵשָׁה מִדַּי","כִּי הֵם חָגְגוּ חַג גָּדוֹל כָּל יוֹם"], ans:0,
+    exp:"הָאֲנָשִׁים אָמְרוּ: ״אֵינֵנוּ צְרִיכִים שָׂדוֹת — הַשָּׁמַיִם מַאֲכִילִים אוֹתָנוּ!״" },
+  { q:"מָה הִכְעִיס אֶת הַשָּׁמַיִם?",
+    opts:["שֶׁהָאֲנָשִׁים נָגְעוּ בָּהֶם בַּיָּדַיִם","שֶׁהַמֶּלֶךְ לֹא הוֹדָה לָהֶם בַּחַג","שֶׁהָאֲנָשִׁים רָקְדוּ וְשָׁרוּ בַּלַּיְלָה","שֶׁהָאֲנָשִׁים זָרְקוּ אֹכֶל לָאַשְׁפָּה"], ans:3,
+    exp:"הָאֲנָשִׁים לָקְחוּ יוֹתֵר מִדַּי וְזָרְקוּ אֶת הַשְּׁאָר. הַשָּׁמַיִם אָמְרוּ: ״אֵינְכֶם מְכַבְּדִים אֶת הַמַּתָּנָה שֶׁלִּי!״" },
+  { q:"לָמָּה הַשְּׁכֵנִים לֹא לָקְחוּ מִן הַחֲתִיכָה שֶׁל אַדֶסֶה?",
+    opts:["כִּי הֵם פָּחֲדוּ מִן הַכָּרוֹזִים","כִּי הֵם כְּבָר הָיוּ שְׂבֵעִים","כִּי הֵם לֹא אָהֲבוּ אֶת אַדֶסֶה","כִּי הַחֲתִיכָה כְּבָר הָיְתָה רְקוּבָה"], ans:1,
+    exp:"הַשְּׁכֵנִים עָנוּ: ״תּוֹדָה, אֲבָל אֵינֵנוּ רְעֵבִים. כְּבָר אָכַלְנוּ.״" },
+  { q:"לָמָּה הִסְתִּירָה אַדֶסֶה אֶת הַחֲתִיכָה מִתַּחַת לָאַשְׁפָּה?",
+    opts:["כִּי רָצְתָה לֶאֱכֹל אוֹתָהּ מָחָר","כִּי בַּעֲלָהּ בִּקֵּשׁ מִמֶּנָּה לַעֲשׂוֹת זֹאת","כִּי קִוְּתָה שֶׁאַף אֶחָד לֹא יִרְאֶה","כִּי כָּךְ צִוּוּ הַכָּרוֹזִים לְכֻלָּם"], ans:2,
+    exp:"זוֹ הַסָּקָה: אַדֶסֶה אָמְרָה ״הַשָּׁמַיִם אֵינָם רוֹאִים אוֹתִי עַכְשָׁו״ — הִיא קִוְּתָה שֶׁבַּחֹשֶׁךְ אַף אֶחָד לֹא יְגַלֶּה שֶׁבִּזְבְּזָה." },
+  { q:"מָה הַמֶּסֶר שֶׁל הַסִּפּוּר?",
+    opts:["מִי שֶׁעוֹבֵד קָשֶׁה תָּמִיד מְקַבֵּל פְּרָס","עַל מָה שֶׁמְּקַבְּלִים בְּחִנָּם כְּדַאי לִשְׁמֹר","אָסוּר לֶאֱכֹל הַרְבֵּה בְּעֶרֶב חַג","צָרִיךְ תָּמִיד לְשַׁתֵּף אֶת הַשְּׁכֵנִים"], ans:1,
+    exp:"הָאֲנָשִׁים קִבְּלוּ אֹכֶל בְּחִנָּם וּבִזְבְּזוּ אוֹתוֹ — וְאִבְּדוּ אֶת הַמַּתָּנָה. בְּסוֹף הַסִּפּוּר כָּתוּב: ״עַל מָה שֶׁמְּקַבְּלִים בְּחִנָּם — כְּדַאי לִשְׁמֹר.״" }
+];
+const gramQuestions = [
+  { sentence:"״גַּם אֲנִי ______ רָעֵב,״ אָמַר הַבַּעַל.", q:"אֵיזוֹ מִלָּה מַתְאִימָה?",
+    opts:["אֵינֶנּוּ","אֵינֶנִּי","אֵינֵנוּ","אֵינְךָ"], ans:1,
+    exp:"הַנּוֹשֵׂא הוּא ״אֲנִי״, וְלָכֵן: אֵינֶנִּי (= אֲנִי לֹא). אֵינֶנּוּ = הוּא לֹא, אֵינֵנוּ = אֲנַחְנוּ לֹא." },
+  { sentence:"הַשָּׁמַיִם ______ קְרוֹבִים עוֹד.", q:"אֵיזוֹ מִלָּה מַתְאִימָה?",
+    opts:["אֵינוֹ","אֵינָהּ","אֵינָן","אֵינָם"], ans:3,
+    exp:"״שָׁמַיִם״ הִיא מִלָּה בְּזָכָר רַבִּים (הַשָּׁמַיִם גְּבוֹהִים), וְלָכֵן: הַשָּׁמַיִם אֵינָם." },
+  { q:"אֵיזֶה מִשְׁפָּט כָּתוּב נָכוֹן?",
+    opts:["אָז הַשָּׁמַיִם אֵינָם הָיוּ רְחוֹקִים.","אָז הַשָּׁמַיִם לֹא הָיוּ רְחוֹקִים.","מָחָר אַדֶסֶה אֵינָהּ תִּזְרֹק אֹכֶל.","אֶתְמוֹל הַשְּׁכֵנִים אֵינָם אָכְלוּ."], ans:1,
+    exp:"״אֵין״ עִם סִיּוֹמֶת בָּא רַק בְּהֹוֶה. בֶּעָבָר (״הָיוּ״, ״אָכְלוּ״) וּבֶעָתִיד (״תִּזְרֹק״) שׁוֹלְלִים בְּ״לֹא״." },
+  { q:"בְּאֵיזֶה מִשְׁפָּט ״אֵין״ הוּא הַהֵפֶךְ שֶׁל ״יֵשׁ״?",
+    opts:["אֵין לָנוּ שָׂדוֹת לַחְרֹשׁ.","אֵינֵנוּ צְרִיכִים שָׂדוֹת.","הַשָּׁמַיִם אֵינָם רוֹאִים.","אֵינֶנִּי רוֹצָה לְבַזְבֵּז."], ans:0,
+    exp:"״אֵין לָנוּ״ — הַהֵפֶךְ שֶׁל ״יֵשׁ לָנוּ״. בִּשְׁאָר הַמִּשְׁפָּטִים הַסִּיּוֹמֶת מְחֻבֶּרֶת לְ״אֵין״, וּפֵרוּשָׁהּ ״... לֹא״ (אֲנַחְנוּ לֹא, הֵם לֹא, אֲנִי לֹא)." },
+  { sentence:"אַתְּ לֹא מְבַזְבֶּזֶת אֹכֶל.", q:"אֵיךְ כּוֹתְבִים אֶת הַמִּשְׁפָּט בְּעֶזְרַת ״אֵין״?",
+    opts:["אֵינְךָ מְבַזְבֶּזֶת אֹכֶל.","אֵינָהּ מְבַזְבֶּזֶת אֹכֶל.","אֵינֵךְ מְבַזְבֶּזֶת אֹכֶל.","אֵינֶנִּי מְבַזְבֶּזֶת אֹכֶל."], ans:2,
+    exp:"אַתְּ לֹא = אֵינֵךְ (צֵירֵי בַּנּוּ״ן וּשְׁוָא בַּסּוֹף). אֵינְךָ = אַתָּה לֹא, אֵינָהּ = הִיא לֹא, אֵינֶנִּי = אֲנִי לֹא." },
+  { sentence:"הַשָּׁמַיִם אֵינָם קְרוֹבִים עוֹד.", q:"מָה פֵּרוּשׁ הַמִּשְׁפָּט?",
+    opts:["פַּעַם הָיוּ קְרוֹבִים, וְעַכְשָׁו כְּבָר לֹא","מָחָר הֵם יִהְיוּ קְרוֹבִים יוֹתֵר מֵהַיּוֹם","הֵם קְרוֹבִים אֵלֵינוּ יוֹתֵר מִתָּמִיד","הֵם אַף פַּעַם לֹא הָיוּ קְרוֹבִים"], ans:0,
+    exp:"״אֵינָם... עוֹד״ = כְּבָר לֹא. בַּסִּפּוּר הַשָּׁמַיִם הָיוּ פַּעַם קְרוֹבִים, וּמֵאָז שֶׁהִתְרוֹמְמוּ — כְּבָר לֹא." },
+  { sentence:"הַשְּׁכֵנִים עָנוּ: ״תּוֹדָה, אֲבָל ______ רְעֵבִים.״", q:"אֵיזוֹ מִלָּה מַתְאִימָה?",
+    opts:["אֵינֶנּוּ","אֵינָם","אֵינֵנוּ","אֵינְכֶם"], ans:2,
+    exp:"הַשְּׁכֵנִים מְדַבְּרִים עַל עַצְמָם — אֲנַחְנוּ לֹא = אֵינֵנוּ (צֵירֵי, בְּלִי דָּגֵשׁ). אֵינֶנּוּ (סֶגּוֹל וְדָגֵשׁ) פֵּרוּשׁוֹ ״הוּא לֹא״." },
+  { sentence:"״אֵינְכֶם מְכַבְּדִים אֶת הַמַּתָּנָה שֶׁלִּי!״", q:"מָה פֵּרוּשׁ הַמִּלָּה ״אֵינְכֶם״?",
+    opts:["הֵם לֹא","אֲנַחְנוּ לֹא","אַתָּה לֹא","אַתֶּם לֹא"], ans:3,
+    exp:"הַשָּׁמַיִם פּוֹנִים אֶל כָּל הָאֲנָשִׁים: אַתֶּם לֹא מְכַבְּדִים = אֵינְכֶם מְכַבְּדִים. הַסִּיּוֹמֶת ־כֶם הִיא כְּמוֹ בְּ״לָכֶם״." }
+];
+
+/* ═══ ווים לסצנה הוויזואלית ═══ */
+let compFilled=0, gramFilled=0;
+function onCorrectComp(i, total){ compFilled++;
+  const f=document.getElementById('field'), c=document.getElementById('field-cap');
+  const crops=["🌱","🌿","🌾","🌽","🍠","🌻"];
+  const cells=f.querySelectorAll('span');
+  if(cells[compFilled-1]) cells[compFilled-1].textContent=crops[(compFilled-1)%crops.length];
+  c.textContent = compFilled===total ? "הַשָּׂדֶה מָלֵא! עַכְשָׁו יֵשׁ לֶחֶם בִּזְכוּת הָעֲבוֹדָה 🌾" : "עוֹד צֶמַח צָמַח בַּשָּׂדֶה... הַמְשֵׁךְ לַעֲבֹד!"; }
+function onCorrectGram(i, total){ gramFilled++;
+  const r=document.getElementById('star-row'), c=document.getElementById('star-cap');
+  r.textContent = "🌙" + "⭐".repeat(gramFilled);
+  c.textContent = gramFilled===total ? "כָּל הַכּוֹכָבִים דּוֹלְקִים — הַשָּׁמַיִם רְחוֹקִים, אֲבָל יָפִים!" : "עוֹד כּוֹכָב נִדְלַק בַּשָּׁמַיִם הָרְחוֹקִים..."; }
+
+/* ═══ מנוע MC גנרי — לא לשנות ═══ */
+/* ערבוב האפשרויות בכל טעינה של הדף, כדי שהתשובה הנכונה לא תהיה תמיד
+   באותו מקום. ans מתעדכן אוטומטית למיקום החדש. */
+function shuffleOptions(questions){
+  return questions.map(q=>{
+    if(!Array.isArray(q.opts) || q.opts.length < 2 || typeof q.ans !== 'number') return q;
+    const order = q.opts.map((_,i)=>i);
+    for(let i=order.length-1; i>0; i--){
+      const j = Math.floor(Math.random()*(i+1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    return Object.assign({}, q, {opts: order.map(i=>q.opts[i]), ans: order.indexOf(q.ans)});
+  });
+}
+function makeGame(prefix, questions, onCorrect, resultText){
+  return {prefix, questions:shuffleOptions(questions), onCorrect, resultText, idx:0, sel:null, score:0, done:false};
+}
+const COMP = makeGame('comp', compQuestions, onCorrectComp,
+  s => `🌟 כָּל הַכָּבוֹד! עָנִיתָ נָכוֹן עַל ${s} מִתּוֹךְ ${compQuestions.length} שְׁאֵלוֹת!`);
+const GRAM = makeGame('gram', gramQuestions, onCorrectGram,
+  s => `🏆 עָנִיתָ נָכוֹן עַל ${s} מִתּוֹךְ ${gramQuestions.length}!`);
+
+function el(g,part){ return document.getElementById(g.prefix+'-'+part); }
+function mcInit(g){
+  const dots = el(g,'dots'); dots.innerHTML='';
+  g.questions.forEach((_,i)=>{ const d=document.createElement('div'); d.className='dot'; d.id=g.prefix+'-dot-'+i; dots.appendChild(d); });
+  mcShow(g);
+}
+function mcShow(g){
+  g.sel=null;
+  const q=g.questions[g.idx];
+  el(g,'q').innerHTML = (q.sentence? '<div class="q-sentence">'+q.sentence+'</div>' : '') +
+    'שְׁאֵלָה '+(g.idx+1)+' מִתּוֹךְ '+g.questions.length+': '+q.q;
+  const opts=el(g,'opts'); opts.innerHTML='';
+  q.opts.forEach((o,i)=>{ const b=document.createElement('button'); b.className='opt-btn'; b.textContent=o;
+    b.onclick=()=>{ if(g.done)return; g.sel=i;
+      opts.querySelectorAll('.opt-btn').forEach((x,j)=>x.classList.toggle('selected',j===i));
+      el(g,'submit').disabled=false; };
+    opts.appendChild(b); });
+  el(g,'exp').style.display='none';
+  el(g,'submit').style.display='block'; el(g,'submit').disabled=true;
+  el(g,'next').style.display='none';
+}
+function mcSubmit(g){
+  if(g.sel===null) return;
+  const q=g.questions[g.idx], btns=el(g,'opts').querySelectorAll('.opt-btn');
+  btns.forEach((b,i)=>{ b.disabled=true;
+    if(i===q.ans) b.classList.add('correct-ans');
+    else if(i===g.sel) b.classList.add('wrong-ans'); });
+  if(g.sel===q.ans){ g.score++;
+    document.getElementById(g.prefix+'-dot-'+g.idx).classList.add('done');
+    g.onCorrect(g.idx, g.questions.length); }
+  const ex=el(g,'exp'); ex.textContent=q.exp; ex.style.display='block';
+  el(g,'submit').style.display='none';
+  if(g.idx < g.questions.length-1){ el(g,'next').style.display='block'; }
+  else { const r=el(g,'result'); r.textContent=g.resultText(g.score); r.style.display='block'; }
+}
+function mcNext(g){ g.idx++; mcShow(g); }
+mcInit(COMP); mcInit(GRAM);
+
+/* ═══ מטלת כתיבה — סטנדרטי, לא לשנות (רק את ה-placeholders) ═══ */
+const wP = [
+  "מִשְׁפָּט עִם אֵינְכֶם — מָה הַתּוֹשָׁבִים לֹא עוֹשִׂים / לֹא רַשָּׁאִים לַעֲשׂוֹת",
+  "מִשְׁפָּט עַל הַמֶּלֶךְ, עִם אֵינוֹ אוֹ אֵינֶנּוּ",
+  "מִשְׁפָּט עַל הַשָּׁמַיִם, עִם אֵינָם",
+  "מִשְׁפָּט עַל הַכָּרוֹז עַצְמוֹ, עִם אֵינֶנִּי אוֹ אֵינִי",
+  "מִשְׁפָּט בֶּעָבָר עִם לֹא — מָה קָרָה לִפְנֵי שֶׁהַשָּׁמַיִם כָּעֲסוּ?"
+];
+function initW(){
+  const c=document.getElementById('writing-lines'); c.innerHTML='';
+  wP.forEach((ph,i)=>{ const d=document.createElement('div'); d.className='writing-line'; d.id='wline-'+i;
+    d.innerHTML='<div class="writing-num">'+(i+1)+'</div><input class="writing-input" id="winput-'+i+'" type="text" placeholder="'+ph+'" dir="rtl" autocomplete="off"/>';
+    c.appendChild(d); });
+  document.getElementById('writing-result').style.display='none';
+  document.getElementById('writing-fb').textContent='';
+}
+function submitWriting(){
+  let n=0;
+  for(let i=0;i<wP.length;i++){
+    const v=document.getElementById('winput-'+i).value.trim(), l=document.getElementById('wline-'+i);
+    if(v.length>1){ n++; l.className='writing-line filled'; } else l.className='writing-line';
+  }
+  const fb=document.getElementById('writing-fb'), res=document.getElementById('writing-result');
+  if(n<wP.length){ fb.textContent='⚠️ יֵשׁ לְמַלֵּא אֶת כָּל הַשּׁוּרוֹת.'; fb.style.color='#dc2626'; res.style.display='none'; return; }
+  fb.textContent='';
+  res.style.display='block';
+  res.innerHTML='🌟 <strong>כָּל הַכָּבוֹד!</strong> כָּתַבְתָּ '+wP.length+' מִשְׁפָּטִים. הַמּוֹרָה תִּבְדֹּק אֶת עֲבוֹדָתְךָ!';
+}
+function resetWriting(){ initW(); }
+window.addEventListener('DOMContentLoaded', initW);
+</script>
+
+</body>
+</html>
