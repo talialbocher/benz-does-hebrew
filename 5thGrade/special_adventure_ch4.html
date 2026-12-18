@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הַמַּסָּע שֶׁל לוּפִי — פֶּרֶק 4: הַמְּעָרָה הָאֲפֵלָה</title>
+<meta name="claude:search" content="Chapter 4 of an ongoing illustrated Hebrew adventure for a fifth-grade reader, where the pirate crew of Luffy hides in a dark cave with a lost girl, finds old wall drawings, and is trapped by rising water. A short fully vowelled reading ending on a cliffhanger, five comprehension questions, and a choice of what happens next.">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* פלטה: אָדֹם (הַוֶּסְט שֶׁל לוּפִי) + צְהֹב קַשׁ */
+  --p1:#b91c1c;
+  --p1dk:#7f1d1d;
+  --p1md:#f87171;
+  --p1lt:#fee2e2;
+  --page:#fffbeb;
+  --p2:#b45309;
+  --p2lt:#fde68a;
+  --ink:#1e293b; --muted:#64748b; --ok:#16a34a; --bad:#dc2626;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Heebo',sans-serif;background:var(--page);color:var(--ink);direction:rtl;min-height:100vh;font-size:17px}
+
+/* ── כותרת ── */
+.header35{background:linear-gradient(160deg,var(--p1dk) 0%,var(--p1) 55%,var(--p1md) 130%);position:relative;overflow:hidden;padding-bottom:26px}
+.header35 .header-wave{position:absolute;bottom:0;left:0;right:0;height:22px;background:rgba(255,255,255,.10);clip-path:ellipse(55% 100% at 50% 100%)}
+.header35 .float-icon{position:absolute;opacity:.22;font-size:2rem;animation:floatUp35 var(--dur,4s) var(--del,0s) infinite alternate ease-in-out}
+@keyframes floatUp35{0%{transform:translateY(6px) rotate(-5deg)}100%{transform:translateY(-10px) rotate(5deg)}}
+.header35 .header-inner{position:relative;z-index:2;padding:36px 20px 12px;text-align:center}
+.header35 .header-eyebrow{font-size:.88rem;font-weight:700;color:var(--p1lt);letter-spacing:1px;margin-bottom:10px}
+.header35 h1{font-family:'Frank Ruhl Libre',serif;font-size:clamp(2rem,6vw,3.2rem);font-weight:700;color:#fff;text-shadow:0 3px 12px rgba(0,0,0,.35);line-height:1.2;margin-bottom:8px}
+.header35 .header-sub{color:var(--p1lt);font-size:.97rem;font-weight:600;margin-bottom:14px}
+.header35 .header-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--p1dk);font-weight:800;font-size:.88rem;padding:5px 18px;border-radius:30px;box-shadow:0 0 14px rgba(0,0,0,.18)}
+.header-flag-strip35{background:var(--p2lt);height:6px}
+.lesson-nav35{background:var(--p1dk);padding:8px 20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.lesson-nav35 .nav-btn{color:var(--p1lt);font-size:.78rem;font-weight:700;text-decoration:none;padding:4px 12px;border:1.5px solid var(--p1md);border-radius:20px;transition:background .15s}
+.lesson-nav35 .nav-btn:hover{background:var(--p1);color:#fff}
+.lesson-nav35 .nav-current{color:#fff;font-size:.78rem;font-weight:800;margin-right:auto;opacity:.9}
+
+.container{max-width:860px;margin:0 auto;padding:24px 16px 70px}
+
+/* ── כותרות מקטעים וכרטיסים ── */
+.section-title{font-size:1.42rem;font-weight:900;color:var(--ink);margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+.section-title::after{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--p1md),transparent)}
+.story-box,.grammar-box,.game-box{background:#fff;border-radius:22px;box-shadow:0 4px 22px rgba(0,0,0,.08);position:relative;overflow:hidden;padding:24px 26px}
+.story-box::before,.grammar-box::before,.game-box::before{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;border-radius:0 22px 22px 0;background:linear-gradient(180deg,var(--p1md),var(--p1))}
+.game-box::before{background:linear-gradient(180deg,var(--p2lt),var(--p2))}
+
+/* ── קריאה ── */
+.story-box p{font-family:'Frank Ruhl Libre',serif;font-size:1.28rem;line-height:2.5;color:#1e2d3d;margin-bottom:.5em}
+.story-box .highlight{background:var(--p1lt);color:var(--p1dk);border-radius:4px;padding:1px 5px;font-weight:900;border-bottom:2px dotted var(--p1)}
+.story-illus{margin:22px 0;text-align:center}
+.story-illus img,.story-illus svg{width:100%;max-width:560px;height:auto;border-radius:14px;box-shadow:0 3px 14px rgba(0,0,0,.10)}
+.story-illus figcaption{font-family:'Heebo',sans-serif;font-size:.85rem;color:var(--muted);margin-top:8px}
+.story-illus .credit{font-size:.75rem;color:#94a3b8;margin-top:2px}
+
+/* ── אוצר מילים ── */
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.vocab-card{background:var(--p1lt);border:2px solid var(--p1md);border-radius:16px;padding:14px 12px;text-align:center;transition:transform .15s,box-shadow .15s}
+.vocab-card:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(0,0,0,.09);border-color:var(--p1)}
+.vocab-card .heb{font-family:'Frank Ruhl Libre',serif;font-size:1.2rem;color:var(--p1dk);font-weight:700}
+.vocab-card .eng{font-size:.85rem;color:var(--muted);margin-top:4px}
+
+/* ── דקדוק ── */
+.grammar-box h3{color:var(--p1);font-size:1.2rem;font-weight:900;margin-bottom:12px}
+.grammar-box p{line-height:1.9;font-size:1.02rem;margin-bottom:.5em}
+.gram-table{width:100%;border-collapse:collapse;margin:14px 0;border-radius:14px;overflow:hidden}
+.gram-table th{background:var(--p1);color:#fff;font-weight:800;font-size:.92rem;padding:10px 14px;text-align:right}
+.gram-table td{padding:10px 14px;font-family:'Frank Ruhl Libre',serif;font-size:1.1rem;border-bottom:1px solid var(--p1lt);text-align:right}
+.gram-table tr:nth-child(even) td{background:var(--page)}
+.ex-chip{display:inline-block;background:var(--p1lt);border:1.5px solid var(--p1md);border-radius:10px;padding:6px 14px;font-size:1.05rem;color:var(--p1dk);font-weight:700;margin:4px 2px;white-space:nowrap}
+.rule-note{background:var(--page);border:2px dashed var(--p2lt);border-radius:14px;padding:12px 16px;margin:12px 0;line-height:1.9}
+
+/* ── משחקים (מנוע MC גנרי) ── */
+.game-title{font-size:1.25rem;font-weight:900;color:var(--p1dk);text-align:center;margin-bottom:4px}
+.game-subtitle{font-size:.9rem;color:var(--muted);text-align:center;margin-bottom:18px}
+.progress-dots{display:flex;justify-content:center;gap:8px;margin-bottom:14px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--p1lt);border:2px solid var(--p1md);transition:background .3s}
+.dot.done{background:var(--p1);border-color:var(--p1)}
+.game-scene{background:var(--page);border:2px solid var(--p1lt);border-radius:14px;padding:18px;margin-bottom:16px;text-align:center;min-height:70px}
+.q-text{font-size:1.1rem;font-weight:700;line-height:1.8;text-align:center;margin-bottom:14px}
+.q-sentence{font-family:'Frank Ruhl Libre',serif;font-size:1.3rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:0 auto}
+.opt-btn{background:#fff;border:2px solid var(--p1md);border-radius:12px;padding:12px 14px;font-family:'Heebo',sans-serif;font-size:1.02rem;font-weight:700;color:var(--ink);cursor:pointer;text-align:center;transition:border-color .15s,background .15s}
+.opt-btn:hover:not(:disabled){border-color:var(--p1);background:var(--p1lt)}
+.opt-btn.selected{border-color:var(--p1);background:var(--p1lt);box-shadow:0 0 0 3px var(--p1lt)}
+.opt-btn.correct-ans{background:#dcfce7;border-color:var(--ok);color:#15803d}
+.opt-btn.wrong-ans{background:#fee2e2;border-color:var(--bad);color:#b91c1c;animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.submit-btn,.next-btn{display:block;margin:14px auto 0;background:var(--p1);color:#fff;border:none;border-radius:12px;padding:10px 28px;font-family:'Heebo',sans-serif;font-size:1rem;font-weight:800;cursor:pointer}
+.submit-btn:hover:not(:disabled){background:var(--p1dk)}
+.submit-btn:disabled{opacity:.4;cursor:default}
+.next-btn{display:none;background:var(--p2)}
+.explanation{display:none;background:var(--p1lt);border:1.5px solid var(--p1md);border-radius:10px;padding:10px 14px;font-size:.95rem;color:var(--p1dk);font-weight:600;margin-top:12px;line-height:1.8;text-align:center}
+.result-banner{display:none;background:linear-gradient(135deg,var(--p1md),var(--p1));color:#fff;border-radius:14px;padding:20px;text-align:center;font-size:1.25rem;font-weight:800;margin-top:16px}
+
+/* ── סְצֵנָה: גִּיּוּס הַצֶּוֶת ── */
+.crew-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.crew-slot{width:86px;height:106px;border-radius:14px;border:2px dashed var(--p1md);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .3s,background .3s}
+.crew-slot svg{width:66px;height:66px;display:block}
+.crew-slot .cname{font-size:.8rem;font-weight:800;color:var(--p1dk);margin-top:2px}
+.crew-slot.captain{border-style:solid;border-color:var(--p2);background:var(--p2lt)}
+.crew-slot.joined{border-style:solid;border-color:var(--p1);background:var(--p1lt);animation:pop .45s}
+.crew-slot.joined svg{animation:wiggle 1.2s .45s}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.scene-msg{margin-top:10px;font-weight:800;color:var(--p1dk);min-height:1.6em}
+
+/* ── סְצֵנָה: מַפַּת הָאוֹצָר ── */
+#gram-scene{background:#dbeafe;padding:12px}
+#ship{transition:transform .9s ease-in-out}
+.ship-bob{animation:bob 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 90%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-3px) rotate(4deg)}}
+#treasure{opacity:0;transition:opacity .8s}
+#xmark{transition:opacity .5s}
+.found #treasure{opacity:1}
+.found #xmark{opacity:0}
+.tr-glow{animation:glow 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes glow{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.15);opacity:1}}
+.tr-spark{animation:twinkle 1.1s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2}50%{opacity:1}}
+.visited{fill:#b91c1c}
+
+/* ── מטלת כתיבה ── */
+.writing-card{background:#fff;border-radius:22px;padding:24px 26px;box-shadow:0 4px 22px rgba(0,0,0,.08);position:relative;overflow:hidden}
+.writing-card::before{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;border-radius:0 22px 22px 0;background:linear-gradient(180deg,#bbf7d0,var(--ok))}
+.writing-title{font-size:1.25rem;font-weight:900;color:var(--p1dk);margin-bottom:14px}
+.writing-line{display:flex;align-items:center;gap:10px;background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:12px 16px}
+.writing-num{width:28px;height:28px;border-radius:50%;background:#475569;color:#fff;font-weight:900;font-size:.85rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.writing-input{flex:1;border:none;background:transparent;font-family:'Frank Ruhl Libre',serif;font-size:1.1rem;direction:rtl;outline:none;min-width:0}
+.writing-input::placeholder{color:#94a3b8;font-size:.95rem}
+.writing-line.filled{border-color:#22c55e;background:#f0fdf4}
+.writing-btn{background:var(--p1);color:#fff;border:none;border-radius:12px;padding:10px 22px;font-size:1rem;font-weight:700;cursor:pointer;font-family:'Heebo',sans-serif}
+.writing-btn.gray{background:var(--muted)}
+.poster-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.poster-fields label{font-weight:800;font-size:.92rem;color:var(--p1dk);display:block;margin-bottom:4px}
+.poster-fields input{width:100%;border:2px solid var(--p2lt);border-radius:12px;padding:9px 12px;font-family:'Frank Ruhl Libre',serif;font-size:1.05rem;direction:rtl;background:var(--page)}
+
+/* ── כְּרָזַת מְבֻקָּשׁ ── */
+.poster-wrap{display:none;max-width:390px;margin:26px auto 0;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35));animation:drop .7s ease-out}
+@keyframes drop{0%{transform:translateY(-40px) rotate(6deg);opacity:0}100%{transform:none;opacity:1}}
+.poster{position:relative;transform:rotate(-1.5deg);background:radial-gradient(ellipse at 50% 45%,#fbf0d4 0%,#efd9a6 62%,#c99a5b 100%);box-shadow:inset 0 0 55px rgba(110,60,15,.55);clip-path:polygon(0% 1.0%,4% 1.2%,8% 1.3%,12% 1.5%,16% 1.2%,20% 1.5%,24% 0.0%,28% 0.7%,32% 1.5%,36% 1.0%,40% 1.4%,44% 0.2%,48% 0.8%,52% 0.4%,56% 0.9%,60% 0.9%,64% 0.0%,68% 0.3%,72% 0.4%,76% 1.5%,80% 1.2%,84% 0.3%,88% 1.3%,92% 0.2%,96% 1.0%,100% 0.2%,100.0% 4%,98.6% 8%,99.7% 12%,99.7% 16%,98.4% 20%,98.6% 24%,99.5% 28%,98.5% 32%,99.1% 36%,98.9% 40%,99.7% 44%,98.5% 48%,98.9% 52%,98.5% 56%,98.6% 60%,99.5% 64%,99.4% 68%,99.7% 72%,99.8% 76%,99.9% 80%,99.5% 84%,99.0% 88%,100.0% 92%,98.9% 96%,100% 99.5%,96% 99.5%,92% 98.7%,88% 99.2%,84% 99.5%,80% 99.2%,76% 98.9%,72% 99.9%,68% 98.4%,64% 100.0%,60% 98.8%,56% 98.6%,52% 100.0%,48% 98.7%,44% 99.4%,40% 99.1%,36% 100.0%,32% 99.9%,28% 99.7%,24% 98.5%,20% 99.7%,16% 98.8%,12% 98.5%,8% 98.5%,4% 99.4%,0% 99.4%,0.8% 96%,1.2% 92%,0.2% 88%,1.2% 84%,1.3% 80%,1.4% 76%,0.1% 72%,1.5% 68%,0.1% 64%,0.5% 60%,1.0% 56%,1.5% 52%,0.5% 48%,1.5% 44%,0.9% 40%,0.5% 36%,0.5% 32%,0.3% 28%,0.1% 24%,0.2% 20%,1.1% 16%,1.6% 12%,0.3% 8%,0.1% 4%);padding:28px 26px 30px;text-align:center;color:#3b2410;font-family:'Frank Ruhl Libre',serif}
+.poster .p-nail{position:absolute;top:13px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e7e5e4,#57534e)}
+.poster .p-head{font-family:'Frank Ruhl Libre',serif;font-size:3.2rem;font-weight:700;letter-spacing:3px;line-height:1.05;color:#3b2410;text-shadow:1px 1px 0 rgba(255,255,255,.45)}
+.poster .p-rule{border-top:3px double #3b2410;margin:6px 34px 0}
+.poster .p-pic{width:172px;height:172px;margin:12px auto 10px;background:#e9d3a3;border:3px solid #3b2410;box-shadow:inset 0 0 20px rgba(110,60,15,.4)}
+.poster .p-pic svg{width:100%;height:100%;display:block;filter:sepia(.35) saturate(.85)}
+.poster .p-name{font-size:1.7rem;font-weight:700;margin-bottom:2px}
+.poster .p-sub{font-family:'Heebo',sans-serif;font-size:.85rem;font-weight:800;opacity:.75;margin-bottom:6px}
+.poster .p-lines{text-align:right;font-size:1.02rem;line-height:1.8;margin:10px 0;padding:0 4px}
+.poster .p-bounty{display:flex;align-items:center;justify-content:center;gap:8px;font-family:'Heebo',sans-serif;font-size:1.55rem;font-weight:900;border-top:3px double #3b2410;padding-top:10px}
+.poster .p-coin{width:32px;height:32px;flex-shrink:0}
+.poster .p-stamp{position:absolute;top:150px;left:10px;transform:rotate(-16deg);border:3px solid #b91c1c;color:#b91c1c;font-family:'Heebo',sans-serif;font-weight:900;font-size:.9rem;padding:2px 8px;border-radius:6px;opacity:.85;background:rgba(255,255,255,.15)}
+.story-illus.wall svg{max-width:600px}
+@media (max-width:560px){.poster-fields{grid-template-columns:1fr}.opts{grid-template-columns:1fr}}
+
+.chapter-tag{display:inline-block;background:var(--p2lt);color:var(--p1dk);font-weight:900;border-radius:20px;padding:3px 14px;font-size:.85rem;margin-bottom:10px}
+.tbc{font-family:'Frank Ruhl Libre',serif;text-align:center;font-size:1.35rem;font-weight:700;color:var(--p1dk);margin-top:10px}
+.choice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:8px}
+.choice-card{background:#fff;border:3px solid var(--p2lt);border-radius:18px;padding:18px 14px;text-align:center;cursor:pointer;font-family:'Heebo',sans-serif;font-size:1.08rem;font-weight:800;color:var(--ink);transition:transform .15s,border-color .15s,background .15s;line-height:1.6}
+.choice-card:hover{transform:translateY(-3px);border-color:var(--p2)}
+.choice-card .ic{font-size:2.4rem;display:block;margin-bottom:6px}
+.choice-card.picked{border-color:var(--p1);background:var(--p1lt);transform:scale(1.03)}
+.choice-card.dim{opacity:.45}
+.choice-msg{display:none;margin-top:16px;background:linear-gradient(135deg,var(--p1md),var(--p1));color:#fff;border-radius:14px;padding:16px;text-align:center;font-size:1.12rem;font-weight:800;line-height:1.8}
+.eye-blink{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.glow-pulse{animation:gpulse 2.5s ease-in-out infinite}
+@keyframes gpulse{0%,100%{opacity:.55}50%{opacity:.95}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="ship-sym" viewBox="0 0 205 160"><path d="M100 8 L14 106 M100 8 L188 98 M46 40 L14 106 M46 40 L100 8" stroke="#78716c" stroke-width="1.1" fill="none"/><rect x="97" y="6" width="6" height="104" fill="#78350f"/><rect x="43.5" y="38" width="5" height="70" fill="#78350f"/><rect x="70" y="20" width="60" height="3.5" rx="1.5" fill="#78350f"/><path d="M103 7 L136 10 Q129 16 136 23 L103 21Z" fill="#111"/><circle cx="115" cy="14" r="3.2" fill="#fff"/><path d="M110 18 L120 18" stroke="#fff" stroke-width="1.4"/><path d="M48.5 38 L64 41 L48.5 45Z" fill="#dc2626"/><path d="M72 23 Q100 17 128 23 Q137 53 128 84 Q100 78 72 84 Q63 53 72 23Z" fill="#fffbeb" stroke="#a8a29e" stroke-width="2"/><path d="M84 24 Q80 54 84 81 M116 24 Q120 54 116 81" stroke="#e7e5e4" stroke-width="1.5" fill="none"/><g transform="translate(100 55) scale(1.05)"><path d="M-19 5 L19 21 M19 5 L-19 21" stroke="#111" stroke-width="4.5" stroke-linecap="round"/><path d="M-12 -2 Q-12 -16 0 -16 Q12 -16 12 -2 Q12 6 6 8 L6 13 L-6 13 L-6 8 Q-12 6 -12 -2Z" fill="#111"/><circle cx="-5" cy="-3" r="3.2" fill="#fffbeb"/><circle cx="5" cy="-3" r="3.2" fill="#fffbeb"/><path d="M-1.5 4 L0 2 L1.5 4Z" fill="#fffbeb"/><path d="M-3 11 L-3 13 M0 11 L0 13 M3 11 L3 13" stroke="#fffbeb" stroke-width="1"/></g><path d="M30 47 Q46 43 62 47 Q67 69 62 91 Q46 87 30 91 Q25 69 30 47Z" fill="#fffbeb" stroke="#a8a29e" stroke-width="2"/><path d="M32 60 Q46 57 60 60" stroke="#dc2626" stroke-width="4" fill="none"/><path d="M6 110 L5 86 L36 84 L38 108Z" fill="#b45309" stroke="#5b3a1e" stroke-width="2"/><rect x="13" y="91" width="8" height="8" rx="1.5" fill="#fde68a" stroke="#5b3a1e" stroke-width="1.5"/><rect x="25" y="90" width="7" height="8" rx="1.5" fill="#fde68a" stroke="#5b3a1e" stroke-width="1.5"/><path d="M3 86 L38 83" stroke="#5b3a1e" stroke-width="3" stroke-linecap="round"/><path d="M8 110 L8 102 M30 109 L30 101 M52 108 L52 100 M74 107 L74 99 M96 106 L96 98 M118 105 L118 97 M140 104 L140 96 M162 103 L162 95 M184 102 L184 94" stroke="#5b3a1e" stroke-width="2"/><path d="M6 102 L188 94" stroke="#5b3a1e" stroke-width="2.6" stroke-linecap="round"/><path d="M4 110 L192 101 Q189 138 162 150 L48 153 Q16 145 4 110Z" fill="#b45309" stroke="#5b3a1e" stroke-width="2.5" stroke-linejoin="round"/><path d="M5 113 L191 104 L190.5 111 L7 120Z" fill="#facc15"/><path d="M14 129 Q100 126 186 120 M24 141 Q100 139 176 133" stroke="#78350f" stroke-width="1.6" fill="none"/><path d="M60 123 L60 151 M110 121 L110 151 M150 119 L150 147" stroke="#78350f" stroke-width="1" opacity=".6"/><circle cx="45" cy="131" r="5" fill="#fde68a" stroke="#5b3a1e" stroke-width="2"/><circle cx="85" cy="130" r="5" fill="#fde68a" stroke="#5b3a1e" stroke-width="2"/><circle cx="125" cy="128" r="5" fill="#fde68a" stroke="#5b3a1e" stroke-width="2"/><path d="M186 100 L204 89" stroke="#78350f" stroke-width="3.5" stroke-linecap="round"/></symbol></defs></svg>
+<div class="header35">
+  <span class="float-icon" style="--dur:5s;--del:0s;right:8%">👒</span>
+  <span class="float-icon" style="--dur:6s;--del:1.5s;right:30%">🍾</span>
+  <span class="float-icon" style="--dur:4.5s;--del:0.8s;right:55%">🗺️</span>
+  <span class="float-icon" style="--dur:5.5s;--del:2s;right:80%">🌊</span>
+  <div class="header-wave"></div>
+  <div class="header-inner">
+    <div class="header-eyebrow">🏴‍☠️ סִיפּוּר בְּהֶמְשֵׁכִים</div>
+    <h1>הַמַּסָּע שֶׁל לוּפִי</h1>
+    <div class="header-sub">פֶּרֶק 4: הַמְּעָרָה הָאֲפֵלָה</div>
+    <div class="header-badge">📜 פֶּרֶק 4</div>
+  </div>
+</div>
+<div class="header-flag-strip35"></div>
+<nav class="lesson-nav35"><span class="nav-current">📜 פֶּרֶק 4 ◀</span></nav>
+<div class="container">
+  <div class="section-title">📖 קְרִיאָה</div>
+  <div class="story-box">
+    <div class="chapter-tag">בַּפֶּרֶק הַקּוֹדֵם בָּחַרְתָּ: לִבְרֹחַ עִם מָאיָה לַמְּעָרָה 🕳️</div>
+    <p>״לַמְּעָרָה! מַהֵר!״ צָעַק לוּפִי. הוּא תָּפַס אֶת הַיָּד שֶׁל מָאיָה וְרָץ. שְׁנִיָּה אַחַר כָּךְ הַזְּרוֹעַ הַשְּׁלִישִׁית נָחֲתָה בְּדִיּוּק בַּמָּקוֹם שֶׁבּוֹ הוּא עָמַד, וְחוֹל עָף לְכָל עֵבֶר. כֻּלָּם קָפְצוּ פְּנִימָה, אֶחָד אַחֲרֵי הַשֵּׁנִי, לְתוֹךְ הַחֹשֶׁךְ.</p>
+    <p>הַזְּרוֹעַ נִסְּתָה לְהִכָּנֵס אַחֲרֵיהֶם, אֲבָל <span class="highlight">הַפֶּתַח</span> הָיָה צַר מִדַּי. הֵם שָׁמְעוּ אוֹתָהּ מְגָרֶדֶת אֶת הַסֶּלַע שׁוּב וָשׁוּב. אַחַר כָּךְ, פִּתְאוֹם, שֶׁקֶט. אוּסוֹפּ הִדְלִיק פָּנָס קָטָן בְּיָדַיִם רוֹעֲדוֹת.</p>
+    <p>נָאמִי הִסְתַּכְּלָה הַחוּצָה. הַסְּפִינָה כְּבָר לֹא הָיְתָה שָׁם. ״בָּרַחְנוּ וְהִשְׁאַרְנוּ אוֹתָהּ!״ הִיא צָעֲקָה עַל לוּפִי, וְהָיוּ לָהּ דְּמָעוֹת בָּעֵינַיִם. ״כָּל הַמַּפּוֹת שֶׁלִּי הָיוּ שָׁם!״ לוּפִי לֹא עָנָה. הוּא רַק <span class="highlight">קִמֵּץ</span> אֶת הָאֶגְרוֹפִים. זוֹרוֹ אָמַר בְּשֶׁקֶט: ״אִם הָיִינוּ נִשְׁאָרִים בַּחוּץ, הָיִינוּ מְאַבְּדִים יוֹתֵר מִסְּפִינָה.״</p>
+    <p>מָאיָה יָשְׁבָה בַּפִּנָּה וְחִבְּקָה אֶת הַבִּרְכַּיִם. ״זֶה בִּגְלָלִי,״ הִיא לָחֲשָׁה. ״אִם לֹא הֲיִיתֶם עוֹצְרִים לַעֲזֹר לִי, הַסְּפִינָה שֶׁלָּכֶם הָיְתָה בְּסֵדֶר.״ לוּפִי הִתְיַשֵּׁב לְיָדָהּ. ״אֲנַחְנוּ בָּחַרְנוּ לַעֲזֹר לָךְ,״ הוּא אָמַר. ״זֶה לֹא בִּגְלָלֵךְ.״ סַאנְגִ׳י הוֹרִיד אֶת הַמְּעִיל שֶׁלּוֹ וְשָׂם אוֹתוֹ עַל הַכְּתֵפַיִם שֶׁלָּהּ.</p>
+    <figure class="story-illus"><svg viewBox="0 0 640 300" role="img" aria-label="פָּנָס דּוֹלֵק בְּתוֹךְ מְעָרָה, וְעַל הַקִּיר צִיּוּרִים עַתִּיקִים"><defs><radialGradient id="c-lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fde68a" stop-opacity=".75"/><stop offset=".55" stop-color="#f59e0b" stop-opacity=".25"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs><rect width="640" height="300" fill="#0c0a09"/><path d="M0 0 H640 V300 H0Z M40 280 Q20 150 90 70 Q220 10 400 30 Q560 50 600 150 Q620 230 580 280Z" fill="#1c1917" fill-rule="evenodd"/><path d="M40 280 Q20 150 90 70 Q220 10 400 30 Q560 50 600 150 Q620 230 580 280Z" fill="#292524"/><ellipse cx="300" cy="190" rx="260" ry="150" fill="url(#c-lamp)" class="glow-pulse"/><path d="M40 280 Q300 250 580 280 L580 300 L40 300Z" fill="#44403c"/><path d="M40 280 Q30 220 52 190 Q70 170 78 200 Q86 240 80 280Z" fill="#0f172a"/><path d="M46 270 Q56 236 70 226 Q78 222 76 232" stroke="#14532d" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M46 270 Q56 236 70 226 Q78 222 76 232" stroke="#22c55e" stroke-width="8" fill="none" stroke-linecap="round"/><g stroke="#c2410c" stroke-width="4" fill="none" stroke-linecap="round" opacity=".85"><ellipse cx="300" cy="110" rx="34" ry="22"/><circle cx="288" cy="106" r="3" fill="#c2410c"/><circle cx="312" cy="106" r="3" fill="#c2410c"/><path d="M272 126 q-20 30 -44 24"/><path d="M286 132 q-6 34 -26 44"/><path d="M314 132 q6 34 26 44"/><path d="M328 126 q20 30 44 24"/><path d="M300 132 q0 30 -8 46"/><circle cx="440" cy="120" r="16"/><path d="M424 120 h-6 M456 120 h6 M440 104 v-6 M440 136 v6"/><path d="M470 170 H540 M524 156 L540 170 L524 184"/><path d="M150 90 q20 -16 40 0 q-20 12 -40 0Z"/></g><rect x="250" y="236" width="80" height="14" rx="4" fill="#57534e"/><g transform="translate(290 236)"><rect x="-12" y="-34" width="24" height="30" rx="4" fill="#fde68a" stroke="#78350f" stroke-width="3"/><path d="M0 -28 q5 8 0 14 q-5 -6 0 -14Z" fill="#f97316"/><path d="M-8 -34 q8 -14 16 0" stroke="#78350f" stroke-width="3" fill="none"/><rect x="-14" y="-6" width="28" height="6" rx="2" fill="#78350f"/></g><circle cx="372" cy="262" r="9" fill="#dc2626"/><path d="M372 253 q2 -6 6 -7" stroke="#166534" stroke-width="2.5" fill="none"/></svg><figcaption>צִיּוּרִים עַתִּיקִים עַל קִירוֹת הַמְּעָרָה</figcaption></figure>
+    <p>פִּתְאוֹם אוּסוֹפּ הֵרִים אֶת הַפָּנָס. ״תִּרְאוּ אֶת הַקִּירוֹת!״ עַל הַסֶּלַע הָיוּ <span class="highlight">צִיּוּרִים</span> עַתִּיקִים: מִפְלֶצֶת יָם עִם הַרְבֵּה זְרוֹעוֹת, אֶבֶן עֲגֻלָּה שֶׁזּוֹהֶרֶת, וְחֵץ שֶׁמַּצְבִּיעַ עָמֹק לְתוֹךְ הַמְּעָרָה. נָאמִי הוֹצִיאָה אֶת חֲצִי הַמַּפָּה וְנֶעֶצְרָה. הַקַּו עַל הַמַּפָּה הָיָה בְּדִיּוּק כְּמוֹ הַקַּו עַל הַקִּיר.</p>
+    <p>״הָאוֹצָר לֹא בָּאִי אַחֵר,״ הִיא אָמְרָה. ״הוּא כָּאן, מִתַּחַת לָאִי הַזֶּה.״ הֵם הִתְחִילוּ לָלֶכֶת לְאֹרֶךְ <span class="highlight">מִנְהָרָה</span> צָרָה. אֲבָל אַחֲרֵי כַּמָּה צְעָדִים, הָרַגְלַיִם שֶׁלָּהֶם נִרְטְבוּ. הַיָּם נִכְנַס לַמְּעָרָה, וְהַמַּיִם הִתְחִילוּ לַעֲלוֹת.</p>
+    <p>הַמַּיִם הִגִּיעוּ לַבִּרְכַּיִם, וְאַחַר כָּךְ לַמָּתְנַיִם. הַפָּנָס נָפַל מֵהַיָּד שֶׁל אוּסוֹפּ וְכָבָה. בַּחֹשֶׁךְ הֵם רָאוּ רַק שְׁנֵי דְּבָרִים: לְפָנִים, סֶדֶק צַר בַּסֶּלַע, וּלְמַעְלָה, חֹר קָטָן שֶׁדַּרְכּוֹ נִכְנַס אוֹר שֶׁל יָרֵחַ. מֵאֲחוֹרֵיהֶם, מִכִּוּוּן הַפֶּתַח, שׁוּב נִשְׁמַע הַגֵּרוּד. וְלוּפִי, שֶׁלֹּא יוֹדֵעַ לִשְׂחוֹת, הִרְגִּישׁ אֶת הַמַּיִם מַגִּיעִים לוֹ לֶחָזֶה...</p>
+    <figure class="story-illus"><svg viewBox="0 0 640 320" role="img" aria-label="מִנְהָרָה צָרָה, מַיִם עוֹלִים, סֶדֶק צַר וְחֹר שֶׁל אוֹר יָרֵחַ בַּתִּקְרָה"><defs><linearGradient id="u-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7490" stop-opacity=".9"/><stop offset="1" stop-color="#082f49"/></linearGradient><linearGradient id="u-moon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0f2fe" stop-opacity=".7"/><stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/></linearGradient></defs><rect width="640" height="320" fill="#0c0a09"/><path d="M0 0 L250 60 L300 120 L300 250 L250 320 L0 320Z" fill="#292524"/><path d="M640 0 L390 60 L340 120 L340 250 L390 320 L640 320Z" fill="#1c1917"/><path d="M250 60 L390 60 L340 120 L300 120Z" fill="#1c1917"/><path d="M314 120 L326 120 L330 250 L310 250Z" fill="#000"/><ellipse cx="160" cy="26" rx="34" ry="12" fill="#e0f2fe" opacity=".9"/><path d="M128 30 L192 30 L240 300 L80 300Z" fill="url(#u-moon)"/><path d="M60 220 h60 M90 170 h50 M120 120 h40 M140 76 h30" stroke="#57534e" stroke-width="8" stroke-linecap="round"/><path d="M0 222 Q40 214 80 222 T160 222 T240 222 T320 222 T400 222 T480 222 T560 222 T640 222 L640 320 L0 320Z" fill="url(#u-water)"/><path d="M0 240 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0 q15.0 -3 30 0" fill="none" stroke="#67e8f9" stroke-width="2" opacity="0.5" stroke-linecap="round"/><path d="M12 268 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0 q17.0 -3 34 0" fill="none" stroke="#67e8f9" stroke-width="2" opacity="0.35" stroke-linecap="round"/><path d="M560 150 h26 M560 176 h26 M560 202 h26" stroke="#a8a29e" stroke-width="3" opacity=".7"/><path d="M600 210 v-64 M592 154 l8 -10 l8 10" stroke="#38bdf8" stroke-width="4" fill="none" stroke-linecap="round"/><g transform="translate(450 226) rotate(18)"><rect x="-12" y="-26" width="24" height="26" rx="4" fill="#57534e" stroke="#292524" stroke-width="3"/><path d="M-8 -26 q8 -12 16 0" stroke="#292524" stroke-width="3" fill="none"/></g><path d="M446 196 q-4 -10 2 -18 q-6 -8 0 -16" stroke="#a8a29e" stroke-width="2" fill="none" opacity=".5"/></svg><figcaption>הַמַּיִם עוֹלִים בַּמִּנְהָרָה</figcaption></figure>
+    <div class="tbc">הֶמְשֵׁךְ יָבוֹא...</div>
+  </div>
+
+  <div class="section-title">🎮 חָמֵשׁ שְׁאֵלוֹת</div>
+  <div class="game-box">
+    <div class="game-title">🧭 מָה זָכַרְתָּ מֵהַפֶּרֶק?</div>
+    <div class="game-subtitle">עֲנֵה עַל חָמֵשׁ שְׁאֵלוֹת עַל הַסִּיפּוּר.</div>
+    <div class="progress-dots" id="comp-dots"></div>
+    <div class="q-text" id="comp-q"></div>
+    <div class="opts" id="comp-opts"></div>
+    <div class="explanation" id="comp-exp"></div>
+    <button class="submit-btn" id="comp-submit" disabled onclick="mcSubmit(COMP)">בְּדֹק ✓</button>
+    <button class="next-btn" id="comp-next" onclick="mcNext(COMP)">הַבָּא ←</button>
+    <div class="result-banner" id="comp-result"></div>
+  </div>
+
+  <div class="section-title">🤔 מָה יִקְרֶה עַכְשָׁיו? אַתָּה מַחְלִיט!</div>
+  <div class="game-box">
+    <div class="game-subtitle" style="font-size:1rem;color:var(--ink);font-weight:700">הַמַּיִם עוֹלִים, וְאֵין זְמַן לַחְשֹׁב. אַתָּה תַּחְלִיט בִּשְׁבִיל לוּפִי! הַפֶּרֶק הַבָּא יַמְשִׁיךְ לְפִי מָה שֶׁתִּבְחַר.</div>
+    <div class="choice-grid" id="choices">
+      <button class="choice-card" data-k="0" onclick="pick(0)"><span class="ic">🔦</span>לְהַמְשִׁיךְ פְּנִימָה דֶּרֶךְ הַסֶּדֶק הַצַּר</button>
+      <button class="choice-card" data-k="1" onclick="pick(1)"><span class="ic">🧗</span>לְטַפֵּס לְמַעְלָה, אֶל הַחֹר עִם אוֹר הַיָּרֵחַ</button>
+      <button class="choice-card" data-k="2" onclick="pick(2)"><span class="ic">⚔️</span>לַחֲזֹר לַפֶּתַח וּלְהִלָּחֵם בַּשּׁוֹמֵר</button>
+    </div>
+    <div class="choice-msg" id="choice-msg"></div>
+  </div>
+</div>
+<script>
+const compQuestions = [
+  { q:"לָמָּה הַזְּרוֹעַ לֹא הִצְלִיחָה לְהִכָּנֵס לַמְּעָרָה?",
+    opts:["כִּי הַפֶּתַח הָיָה צַר מִדַּי","כִּי אוּסוֹפּ יָרָה עָלֶיהָ אֶבֶן","כִּי הָאוֹר שֶׁל הַפָּנָס הִפְחִיד אוֹתָהּ","כִּי זוֹרוֹ חָסַם אֶת הַדֶּרֶךְ"], ans:0,
+    exp:"הַזְּרוֹעַ נִסְּתָה לְהִכָּנֵס, אֲבָל הַפֶּתַח הָיָה צַר מִדַּי." },
+  { q:"לָמָּה נָאמִי כָּעֲסָה עַל לוּפִי?",
+    opts:["כִּי הֵם בָּרְחוּ וְהִשְׁאִירוּ אֶת הַסְּפִינָה","כִּי הוּא אָכַל אֶת כָּל הַתַּפּוּחִים","כִּי הוּא קָרַע אֶת הַמַּפָּה שֶׁלָּהּ","כִּי הוּא לֹא רָצָה לַעֲזֹר לְמָאיָה"], ans:0,
+    exp:"נָאמִי צָעֲקָה: ״בָּרַחְנוּ וְהִשְׁאַרְנוּ אוֹתָהּ!״ כָּל הַמַּפּוֹת שֶׁלָּהּ הָיוּ בַּסְּפִינָה." },
+  { q:"מָה מָאיָה חָשְׁבָה?",
+    opts:["שֶׁהַכֹּל קָרָה בִּגְלָלָהּ","שֶׁלּוּפִי כּוֹעֵס עָלֶיהָ מְאוֹד","שֶׁהַשּׁוֹמֵר כְּבָר הָלַךְ לְתָמִיד","שֶׁהַסְּפִינָה שֶׁלָּהּ עוֹד תַּחֲזֹר"], ans:0,
+    exp:"מָאיָה לָחֲשָׁה: ״זֶה בִּגְלָלִי.״ אֲבָל לוּפִי אָמַר לָהּ שֶׁזֶּה לֹא בִּגְלָלָהּ." },
+  { q:"מָה הֵם מָצְאוּ עַל קִירוֹת הַמְּעָרָה?",
+    opts:["צִיּוּרִים עַתִּיקִים","אֶת הַחֵצִי הַשֵּׁנִי שֶׁל הַמַּפָּה","שֶׁלֶט עִם הַשֵּׁם שֶׁל הַשּׁוֹמֵר","חֶבֶל אָרֹךְ שֶׁמִּישֶׁהוּ הִשְׁאִיר"], ans:0,
+    exp:"עַל הַסֶּלַע הָיוּ צִיּוּרִים עַתִּיקִים שֶׁל מִפְלֶצֶת, אֶבֶן זוֹהֶרֶת וְחֵץ." },
+  { q:"לָמָּה הַמַּיִם בַּמִּנְהָרָה מְסֻכָּנִים לְלוּפִי?",
+    opts:["כִּי הוּא לֹא יוֹדֵעַ לִשְׂחוֹת","כִּי הֵם קָרִים וּמְלוּחִים מְאוֹד","כִּי יֵשׁ בָּהֶם דָּגִים רַעֲבִים","כִּי הֵם מְכַבִּים אֶת הַפָּנָס"], ans:0,
+    exp:"לוּפִי אָכַל פְּרִי שָׂטָן, וּמֵאָז הוּא לֹא יוֹדֵעַ לִשְׂחוֹת." }
+];
+function onCorrectComp(){}
+/* ═══ מנוע MC גנרי — לא לשנות ═══ */
+function shuffleOptions(questions){
+  return questions.map(q=>{
+    if(!Array.isArray(q.opts) || q.opts.length < 2 || typeof q.ans !== 'number') return q;
+    const order = q.opts.map((_,i)=>i);
+    for(let i=order.length-1; i>0; i--){
+      const j = Math.floor(Math.random()*(i+1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    return Object.assign({}, q, {opts: order.map(i=>q.opts[i]), ans: order.indexOf(q.ans)});
+  });
+}
+function makeGame(prefix, questions, onCorrect, resultText){
+  return {prefix, questions:shuffleOptions(questions), onCorrect, resultText, idx:0, sel:null, score:0, done:false};
+}
+function el(g,part){ return document.getElementById(g.prefix+'-'+part); }
+function mcInit(g){
+  const dots = el(g,'dots'); dots.innerHTML='';
+  g.questions.forEach((_,i)=>{ const d=document.createElement('div'); d.className='dot'; d.id=g.prefix+'-dot-'+i; dots.appendChild(d); });
+  mcShow(g);
+}
+function mcShow(g){
+  g.sel=null;
+  const q=g.questions[g.idx];
+  el(g,'q').innerHTML = (q.sentence? '<div class="q-sentence">'+q.sentence+'</div>' : '') +
+    'שְׁאֵלָה '+(g.idx+1)+' מִתּוֹךְ '+g.questions.length+': '+q.q;
+  const opts=el(g,'opts'); opts.innerHTML='';
+  q.opts.forEach((o,i)=>{ const b=document.createElement('button'); b.className='opt-btn'; b.textContent=o;
+    b.onclick=()=>{ if(g.done)return; g.sel=i;
+      opts.querySelectorAll('.opt-btn').forEach((x,j)=>x.classList.toggle('selected',j===i));
+      el(g,'submit').disabled=false; };
+    opts.appendChild(b); });
+  el(g,'exp').style.display='none';
+  el(g,'submit').style.display='block'; el(g,'submit').disabled=true;
+  el(g,'next').style.display='none';
+}
+function mcSubmit(g){
+  if(g.sel===null) return;
+  const q=g.questions[g.idx], btns=el(g,'opts').querySelectorAll('.opt-btn');
+  btns.forEach((b,i)=>{ b.disabled=true;
+    if(i===q.ans) b.classList.add('correct-ans');
+    else if(i===g.sel) b.classList.add('wrong-ans'); });
+  if(g.sel===q.ans){ g.score++;
+    document.getElementById(g.prefix+'-dot-'+g.idx).classList.add('done');
+    g.onCorrect(g.idx, g.questions.length); }
+  const ex=el(g,'exp'); ex.textContent=q.exp; ex.style.display='block';
+  el(g,'submit').style.display='none';
+  if(g.idx < g.questions.length-1){ el(g,'next').style.display='block'; }
+  else { const r=el(g,'result'); r.textContent=g.resultText(g.score); r.style.display='block'; }
+}
+function mcNext(g){ g.idx++; mcShow(g); }
+const COMP = makeGame('comp', compQuestions, onCorrectComp,
+  s => `🌟 עָנִיתָ נָכוֹן עַל ${s} מִתּוֹךְ ${compQuestions.length} שְׁאֵלוֹת! עַכְשָׁיו תַּחְלִיט מָה יִקְרֶה.`);
+mcInit(COMP);
+
+/* ═══ בְּחִירַת הֶמְשֵׁךְ ═══ */
+const CHOICE_KEY = 'benAdventureCh4Choice';
+const choiceText = ["לְהַמְשִׁיךְ פְּנִימָה דֶּרֶךְ הַסֶּדֶק הַצַּר","לְטַפֵּס לְמַעְלָה, אֶל הַחֹר עִם אוֹר הַיָּרֵחַ","לַחֲזֹר לַפֶּתַח וּלְהִלָּחֵם בַּשּׁוֹמֵר"];
+function pick(k){
+  document.querySelectorAll('.choice-card').forEach(c=>{
+    const on = +c.dataset.k === k; c.classList.toggle('picked', on); c.classList.toggle('dim', !on); });
+  const m = document.getElementById('choice-msg');
+  m.innerHTML = 'בָּחַרְתָּ: ' + choiceText[k] + '!<br>סַפֵּר לַמּוֹרָה מָה בָּחַרְתָּ. בַּפֶּרֶק הַבָּא נְגַלֶּה מָה קָרָה... 📜';
+  m.style.display = 'block';
+  try { localStorage.setItem(CHOICE_KEY, String(k)); } catch(e){}
+}
+try { const saved = localStorage.getItem(CHOICE_KEY); if(saved !== null) pick(+saved); } catch(e){}
+</script>
+</body>
+</html>
